@@ -2,36 +2,36 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Tags on Chaitanya&#39;s blog</title>
-    <link>http://localhost:1313/tags/</link>
+    <link>https://blog.chaitanyashahare.com/tags/</link>
     <description>Recent content in Tags on Chaitanya&#39;s blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>2022 | Chaitanya Shahare</copyright>
-    <lastBuildDate>Mon, 24 Oct 2022 23:07:10 +0530</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 24 Oct 2022 23:07:10 +0530</lastBuildDate><atom:link href="https://blog.chaitanyashahare.com/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>front end</title>
-      <link>http://localhost:1313/tags/front-end/</link>
+      <link>https://blog.chaitanyashahare.com/tags/front-end/</link>
       <pubDate>Mon, 24 Oct 2022 23:07:10 +0530</pubDate>
       
-      <guid>http://localhost:1313/tags/front-end/</guid>
+      <guid>https://blog.chaitanyashahare.com/tags/front-end/</guid>
       <description></description>
     </item>
     
     <item>
       <title>html</title>
-      <link>http://localhost:1313/tags/html/</link>
+      <link>https://blog.chaitanyashahare.com/tags/html/</link>
       <pubDate>Mon, 24 Oct 2022 23:07:10 +0530</pubDate>
       
-      <guid>http://localhost:1313/tags/html/</guid>
+      <guid>https://blog.chaitanyashahare.com/tags/html/</guid>
       <description></description>
     </item>
     
     <item>
       <title>web development</title>
-      <link>http://localhost:1313/tags/web-development/</link>
+      <link>https://blog.chaitanyashahare.com/tags/web-development/</link>
       <pubDate>Mon, 24 Oct 2022 23:07:10 +0530</pubDate>
       
-      <guid>http://localhost:1313/tags/web-development/</guid>
+      <guid>https://blog.chaitanyashahare.com/tags/web-development/</guid>
       <description></description>
     </item>
     
