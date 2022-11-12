@@ -109,10 +109,11 @@ mail = "shaharechaitanya3@gmail.com"
 # See https://giscus.app/
 [params.giscus]
 enable = true
-repo = "roninro/hugo-theme-puppet"
-repo_id = "R_kgDOHuvyhw"
-category = "General"
-category_id = "DIC_kwDOHuvyh84CQjDo"
+repo = "Chaitanya-Shahare/blog-site-comments"
+repo_id = "R_kgDOIa6SGg"
+# category = "General"
+category = "Announcements"
+category_id = "DIC_kwDOIa6SGs4CSgt4"
 input_position = "top"
 theme = "light_tritanopia"
 lang = "en"
