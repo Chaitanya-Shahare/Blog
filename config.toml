@@ -17,7 +17,7 @@ enableEmoji = true
 ignoreErrors = ["error-remote-getjson"]
 
 disqusShortname = ""
-googleAnalytics = ""
+googleAnalytics = "G-ERBHSP8QM4"
 
 [outputs]
 home = ["HTML", "JSON", "RSS"]
