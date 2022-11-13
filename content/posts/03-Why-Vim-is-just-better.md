@@ -12,8 +12,6 @@ series: []
 comment: true
 ---
 
-# Why I think Vim is just better
-
 ![Vim logo](https://download.logo.wine/logo/Vim_(text_editor)/Vim_(text_editor)-Logo.wine.png)
 
 ## What is Vim?
