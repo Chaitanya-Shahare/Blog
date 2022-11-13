@@ -56,3 +56,4 @@ You can checkout configuration files for my setup [here](https://github.com/Chai
 
 So to conclude Vim is overall a faster and a better text/code editor. I use it because of its efficiency & it makes me look like an hacker. I think you should give it a shot.
 
+
