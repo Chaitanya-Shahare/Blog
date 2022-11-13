@@ -1,10 +1,10 @@
 ---
 title: "Why Vim Is Just Better"
-date: 2022-11-12T12:40:47+05:30
+date: 2022-11-13T12:40:47+05:30
 description: ""
 draft: false
 subtitle: ""
-header_img: "https://coolbackgrounds.io/images/backgrounds/black/pure-black-background-f82588d3.jpg"
+header_img: "https://images.unsplash.com/photo-1519397154350-533cea5b8bff?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2070&q=80"
 toc: true
 tags: ["vim", "nvim","text-editor",]
 categories: ["coding", "programming"]
@@ -14,9 +14,11 @@ comment: true
 
 # Why I think Vim is just better
 
+![Vim logo](https://download.logo.wine/logo/Vim_(text_editor)/Vim_(text_editor)-Logo.wine.png)
+
 ## What is Vim?
 
-According to the Vim's official website,
+According to the Vim's [official website](https://www.vim.org),
 Vim is a highly configurable text editor built to make creating and changing any kind of text very efficient. It is included as "vi" with most UNIX systems and with Apple OS X. 
 Also it is free & opensource.
 
@@ -33,18 +35,24 @@ Also it is free & opensource.
 
 ## Advantages over other text/code editors
 
-- It uses a mode based workflow.
+- It uses a mode based workflow - normal mode, insert mode, etc.
 - It can do everything with just the keyboard so you don't have to reach for the mouse.
 - It can be customised to the users needs, can even be configured to be used as a fully loaded IDE.
 
 ## Vim as IDE
 
-If configuring Vim seems like a daunting task, you can try some prebuilt forks of Vim based on Neovim like SpaceVim or LunarVim.
+![SpacVim home page](https://user-images.githubusercontent.com/13142418/176910121-8e7ca78f-8434-4ac7-9b02-08c4d15f8ad9.png)
+
+If configuring Vim seems like a daunting task, you can try some prebuilt forks of Vim based on Neovim like [SpaceVim](https://spacevim.org) or [LunarVim](https://www.lunarvim.org).
 
 ## How I use it
 
-![](./../../data/img/posts/03\ why\ vim\ is\ better/desktop\ setup.png)
+![desktop setup screenshot](/images/posts/03-why-vim-is-just-better/desktop_setup.png)
+
 I use 'iTerm2' instead of default terminal app on Macos, and Neovim which is a community supported verion of Vim.
-You can checkout configuration files for my setup here. [.config](https://github.com/Chaitanya-Shahare/.config)
+You can checkout configuration files for my setup [here](https://github.com/Chaitanya-Shahare/.config).
 
 ## Conclusion
+
+So to conclude Vim is overall a faster and a better text/code editor. I use it because of its efficiency & it makes me look like an hacker. I think you should give it a shot.
+
