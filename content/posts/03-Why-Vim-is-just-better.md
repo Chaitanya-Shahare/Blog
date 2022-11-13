@@ -49,7 +49,7 @@ If configuring Vim seems like a daunting task, you can try some prebuilt forks o
 
 ![desktop setup screenshot](/images/posts/03-why-vim-is-just-better/desktop_setup.png)
 
-I use 'iTerm2' instead of default terminal app on Macos, and Neovim which is a community supported verion of Vim.
+I use 'iTerm2' instead of default terminal app on MacOS, and Neovim which is a community supported version of Vim.
 You can checkout configuration files for my setup [here](https://github.com/Chaitanya-Shahare/.config).
 
 ## Conclusion
