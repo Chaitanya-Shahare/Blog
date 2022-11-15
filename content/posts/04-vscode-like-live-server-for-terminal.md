@@ -3,7 +3,7 @@ title: "Vscode Like Live Server for Terminal"
 date: 2022-11-15T10:38:55+05:30
 description: "How to install and use live server for neovim/vim or other code editor for website develoment."
 subtitle: ""
-header_img: "https://global.discourse-cdn.com/freecodecamp/original/3X/5/3/53ab9366b0d9df93abf8ebc51e4362ffd5c3d34d.gif"
+header_img: "/images/posts/04-vscode-like-live-server-for-terminal/header-img.gif"
 toc: true
 tags: ['vim', 'neovim', 'web development']
 categories: []
