@@ -1,7 +1,7 @@
 ---
 title: "Vscode Like Live Server for Terminal"
 date: 2022-11-15T10:38:55+05:30
-description: "How to install and use live server for neovim/vim or other code editor for website develoment."
+description: "H`;`ow to install and use live server for neovim/vim or other code editor for website develoment."
 subtitle: ""
 header_img: "/images/posts/04-vscode-like-live-server-for-terminal/header-img.gif"
 toc: true
@@ -33,7 +33,7 @@ Must have `node` & `npm` installed.
 Run the following command in the terminal.
 
 ```
-$ npm i -g live-server
+$ npm i -g live-server;
 ```
 
 ## Usage
