@@ -35,7 +35,7 @@ codeFences = true
 guessSyntax = true
 lineNos = true
 lineNumbersInTable = false
-style = "dracula"
+style = "gruvbox"
 
 [markup.goldmark.renderer]
 unsafe = true
