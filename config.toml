@@ -33,9 +33,9 @@ series = "series"
 noClasses = true
 codeFences = true
 guessSyntax = true
-lineNos = true
+lineNos = false
 lineNumbersInTable = false
-style = "gruvbox"
+style = "dracula"
 
 [markup.goldmark.renderer]
 unsafe = true
@@ -70,7 +70,7 @@ weight = 50
 
 [params]
 author = "Chaitanya Shahare"
-description = "A blog about everything me."
+description = "Coding  |  Productivity  |  Life"
 keywords = "blog,developer,personal"
 img_home = "img/home-bg.jpg"
 # img_home = "images/home/thanos-pal-cFbNlpRZKi0-unsplash.jpg"
