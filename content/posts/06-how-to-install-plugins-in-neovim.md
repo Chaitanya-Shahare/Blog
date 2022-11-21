@@ -5,6 +5,8 @@ description: "Using 'vim-plug' to install plugins in Neovim"
 draft: false
 subtitle: ""
 header_img: "/images/posts/06-how-to-install-plugins-in-neovim/neovim.png"
+images:
+- /images/posts/06-how-to-install-plugins-in-neovim/neovim.png
 toc: true
 tags: ['neovim']
 categories: ['coding']

@@ -5,6 +5,8 @@ description: "Using 'vim-plug' to install plugins in Neovim"
 draft: true
 subtitle: ""
 header_img: "images/banners/vim.png"
+images:
+- images/banners/vim.png
 toc: true
 tags: ['vim']
 categories: ['coding']

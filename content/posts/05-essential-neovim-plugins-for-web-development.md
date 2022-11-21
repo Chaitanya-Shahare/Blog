@@ -5,6 +5,8 @@ description: ""
 draft: true
 subtitle: ""
 header_img: "https://coolbackgrounds.io/images/backgrounds/black/pure-black-background-f82588d3.jpg"
+images:
+- https://coolbackgrounds.io/images/backgrounds/black/pure-black-background-f82588d3.jpg
 toc: true
 tags: ['neovim']
 categories: ['coding']

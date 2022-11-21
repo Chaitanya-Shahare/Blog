@@ -5,6 +5,8 @@ description: ""
 draft: false
 subtitle: ""
 header_img: "https://images.unsplash.com/photo-1519397154350-533cea5b8bff?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2070&q=80"
+images:
+- https://images.unsplash.com/photo-1519397154350-533cea5b8bff?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2070&q=80
 toc: true
 tags: ["vim", "neovim","text-editor",]
 categories: ["coding"]
