@@ -5,7 +5,7 @@ description: "How to install and use live server for neovim/vim or other code ed
 subtitle: ""
 header_img: "/images/posts/04-vscode-like-live-server-for-terminal/header-img.gif"
 images:
-- 
+- img/home-bg.jpg 
 toc: true
 tags: ['vim', 'neovim', 'web development']
 categories: []
