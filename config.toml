@@ -75,6 +75,7 @@ keywords = "blog,developer,personal"
 img_home = "img/home-bg.jpg"
 # img_home = "images/home/thanos-pal-cFbNlpRZKi0-unsplash.jpg"
 img_404 = "img/404-bg.jpg"
+images = ['img/home-bg.jpg']
 
 useFaviconGenerator = true
 
