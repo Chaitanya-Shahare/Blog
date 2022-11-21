@@ -6,8 +6,8 @@ draft: true
 subtitle: ""
 header_img: "https://coolbackgrounds.io/images/backgrounds/black/pure-black-background-f82588d3.jpg"
 toc: true
-tags: []
-categories: []
+tags: ['neovim']
+categories: ['coding']
 series: []
 comment: true
 ---
@@ -24,10 +24,11 @@ This is an auto-complete plugin which I feel is very important in any kind of de
 
 ## 2. Vim Surround
 
-
 ## 3. Vim Closetag
 
-## 4. Auto Pairs
+## 4. Vim Commentary
+
+## 5. Auto Pairs
 
 
 
