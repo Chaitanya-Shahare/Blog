@@ -18,6 +18,7 @@ Bash scripts can be used to automate bash shell commands, they have the extentio
 I personally use these to do some repetitive tasks like deploying a new post to this site.
 
 To run a bash script you need to use the following command syntax in the command line:
+
 ```bash
 sh ./address/scriptName.sh
 ```
