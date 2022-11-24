@@ -4,7 +4,7 @@ date: {{ .Date }}
 description: ""
 draft: true
 subtitle: ""
-header_img: "https://coolbackgrounds.io/images/backgrounds/black/pure-black-background-f82588d3.jpg"
+header_img: "/black-background.jpg"
 images:
 - default_opengraph.png
 toc: true

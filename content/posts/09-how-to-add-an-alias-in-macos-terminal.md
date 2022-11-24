@@ -4,7 +4,7 @@ date: 2022-11-24T18:36:29+05:30
 description: "Adding an alias to the zsh shell in MacOS"
 draft: false
 subtitle: ""
-header_img: "https://coolbackgrounds.io/images/backgrounds/black/pure-black-background-f82588d3.jpg"
+header_img: "/black-background.jpg"
 images:
 - default_opengraph.png
 toc: true
