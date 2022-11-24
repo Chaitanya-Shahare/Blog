@@ -6,7 +6,7 @@ draft: false
 subtitle: ""
 header_img: "https://coolbackgrounds.io/images/backgrounds/black/pure-black-background-f82588d3.jpg"
 images:
-- img/home-bg.jpg
+- default_opengraph.png
 toc: true
 tags: ["zsh"]
 categories: ["coding"]
