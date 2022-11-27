@@ -1,6 +1,6 @@
 ---
 title: "How to Install Apps Using Terminal in Ubuntu 22.10"
-date: 2022-11-28T04:38:36+05:30
+date: 2022-11-27T04:38:36+05:30
 description: ""
 draft: false
 subtitle: ""
