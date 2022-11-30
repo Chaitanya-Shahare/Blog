@@ -1,6 +1,6 @@
 ---
 title: "How to Install Alacritty on MacOS Ventura"
-date: 2022-11-30T15:34:54+05:30
+date: 2022-11-29T15:34:54+05:30
 description: ""
 draft: false
 subtitle: ""
