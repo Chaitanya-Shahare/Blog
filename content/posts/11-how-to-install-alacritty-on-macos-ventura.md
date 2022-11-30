@@ -51,4 +51,4 @@ $ brew install --cask alacritty
 
 - [Github repo](https://github.com/alacritty/alacritty)
 
-- [allacritty.org](https://alacritty.org)
+- [alacritty.org](https://alacritty.org)
