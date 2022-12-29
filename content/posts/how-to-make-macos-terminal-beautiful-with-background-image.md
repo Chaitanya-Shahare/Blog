@@ -6,7 +6,7 @@ draft: false
 subtitle: ""
 header_img: "/images/posts/15/banner.png"
 images:
-- /images/posts/15/banner.png
+- /images/posts/15/opengraph.png
 toc: true
 tags: [iterm2]
 categories: [macos]
