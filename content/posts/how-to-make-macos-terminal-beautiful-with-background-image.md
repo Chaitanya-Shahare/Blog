@@ -65,6 +65,8 @@ Binding an app to a desktop
 ![Desktop Keyboard Shortuts screenshot](/images/posts/15/shortcut.png)
 Desktop Keyboard Shortuts
 
+- Refer my blog post on split panes [here](https://blog.chaitanyashahare.com/posts/how-to-hide-split-pane-title-bars-in-iterm2-macos/).
+
 ## Final result
 
 ![Final result screenshot](/images/posts/15/final.png)

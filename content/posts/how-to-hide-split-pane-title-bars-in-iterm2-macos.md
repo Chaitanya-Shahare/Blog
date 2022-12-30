@@ -27,3 +27,13 @@ comment: true
 ## After
 
 ![Screenshot of the iTerm2 window without pane titles](/images/posts/14/withoutTitle.png)
+
+## Other tips
+
+- Split pane shortcuts
+  - `Cmd + d` - for splitting window vertically
+  - `Cmd + shift + d` - for splitting window horizontally
+
+## References
+
+- [Iterm2 Documentation](https://iterm2.com/documentation.html)
