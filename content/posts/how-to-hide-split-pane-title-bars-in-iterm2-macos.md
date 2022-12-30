@@ -32,7 +32,7 @@ comment: true
 
 - Split pane shortcuts
   - `Cmd + d` - for splitting window vertically
-  - `Cmd + shift + d` - for splitting window horizontally
+  - `Cmd + Shift + d` - for splitting window horizontally
 
 ## References
 
