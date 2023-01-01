@@ -4,9 +4,9 @@ date: 2023-01-01T22:42:47+05:30
 description: ""
 draft: false
 subtitle: ""
-header_img: "/black-background.jpg"
+header_img: "/images/posts/16/cover.png"
 images:
-- default_opengraph.png
+- /images/posts/16/opengraph.png
 toc: true
 tags: ['react']
 categories: ['coding']
