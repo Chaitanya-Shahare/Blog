@@ -23,7 +23,7 @@ nodejs & npm must be installed
 Use the following command in the terminal
 
 ```bash
-$ npx create-react-app dirName;
+$ npx create-react-app dirName
 ```
 
 This creates a directory with the name 'dirName', which has all the necessary files for a react project.
