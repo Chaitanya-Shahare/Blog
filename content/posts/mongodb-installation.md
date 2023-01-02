@@ -51,11 +51,15 @@ Installation is done.
 
 ### Start
 
+To start MongoDB, 
+
 ```
 brew services start mongodb-community@6.0
 ```
 
 ### Stop
+
+To stop MongoDB,
 
 ```
 brew services stop mongodb-community@6.0
