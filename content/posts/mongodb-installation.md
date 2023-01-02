@@ -6,7 +6,7 @@ draft: false
 subtitle: ""
 header_img: "/images/posts/17/cover.png"
 images:
-- /images/posts/17/cover.png
+- /images/posts/17/opengraph.png
 toc: true
 tags: ['mongodb']
 categories: ['macos']
