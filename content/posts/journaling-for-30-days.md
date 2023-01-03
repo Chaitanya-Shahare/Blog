@@ -20,7 +20,7 @@ I can see clearly what happend throughout the day and what could've been done be
 - **Day 2:** I think I'm going to love this after this challenge, 
   this is giving me a sense of clarity a bird's eye view at my day & life in general.
   So now I can better identify my problems & what concrete steps I can take to be better.
-- **Day 3:**
+- **Day 3:** It feels nice to get everything out of my chest, makes me more calm
 - **Day 4:**
 - **Day 5:**
 - **Day 6:**
