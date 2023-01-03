@@ -14,7 +14,7 @@ series: []
 comment: true
 ---
 
-## Prerequisites
+## Prerequisites 
 
 ### HomeBrew
 
