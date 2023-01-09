@@ -14,8 +14,8 @@ series: []
 comment: true
 ---
 
-Youtube-dl is a terminal application which lets you download youtube videos easily without ads and other bloat, 
-unlike other youtube video downloaders online.
+youtube-dl is a terminal application which lets you download YouTube videos easily without ads and other bloat, 
+unlike other YouTube video downloaders online.
 
 ## Prerequisites
 
@@ -34,11 +34,13 @@ brew install youtube-dl
 
 ## Downloading videos
 
-To download youtube videos using `youtube-dl`, use the following command:
+To download YouTube videos using `youtube-dl`, use the following command:
 
 ```
 youtube-dl 'youtube-url'
 ```
+
+Make sure to use quotes around the URL.
 
 ## Resources
 
