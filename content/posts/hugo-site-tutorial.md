@@ -140,3 +140,62 @@ hugo server
 ```
 
 You should be able to see live server
+
+
+## Editing archetypes/default.md
+
+Edit `portfolio/archetypes/default.md`
+
+Replace everything with the following
+
+
+```
+---
+title: "{{ replace .Name "-" " " | title }}"
+date: {{ .Date }}
+description: 
+topic: 
+link: ""
+image: "/images/"
+draft: true
+---
+```
+
+## Creating new project page 
+
+Use the following command in terminal in `portfolio` directory
+
+```
+hugo new projects/TodoApp.md
+```
+
+## Editing TodoApp.md
+
+You can find the new project file TodoApp.md in 
+
+`porfolio/content/projects/TodoApp.md`
+
+You can make edits like This
+
+```
+---
+title: "Todo"
+date: 2023-01-22T23:16:58+05:30
+description: 
+topic: 
+link: ""
+image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_kcLMIktvU572Oror07fF-45gRhf-_KVyPQ&usqp=CAU"
+draft: false
+---
+
+## This is a mardown file
+
+### this is heading 3
+
+- these are bullet points
+
+```
+
+Remember to change darft to false
+
+And you can preview it under the projects tab of the site.
