@@ -90,7 +90,7 @@ Hello, I am Chaitanya.
 
 This is my portfolio site.
 """
-  imageUrl = "/images/profile.jpeg"
+  imageUrl = "/images/profile.png"
   imageTitle = "my image"
 
     [[params.profileMode.buttons]]
