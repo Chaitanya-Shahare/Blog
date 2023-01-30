@@ -9,7 +9,7 @@ images:
 - /images/posts/20/opengraph.png
 toc: true
 tags: ['vim', 'neovim']
-categories: []
+categories: ["coding"]
 series: []
 comment: true
 ---
