@@ -8,7 +8,7 @@ header_img: "/images/posts/20/cover.png"
 images:
 - /images/posts/20/opengraph.png
 toc: true
-tags: ['vim', 'nvim']
+tags: ['vim', 'neovim']
 categories: []
 series: []
 comment: true
