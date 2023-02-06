@@ -2,7 +2,7 @@
 title: "How to SSH into MacOS from another device"
 date: 2023-02-06T23:09:52+05:30
 description: ""
-draft: false
+draft: true
 subtitle: ""
 header_img: "/black-background.jpg"
 images:
