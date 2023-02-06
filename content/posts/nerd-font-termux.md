@@ -28,7 +28,7 @@ Let’s get started!
 Run the following command in Termux:
 
 ```
-$ pkg install termux
+$ pkg install wget
 ```
 
 ## Wget nerd font
