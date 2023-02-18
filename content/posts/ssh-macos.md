@@ -8,8 +8,8 @@ header_img: "/black-background.jpg"
 images:
 - default_opengraph.png
 toc: true
-tags: []
-categories: []
+tags: ['ssh']
+categories: ['macos']
 series: []
 comment: true
 ---
