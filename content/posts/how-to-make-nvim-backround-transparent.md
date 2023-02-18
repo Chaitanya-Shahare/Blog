@@ -1,0 +1,26 @@
+---
+title: "How to Make Neovim Backround Transparent"
+date: 2023-02-18T15:40:21+05:30
+description: ""
+draft: false
+subtitle: ""
+header_img: "/images/posts/20/cover.png"
+images:
+- /images/posts/20/opengraph.png
+toc: true
+tags: ["neovim", "vim"]
+categories: []
+series: []
+comment: true
+---
+
+Add the following lines to your `.vimrc` for **Vim** and `init.vim` for **Neovim**
+
+```vimscript
+highlight Normal guibg=none
+highlight NonText guibg=none
+highlight Normal ctermbg=none
+highlight NonText ctermbg=none
+```
+
+This should make your Vim / Neovim background transparent.
