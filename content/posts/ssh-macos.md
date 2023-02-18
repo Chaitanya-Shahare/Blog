@@ -2,7 +2,7 @@
 title: "How to SSH into MacOS from another device"
 date: 2023-02-06T23:09:52+05:30
 description: ""
-draft: true
+draft: false
 subtitle: ""
 header_img: "/black-background.jpg"
 images:
@@ -16,7 +16,7 @@ comment: true
 
 SSH (Secure Shell) is a protocol used for secure communication between two devices over a network.
 It is commonly used to connect to remote servers or to control other devices.
-In this article, we will show you how to SSH into a macOS device from another device, such as a Windows PC, Linux machine, or another macOS device.
+In this article, I will show you how to SSH into a macOS device from another device, such as a Windows PC, Linux machine, or another macOS device.
 
 ## Step 1: Enable SSH on the Target macOS Device
 
