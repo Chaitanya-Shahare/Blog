@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  
+  
+    
+  
+
+  <title>Mongodb Commands for Beginners | Chaitanya&#39;s blog</title>
+
+  
+  <meta name="author" content="Chaitanya Shahare">
+  
+  <meta name="description" content="reference CodeWithHarry video -&gt; https://youtu.be/oSIv-E60NiU Official Documentation -&gt; https://www.mongodb.com/docs/ what is MongoDb? production ready database
+document based database
+difference between mongo and mongod mongo : command line shell mongod : mongo daemon, hosts the process comparison of mongodb with mysql sql equivalent to tables in excel sql mongodb database database tables collections rows documents (BSON) columns fields install mongodb mongodb community server mongodb compass capped collection -&gt; limiting the number of documents">
+  <meta name="keywords" content="blog,developer,personal">
+
+  <meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://blog.chaitanyashahare.com/default_opengraph.png"/>
+
+<meta name="twitter:title" content="Mongodb Commands for Beginners"/>
+<meta name="twitter:description" content="reference CodeWithHarry video -&gt; https://youtu.be/oSIv-E60NiU Official Documentation -&gt; https://www.mongodb.com/docs/ what is MongoDb? production ready database
+document based database
+difference between mongo and mongod mongo : command line shell mongod : mongo daemon, hosts the process comparison of mongodb with mysql sql equivalent to tables in excel sql mongodb database database tables collections rows documents (BSON) columns fields install mongodb mongodb community server mongodb compass capped collection -&gt; limiting the number of documents"/>
+
+  <meta property="og:title" content="Mongodb Commands for Beginners" />
+<meta property="og:description" content="reference CodeWithHarry video -&gt; https://youtu.be/oSIv-E60NiU Official Documentation -&gt; https://www.mongodb.com/docs/ what is MongoDb? production ready database
+document based database
+difference between mongo and mongod mongo : command line shell mongod : mongo daemon, hosts the process comparison of mongodb with mysql sql equivalent to tables in excel sql mongodb database database tables collections rows documents (BSON) columns fields install mongodb mongodb community server mongodb compass capped collection -&gt; limiting the number of documents" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://blog.chaitanyashahare.com/posts/mongodb-commands-for-beginners/" /><meta property="og:image" content="https://blog.chaitanyashahare.com/default_opengraph.png" /><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2023-04-07T12:01:33+05:30" />
+<meta property="article:modified_time" content="2023-04-07T12:01:33+05:30" />
+
+
+  <link rel="stylesheet" href="/css/bootstrap.min.css"  crossorigin="anonymous">
+  
+  <link href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.min.css" rel="stylesheet"
+    type="text/css">
+
+  
+  
+  <link rel="stylesheet" href="/sass/main.css">
+
+  
+  <link rel="stylesheet" href="/zoomjs/zoom.min.css">
+
+  
+
+  <script src=/js/lazysizes.min.js></script>
+
+  
+  
+
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  
+
+</head>
+
+
+
+<body ontouchstart="">
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+
+  
+  
+
+
+
+
+
+<nav class="navbar navbar-default navbar-custom navbar-fixed-top ">
+  <div class="container-fluid">
+    
+    <div class="navbar-header page-scroll">
+      <button type="button" class="navbar-toggle">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="https://blog.chaitanyashahare.com/">Chaitanya&#39;s blog</a>
+    </div>
+    
+    <div id="huxblog_navbar">
+      <div class="navbar-collapse">
+        <ul class="nav navbar-nav navbar-right">
+          
+          <li><a href="/" title="Home">Home</a></li>
+          
+          <li><a href="/archive/" title="Archive">Archive</a></li>
+          
+          <li><a href="/about/" title="About">About</a></li>
+          
+
+          <li class="search-icon">
+            <a href="javascript:void(0)">
+              <i class="fa fa-search"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+  </div>
+  
+</nav>
+<script>
+  
+  
+  
+  var $body = document.body;
+  var $toggle = document.querySelector(".navbar-toggle");
+  var $navbar = document.querySelector("#huxblog_navbar");
+  var $collapse = document.querySelector(".navbar-collapse");
+
+  var __HuxNav__ = {
+    close: function () {
+      $navbar.className = " ";
+      
+      setTimeout(function () {
+        
+        if ($navbar.className.indexOf("in") < 0) {
+          $collapse.style.height = "0px";
+        }
+      }, 400);
+    },
+    open: function () {
+      $collapse.style.height = "auto";
+      $navbar.className += " in";
+    },
+  };
+
+  
+  $toggle.addEventListener("click", function (e) {
+    if ($navbar.className.indexOf("in") > 0) {
+      __HuxNav__.close();
+    } else {
+      __HuxNav__.open();
+    }
+  });
+
+  
+
+  document.addEventListener("click", function (e) {
+    if (e.target == $toggle) return;
+    if (e.target.className == "icon-bar") return;
+    __HuxNav__.close();
+  });
+</script>
+  
+<div class="search-page">
+  <div class="search-icon-close-container">
+    <span class="search-icon-close">
+      <i class="fa fa-chevron-down"></i>
+    </span>
+  </div>
+  <div class="search-main container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <form></form>
+        <input type="text" id="search-input" placeholder="$ grep...">
+        </form>
+        <div id="search-results" class="mini-post-list"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+  
+
+
+<style type="text/css">
+  header.intro-header {
+    position: relative;
+    background-image: url('/black-background.jpg');
+  }
+</style>
+
+<header class="intro-header ">
+
+  <div class="header-mask"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <div class="post-heading">
+          <div class="tags">
+            
+            <a class="tag" href="/tags/mongodb/" title="mongodb">mongodb</a>
+            
+          </div>
+          <h1>Mongodb Commands for Beginners</h1>
+          <h2 class="subheading"></h2>
+          <span class="meta">
+            Posted by  Chaitanya Shahare 
+            on Fri, Apr 7, 2023
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+  
+
+
+<article>
+  <div class="container">
+    <div class="row">
+
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              post-container">
+        <h2 id="reference">reference<a class="anchorjs-link" href="#reference"></a></h2><ul>
+<li>CodeWithHarry video -&gt; <a href="https://youtu.be/oSIv-E60NiU" target="_blank">https://youtu.be/oSIv-E60NiU</a></li>
+<li>Official Documentation -&gt; <a href="https://www.mongodb.com/docs/" target="_blank">https://www.mongodb.com/docs/</a></li>
+</ul>
+<h2 id="what-is-mongodb">what is MongoDb?<a class="anchorjs-link" href="#what-is-mongodb"></a></h2><ul>
+<li>
+<p>production ready database</p>
+</li>
+<li>
+<p>document based database</p>
+</li>
+</ul>
+<h2 id="difference-between-mongo-and-mongod">difference between mongo and mongod<a class="anchorjs-link" href="#difference-between-mongo-and-mongod"></a></h2><ul>
+<li>mongo : command line shell</li>
+<li>mongod : mongo daemon, hosts the process</li>
+</ul>
+<h2 id="comparison-of-mongodb-with-mysql">comparison of mongodb with mysql<a class="anchorjs-link" href="#comparison-of-mongodb-with-mysql"></a></h2><ul>
+<li>sql equivalent to tables in excel</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>sql</th>
+<th>mongodb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>database</td>
+<td>database</td>
+</tr>
+<tr>
+<td>tables</td>
+<td>collections</td>
+</tr>
+<tr>
+<td>rows</td>
+<td>documents (BSON)</td>
+</tr>
+<tr>
+<td>columns</td>
+<td>fields</td>
+</tr>
+</tbody>
+</table>
+<h2 id="install-mongodb">install mongodb<a class="anchorjs-link" href="#install-mongodb"></a></h2><ul>
+<li>mongodb community server</li>
+<li>mongodb compass</li>
+</ul>
+<blockquote>
+<p>capped collection -&gt; limiting the number of documents</p>
+</blockquote>
+<ul>
+<li>bson has more types than json</li>
+</ul>
+<h2 id="basic-commands">basic commands<a class="anchorjs-link" href="#basic-commands"></a></h2><h3 id="database-commands">Database commands<a class="anchorjs-link" href="#database-commands"></a></h3><ul>
+<li>View all databases
+<code>show dbs;</code></li>
+<li>Make a new database or switch to a database
+<code>use comments</code></li>
+<li>Show which database
+<code>db</code></li>
+<li>Delete database
+<code>db.dropDatabase()</code></li>
+</ul>
+<h3 id="collection-commands">Collection commands<a class="anchorjs-link" href="#collection-commands"></a></h3><ul>
+<li>Show all collections
+<code>show collections</code></li>
+<li>Make a new collection named comments
+<code>db.createCollection('myComments')</code></li>
+<li>Delete a collection
+<code>db.&lt;name_of_collection&gt;.drop()</code></li>
+</ul>
+<h3 id="rows-columns">Rows columns<a class="anchorjs-link" href="#rows-columns"></a></h3><ul>
+<li>
+<p>Show all rows in the collection
+<code>db.&lt;name_of_collection&gt;.find()</code></p>
+</li>
+<li>
+<p>Find first row matching the object
+<code>db.&lt;name_of_collection&gt;.find({name: &quot;Chaitanya&quot;})</code></p>
+</li>
+<li>
+<p>Show all rows in the collection (prettified)
+<code>db.&lt;name_of_collection&gt;.find().pretty()</code></p>
+</li>
+<li>
+<p>Search for rows
+<code>db.&lt;name_of_collection&gt;.find({lang: 'Python'})</code></p>
+</li>
+<li>
+<p>Limit find results
+<code>db.&lt;name_of_collection&gt;.find().limit(2)</code></p>
+</li>
+<li>
+<p>Insert one Row
+<code>db.&lt;name_of_collection&gt;.insert({ 'name': 'Chaitanya', 'lang': 'JavaScript', 'member_since': 2018 })</code></p>
+</li>
+<li>
+<p>Insert many Rows
+`db.&lt;name_of_collection&gt;.insertMany([
+{
+&rsquo;name&rsquo;: &lsquo;Chaitanya&rsquo;,
+&rsquo;lang&rsquo;: &lsquo;JavaScript&rsquo;,
+&lsquo;member_since&rsquo;: 2018
+},
+{
+&rsquo;name&rsquo;: &lsquo;Shahare&rsquo;,
+&rsquo;lang&rsquo;: &lsquo;Python&rsquo;,
+&lsquo;member_since&rsquo;: 2018
+},
+{
+&rsquo;name&rsquo;: &lsquo;Chaitanya&rsquo;,
+&rsquo;lang&rsquo;: &lsquo;JavaScript&rsquo;,
+&lsquo;member_since&rsquo;: 2018
+},</p>
+<p>])`</p>
+</li>
+<li>
+<p>Delete Row
+<code>db.&lt;name_of_collection&gt;.remove({name: &quot;shahare&quot;})</code></p>
+</li>
+<li>
+<p>Count the number of rows in the output
+<code>db.&lt;name_of_collection&gt;.find().count()</code></p>
+</li>
+<li>
+<p>Sorting
+<code>db.&lt;name_of_collection&gt;.find().sort({member_since: -1}).pretty()</code></p>
+</li>
+<li>
+<p>Update a rows
+<code>db.&lt;name_of_collection&gt;.update({name: 'Chaitanya'}, { 'name': 'Chaitanya', 'lang': 'C++', 'member_since': 2009 })</code></p>
+</li>
+<li>
+<p>If you want to make a new object, if no matches are found, add a option
+<code>db.&lt;name_of_collection&gt;.update({name: 'Chaitanya'}, { 'name': 'Chaitanya', 'lang': 'C++', 'member_since': 2009 }, {upsert: true})</code></p>
+</li>
+</ul>
+<h3 id="update-operators">Update operators<a class="anchorjs-link" href="#update-operators"></a></h3><ul>
+<li>Increment update operator <code>$inc</code>
+<code>db.&lt;name_of_collection&gt;.update({name: 'shahare'}, {$inc: { member_since: 2 }})</code></li>
+<li>Rename update operator <code>$rename</code>
+<code>db.&lt;name_of_collection&gt;.update({name: 'shahare'}, {$rename: { member_since: 2 }})</code></li>
+</ul>
+<h3 id="filters">Filters<a class="anchorjs-link" href="#filters"></a></h3><ul>
+<li>Less than <code>$lt</code>
+<code>db.&lt;name_of_collection&gt;.find({ member_since: {$lt: 90} })</code></li>
+<li>Less than equal to <code>$lte</code>
+<code>db.&lt;name_of_collection&gt;.find({ member_since: {$lte: 90} })</code></li>
+<li>Greater than <code>$gt</code>
+<code>db.&lt;name_of_collection&gt;.find({ member_since: {$gt: 90} })</code></li>
+<li>Greater than equal to <code>$gte</code>
+<code>db.&lt;name_of_collection&gt;.find({ member_since: {$gte: 90} })</code></li>
+</ul>
+<h2 id="mongodb-atlas">MongoDb atlas<a class="anchorjs-link" href="#mongodb-atlas"></a></h2><ul>
+<li>MongoDb on cloud</li>
+<li>Organisation &gt; Project &gt; Cluster</li>
+<li>Database user</li>
+<li>Connect via react/compass</li>
+<li>Add a connection IP</li>
+<li>Connection string</li>
+</ul>
+
+
+        <hr style="visibility: hidden;" />
+        <ul class="pager">
+          
+          <li class="previous">
+            <a href="/posts/how-to-make-nvim-backround-transparent/" data-toggle="tooltip" data-placement="top" title="How to Make Neovim Backround Transparent">
+              Previous<br>
+              <span>How to Make Neovim Backround Transparent</span>
+            </a>
+          </li>
+          
+          
+        </ul>
+        <hr style="visibility: hidden;" />
+
+        
+        
+
+
+
+<div class="giscus" id="comments"></div>
+<script src="https://giscus.app/client.js" 
+  data-repo="Chaitanya-Shahare/blog-site-comments" 
+  data-repo-id="R_kgDOIa6SGg"
+  data-category="Announcements"
+  data-category-id="DIC_kwDOIa6SGs4CSgt4"
+  data-mapping="pathname"
+  data-strict="0" 
+  data-reactions-enabled="1" 
+  data-emit-metadata="0" 
+  data-input-position="top"
+  data-theme="light_tritanopia"
+  data-lang="en"
+  crossorigin="anonymous"
+  async>
+  </script>
+
+
+
+
+      </div>
+
+      
+      
+      
+      <div class="
+              col-lg-2 col-lg-offset-0
+              visible-lg-block
+              sidebar-container
+              catalog-container">
+        <div class="side-catalog">
+          <hr class="hidden-sm hidden-xs">
+          <h5>
+            <a class="catalog-toggle" href="#">CATALOG</a>
+          </h5>
+          <ul class="catalog-body"></ul>
+        </div>
+      </div>
+      
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              sidebar-container">
+
+        
+        
+        <section>
+  
+  
+  <hr class="hidden-sm hidden-xs">
+  
+  <h5>FEATURED TAGS</h5>
+  <div class="tags">
+    
+    <a href="/tags/bash/">bash</a>
+    
+    <a href="/tags/front-end/">front end</a>
+    
+    <a href="/tags/html/">html</a>
+    
+    <a href="/tags/iterm2/">iterm2</a>
+    
+    <a href="/tags/linux/">linux</a>
+    
+    <a href="/tags/macos/">macos</a>
+    
+    <a href="/tags/mongodb/">mongodb</a>
+    
+    <a href="/tags/mysql/">mysql</a>
+    
+    <a href="/tags/neovim/">neovim</a>
+    
+    <a href="/tags/react/">react</a>
+    
+    <a href="/tags/ssh/">ssh</a>
+    
+    <a href="/tags/terminal/">terminal</a>
+    
+    <a href="/tags/termux/">termux</a>
+    
+    <a href="/tags/text-editor/">text-editor</a>
+    
+    <a href="/tags/ubuntu/">ubuntu</a>
+    
+    <a href="/tags/utility/">utility</a>
+    
+    <a href="/tags/vim/">vim</a>
+    
+    <a href="/tags/web-development/">web development</a>
+    
+    <a href="/tags/zsh/">zsh</a>
+    
+  </div>
+</section>
+
+        
+        
+
+      </div>
+    </div>
+  </div>
+</article>
+
+
+
+  
+<footer>
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+				
+				
+
+
+<ul class="list-inline text-center">
+	
+
+		
+		<li>
+			<a target="_blank" href="https://github.com/Chaitanya-Shahare">
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-github fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+		
+		<li>
+			<a target="_blank" href="https://www.linkedin.com/in/cs03/">
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+		
+		<li>
+			<a href="https://twitter.com/ChaiitanyaS">
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-twitter fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+		
+		<li>
+			<a href="https://instagram.com/chaitanya_shahare_">
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+		
+		<li>
+			<a href="mailto:shaharechaitanya3@gmail.com">
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+		
+
+		
+
+		
+
+		
+		<li>
+			<a href=/index.xml>
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-rss fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+	</ul>
+
+				<p class="copyright text-muted">
+					2022 | Chaitanya Shahare
+					<br>
+					
+				</p>
+			</div>
+		</div>
+	</div>
+</footer>
+
+<script src=/js/jquery.min.js></script>
+<script src=/js/bootstrap.min.js crossorigin="anonymous"></script>
+
+
+
+<script src="/js/hux-blog.min.c4ea77041cd3edbfc8b2622cd887a9a5d8760a4162d14489e36d2a3fa4c90172.js"></script>
+
+
+<script src=/js/simple-jekyll-search.min.js></script>
+
+
+<script src="/js/search.min.53bce5da475b4d362500e5ce5dddfa22e20e1b9018777411d2020b4b839c9310.js"></script>
+
+
+
+
+
+
+<script type="text/javascript">
+	function generateCatalog(selector) {
+		_containerSelector = 'div.post-container'
+		
+		var P = $(_containerSelector), a, n, t, l, i, c;
+		a = P.find('h1,h2,h3,h4');
+		
+		$(selector).html('')
+		
+		a.each(function () {
+			n = $(this).prop('tagName').toLowerCase();
+			i = "#" + $(this).prop('id');
+			t = $(this).text();
+			c = $('<a href="' + i + '" rel="nofollow">' + t + '</a>');
+			l = $('<li class="' + n + '_nav"></li>').append(c);
+			$(selector).append(l);
+		});
+		return true;
+	}
+
+	generateCatalog(".catalog-body");
+
+	
+	$(".catalog-toggle").click((function (e) {
+		e.preventDefault();
+		$('.side-catalog').toggleClass("fold")
+	}))
+</script>
+
+
+<script type="text/javascript" src='/js/jquery.nav.min.ade6bde8f9fcc6a4b40852cb892e9f5912340ab8fe1305149d917fdd16fffd8d.js'></script>
+<script>
+	$(document).ready(function () {
+		$('.catalog-body').onePageNav({
+			currentClass: "active",
+			changeHash: !1,
+			easing: "swing",
+			filter: "",
+			scrollSpeed: 700,
+			scrollOffset: 0,
+			scrollThreshold: .2,
+			begin: null,
+			end: null,
+			scrollChange: null,
+			padding: 80
+		});
+	});
+</script>
+
+
+
+
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ERBHSP8QM4"></script>
+<script>
+var doNotTrack = false;
+if (!doNotTrack) {
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+	gtag('config', 'G-ERBHSP8QM4', { 'anonymize_ip': false });
+}
+</script>
+
+
+
+
+<script src="/zoomjs/zoom.min.js"></script>
+
+</body>
+
+</html>
