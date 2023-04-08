@@ -17,6 +17,7 @@ comment: true
 ## reference
 - CodeWithHarry video -> https://youtu.be/oSIv-E60NiU
 - Official Documentation -> https://www.mongodb.com/docs/
+- freeCodeCamp getting started -> https://www.freecodecamp.org/news/get-started-with-mongodb-atlas/
 
 ## what is MongoDb?
 
