@@ -4,9 +4,9 @@ date: 2023-05-08T20:09:33+05:30
 description: ""
 draft: false
 subtitle: ""
-header_img: "/black-background.jpg"
+header_img: "/images/posts/mos/banner.png"
 images:
-- default_opengraph.png
+- /images/posts/mos/opengraph.png
 toc: true
 tags: []
 categories: []
@@ -24,7 +24,7 @@ trackpad or Apple Mouse provides
 
 - Download an utility called **Mos** from [here](https://mos.caldis.me).
 - Install it and add it to start at login.
-- Open the the app and turn on smooth scrolling.
+- Open the app and turn on smooth scrolling.
 
 ## Conclusion
 
