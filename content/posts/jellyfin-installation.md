@@ -1,12 +1,12 @@
 ---
 title: "Stream Your Media Content with Ease: How to Install Jellyfin on Ubuntu 22.04"
-date: 2023-03-10T23:42:39+05:30
+date: 2023-05-10
 description: ""
-draft: true
+draft: false
 subtitle: ""
-header_img: "/black-background.jpg"
+header_img: "/images/posts/jellyfin-installation/banner.png"
 images:
-- default_opengraph.png
+- /images/posts/jellyfin-installation/opengraph.png
 toc: true
 tags: ["utility"]
 categories: ["linux"]
