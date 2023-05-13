@@ -6,7 +6,7 @@ draft: false
 subtitle: ""
 header_img: "/images/posts/git/banner.png"
 images:
-- /images/posts/git/banner.png
+- /images/posts/git/opengraph.png
 toc: true
 tags: []
 categories: []
