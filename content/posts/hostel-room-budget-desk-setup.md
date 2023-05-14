@@ -139,6 +139,12 @@ It is pretty self-explanatory, I have a _Samsung Galaxy M51_.
 
 I got it from Amazon at a pretty low price, it gets the job done.
 
+### Diary
+
+![ diary ](/images/posts/desk-setup/diary.jpg)
+
+I use it to write my daily goals and checklists of things I need to get done.
+
 ### MIDI Keyboard
 
 ![ midi keyboard ](/images/posts/desk-setup/midi-keyboard.jpg)
