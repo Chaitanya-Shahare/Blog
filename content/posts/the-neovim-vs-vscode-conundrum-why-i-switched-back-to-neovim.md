@@ -1,6 +1,6 @@
 ---
 title: "The Neovim vs Vscode Conundrum Why I Switched Back to Neovim"
-date: 2023-05-14T19:34:35+05:30
+date: 2023-05-15T12:34:35+05:30
 description: ""
 draft: false
 subtitle: ""
