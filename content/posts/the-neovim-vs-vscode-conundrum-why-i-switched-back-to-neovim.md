@@ -14,7 +14,7 @@ series: []
 comment: true
 ---
 
-## Introduction
+<!-- ## Introduction -->
 
 I've been always obsessed with efficiency and getting things done faster.
 Right about when I was getting started with coding in my 2nd semester I discovered Vim.
