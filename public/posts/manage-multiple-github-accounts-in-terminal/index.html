@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  
+  
+    
+  
+
+  <title>Unlocking the Power of Multiple GitHub Accounts: Mastering Terminal Configuration | Chaitanya&#39;s blog</title>
+
+  
+  <meta name="author" content="Chaitanya Shahare">
+  
+  <meta name="description" content="Introduction:Using multiple GitHub accounts is a common scenario for developers who work on personal and professional projects simultaneously. However, managing these accounts within your terminal can be a bit tricky. In this guide, I will walk you through the process of adding multiple GitHub accounts to your terminal and configuring them correctly, ensuring a seamless experience when working on different projects. So let&rsquo;s dive in and learn how to manage multiple GitHub accounts effortlessly.">
+  <meta name="keywords" content="blog,developer,personal">
+
+  <meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://blog.chaitanyashahare.com/images/posts/git/opengraph.png"/>
+
+<meta name="twitter:title" content="Unlocking the Power of Multiple GitHub Accounts: Mastering Terminal Configuration"/>
+<meta name="twitter:description" content="Introduction:Using multiple GitHub accounts is a common scenario for developers who work on personal and professional projects simultaneously. However, managing these accounts within your terminal can be a bit tricky. In this guide, I will walk you through the process of adding multiple GitHub accounts to your terminal and configuring them correctly, ensuring a seamless experience when working on different projects. So let&rsquo;s dive in and learn how to manage multiple GitHub accounts effortlessly."/>
+
+  <meta property="og:title" content="Unlocking the Power of Multiple GitHub Accounts: Mastering Terminal Configuration" />
+<meta property="og:description" content="Introduction:Using multiple GitHub accounts is a common scenario for developers who work on personal and professional projects simultaneously. However, managing these accounts within your terminal can be a bit tricky. In this guide, I will walk you through the process of adding multiple GitHub accounts to your terminal and configuring them correctly, ensuring a seamless experience when working on different projects. So let&rsquo;s dive in and learn how to manage multiple GitHub accounts effortlessly." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://blog.chaitanyashahare.com/posts/manage-multiple-github-accounts-in-terminal/" /><meta property="og:image" content="https://blog.chaitanyashahare.com/images/posts/git/opengraph.png" /><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2023-06-13T08:55:58+05:30" />
+<meta property="article:modified_time" content="2023-06-13T08:55:58+05:30" />
+
+
+  <link rel="stylesheet" href="/css/bootstrap.min.css"  crossorigin="anonymous">
+  
+  <link href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.min.css" rel="stylesheet"
+    type="text/css">
+
+  
+  
+  <link rel="stylesheet" href="/sass/main.css">
+
+  
+  <link rel="stylesheet" href="/zoomjs/zoom.min.css">
+
+  
+
+  <script src=/js/lazysizes.min.js></script>
+
+  
+  
+
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  
+
+</head>
+
+
+
+<body ontouchstart="">
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+
+  
+  
+
+
+
+
+
+<nav class="navbar navbar-default navbar-custom navbar-fixed-top ">
+  <div class="container-fluid">
+    
+    <div class="navbar-header page-scroll">
+      <button type="button" class="navbar-toggle">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="https://blog.chaitanyashahare.com/">Chaitanya&#39;s blog</a>
+    </div>
+    
+    <div id="huxblog_navbar">
+      <div class="navbar-collapse">
+        <ul class="nav navbar-nav navbar-right">
+          
+          <li><a href="/" title="Home">Home</a></li>
+          
+          <li><a href="/archive/" title="Archive">Archive</a></li>
+          
+          <li><a href="/about/" title="About">About</a></li>
+          
+
+          <li class="search-icon">
+            <a href="javascript:void(0)">
+              <i class="fa fa-search"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+  </div>
+  
+</nav>
+<script>
+  
+  
+  
+  var $body = document.body;
+  var $toggle = document.querySelector(".navbar-toggle");
+  var $navbar = document.querySelector("#huxblog_navbar");
+  var $collapse = document.querySelector(".navbar-collapse");
+
+  var __HuxNav__ = {
+    close: function () {
+      $navbar.className = " ";
+      
+      setTimeout(function () {
+        
+        if ($navbar.className.indexOf("in") < 0) {
+          $collapse.style.height = "0px";
+        }
+      }, 400);
+    },
+    open: function () {
+      $collapse.style.height = "auto";
+      $navbar.className += " in";
+    },
+  };
+
+  
+  $toggle.addEventListener("click", function (e) {
+    if ($navbar.className.indexOf("in") > 0) {
+      __HuxNav__.close();
+    } else {
+      __HuxNav__.open();
+    }
+  });
+
+  
+
+  document.addEventListener("click", function (e) {
+    if (e.target == $toggle) return;
+    if (e.target.className == "icon-bar") return;
+    __HuxNav__.close();
+  });
+</script>
+  
+<div class="search-page">
+  <div class="search-icon-close-container">
+    <span class="search-icon-close">
+      <i class="fa fa-chevron-down"></i>
+    </span>
+  </div>
+  <div class="search-main container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <form></form>
+        <input type="text" id="search-input" placeholder="$ grep...">
+        </form>
+        <div id="search-results" class="mini-post-list"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+  
+
+
+<style type="text/css">
+  header.intro-header {
+    position: relative;
+    background-image: url('/images/posts/git/banner.png');
+  }
+</style>
+
+<header class="intro-header ">
+
+  <div class="header-mask"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <div class="post-heading">
+          <div class="tags">
+            
+            <a class="tag" href="/tags/git/" title="git">git</a>
+            
+          </div>
+          <h1>Unlocking the Power of Multiple GitHub Accounts: Mastering Terminal Configuration</h1>
+          <h2 class="subheading"></h2>
+          <span class="meta">
+            Posted by  Chaitanya Shahare 
+            on Tue, Jun 13, 2023
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+  
+
+
+<article>
+  <div class="container">
+    <div class="row">
+
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              post-container">
+        <h2 id="introduction">Introduction:<a class="anchorjs-link" href="#introduction"></a></h2><p>Using multiple GitHub accounts is a common scenario for developers who work on personal and professional projects simultaneously. However, managing these accounts within your terminal can be a bit tricky. In this guide, I will walk you through the process of adding multiple GitHub accounts to your terminal and configuring them correctly, ensuring a seamless experience when working on different projects. So let&rsquo;s dive in and learn how to manage multiple GitHub accounts effortlessly.</p>
+<h2 id="step-1-generating-ssh-keys">Step 1: Generating SSH Keys<a class="anchorjs-link" href="#step-1-generating-ssh-keys"></a></h2><p>The first step is to generate SSH keys for each of your GitHub accounts. Open
+your terminal and navigate to the <code>.ssh</code> directory using the command</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>cd ~/.ssh
+</span></span></code></pre></div><p>Once you&rsquo;re in the directory, use the command</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>ssh-keygen -t rsa -b 4096 -C &#34;name&#34;
+</span></span></code></pre></div><p>to generate the SSH key. Make sure to provide a unique
+name for each key to differentiate between accounts.</p>
+<h2 id="step-2-configuring-ssh-keys">Step 2: Configuring SSH Keys<a class="anchorjs-link" href="#step-2-configuring-ssh-keys"></a></h2><ul>
+<li>
+<p>After generating the SSH keys, you will find 2 files for each key in the <code>.ssh</code> directory. Now it&rsquo;s time to set up the SSH keys with the appropriate GitHub accounts. Copy the public key (<code>.pub</code>) and add it to your GitHub account in browser.</p>
+</li>
+<li>
+<p>Create a <code>config</code> file in the <code>.ssh</code> directory using the command</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>$ touch ~/.ssh/config
+</span></span></code></pre></div></li>
+<li>
+<p>Open the <code>config</code> file and add the following configurations for each account:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>Host github.com-personal
+</span></span><span style="display:flex;"><span>	 HostName github.com
+</span></span><span style="display:flex;"><span>	 User git
+</span></span><span style="display:flex;"><span>	 IdentityFile ~/.ssh/id_rsa_personal
+</span></span><span style="display:flex;"><span>Host github.com-work
+</span></span><span style="display:flex;"><span>	 HostName github.com
+</span></span><span style="display:flex;"><span>	 User git
+</span></span><span style="display:flex;"><span>	 IdentityFile ~/.ssh/id_rsa_work
+</span></span></code></pre></div></li>
+</ul>
+<h2 id="step-3-configuring-git">Step 3: Configuring Git<a class="anchorjs-link" href="#step-3-configuring-git"></a></h2><ul>
+<li>
+<p>Next, navigate to your home directory using the command <code>cd</code> and create a <code>.gitconfig</code> file using <code>touch .gitconfig</code>. Open the <code>.gitconfig</code> file and add the following configuration:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>[user]
+</span></span><span style="display:flex;"><span>	name = &lt;name&gt;
+</span></span><span style="display:flex;"><span>	email = &lt;email&gt;
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>[includeIf &#34;gitdir:~/work/&#34;]
+</span></span><span style="display:flex;"><span>	path = ~/.gitconfig-work
+</span></span></code></pre></div><p>Make sure to replace <code>&lt;name&gt;</code> and <code>&lt;email&gt;</code> with your personal information.</p>
+</li>
+<li>
+<p>Also create <code>.gitconfig-work</code> with <code>touch ~/.gitconfig-work</code> and write it with the following configuration</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>[user]
+</span></span><span style="display:flex;"><span>	name = &lt;name&gt;
+</span></span><span style="display:flex;"><span>	email = &lt;email&gt;
+</span></span></code></pre></div><p>Make sure to replace <code>&lt;name&gt;</code> and <code>&lt;email&gt;</code> with your work information.</p>
+</li>
+</ul>
+<h2 id="step-4-adding-ssh-keys">Step 4: Adding SSH Keys<a class="anchorjs-link" href="#step-4-adding-ssh-keys"></a></h2><p>To add the SSH keys to your terminal, navigate to the <code>.ssh</code> directory using
+the command <code>cd .ssh</code>. Once inside the directory, clear any existing identities
+using <code>ssh-add -D</code>. Then, add one identity at a time using the following
+commands:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>ssh-add id_rsa_personal
+</span></span><span style="display:flex;"><span>ssh-add id_rsa_work
+</span></span></code></pre></div><p>You can verify the added identities using <code>ssh-add -l</code>.</p>
+<h2 id="step-5-testing-ssh-connection">Step 5: Testing SSH Connection<a class="anchorjs-link" href="#step-5-testing-ssh-connection"></a></h2><p>To ensure that the SSH keys are set up correctly, you can test the connection
+for each GitHub account. Use the command <code>ssh -T github.com-&lt;name&gt;</code> for each
+account, replacing <code>&lt;name&gt;</code> with the appropriate account name. This will verify
+if the SSH key is correctly associated with the respective GitHub account.</p>
+<h2 id="step-6-cloning-repositories">Step 6: Cloning Repositories<a class="anchorjs-link" href="#step-6-cloning-repositories"></a></h2><p>When cloning a repository, make sure to use the SSH link and specify the GitHub
+account name. For example:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>git clone git@github.com-&lt;name&gt;:&lt;username&gt;/&lt;repo&gt;.git
+</span></span></code></pre></div><p>Replace <code>&lt;name&gt;</code> with the appropriate account name, <code>&lt;username&gt;</code> with your
+GitHub username, and <code>&lt;repo&gt;</code> with the repository name.</p>
+<h2 id="step-7-verification">Step 7: Verification<a class="anchorjs-link" href="#step-7-verification"></a></h2><p>To verify that the configuration is correct, use the command <code>git config user.name</code>. This will display the configured username for the repository.</p>
+<h2 id="conclusion">Conclusion:<a class="anchorjs-link" href="#conclusion"></a></h2><p>Congratulations! You&rsquo;ve successfully added multiple GitHub accounts to your
+terminal and configured them to work seamlessly. With this newfound knowledge,
+you can easily manage and switch between your personal and work GitHub
+accounts, enhancing your productivity and organization. Now you can focus on
+your projects without worrying about mixing up repositories or committing with
+the wrong identity.</p>
+
+
+        <hr style="visibility: hidden;" />
+        <ul class="pager">
+          
+          <li class="previous">
+            <a href="/posts/the-neovim-vs-vscode-conundrum-why-i-switched-back-to-neovim/" data-toggle="tooltip" data-placement="top" title="The Neovim vs Vscode Conundrum Why I Switched Back to Neovim">
+              Previous<br>
+              <span>The Neovim vs Vscode Conundrum Why I Switched Back to Neovim</span>
+            </a>
+          </li>
+          
+          
+        </ul>
+        <hr style="visibility: hidden;" />
+
+        
+        
+
+
+
+<div class="giscus" id="comments"></div>
+<script src="https://giscus.app/client.js" 
+  data-repo="Chaitanya-Shahare/blog-site-comments" 
+  data-repo-id="R_kgDOIa6SGg"
+  data-category="Announcements"
+  data-category-id="DIC_kwDOIa6SGs4CSgt4"
+  data-mapping="pathname"
+  data-strict="0" 
+  data-reactions-enabled="1" 
+  data-emit-metadata="0" 
+  data-input-position="top"
+  data-theme="light_tritanopia"
+  data-lang="en"
+  crossorigin="anonymous"
+  async>
+  </script>
+
+
+
+
+      </div>
+
+      
+      
+      
+      <div class="
+              col-lg-2 col-lg-offset-0
+              visible-lg-block
+              sidebar-container
+              catalog-container">
+        <div class="side-catalog">
+          <hr class="hidden-sm hidden-xs">
+          <h5>
+            <a class="catalog-toggle" href="#">CATALOG</a>
+          </h5>
+          <ul class="catalog-body"></ul>
+        </div>
+      </div>
+      
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              sidebar-container">
+
+        
+        
+        <section>
+  
+  
+  <hr class="hidden-sm hidden-xs">
+  
+  <h5>FEATURED TAGS</h5>
+  <div class="tags">
+    
+    <a href="/tags/bash/">bash</a>
+    
+    <a href="/tags/editor/">editor</a>
+    
+    <a href="/tags/front-end/">front end</a>
+    
+    <a href="/tags/git/">git</a>
+    
+    <a href="/tags/html/">html</a>
+    
+    <a href="/tags/iterm2/">iterm2</a>
+    
+    <a href="/tags/linux/">linux</a>
+    
+    <a href="/tags/macos/">macos</a>
+    
+    <a href="/tags/mongodb/">mongodb</a>
+    
+    <a href="/tags/mysql/">mysql</a>
+    
+    <a href="/tags/neovim/">neovim</a>
+    
+    <a href="/tags/productivity/">productivity</a>
+    
+    <a href="/tags/react/">react</a>
+    
+    <a href="/tags/ssh/">ssh</a>
+    
+    <a href="/tags/terminal/">terminal</a>
+    
+    <a href="/tags/termux/">termux</a>
+    
+    <a href="/tags/text-editor/">text-editor</a>
+    
+    <a href="/tags/ubuntu/">ubuntu</a>
+    
+    <a href="/tags/utility/">utility</a>
+    
+    <a href="/tags/vim/">vim</a>
+    
+    <a href="/tags/vscode/">vscode</a>
+    
+    <a href="/tags/web-development/">web development</a>
+    
+    <a href="/tags/workflow/">workflow</a>
+    
+    <a href="/tags/zsh/">zsh</a>
+    
+  </div>
+</section>
+
+        
+        
+
+      </div>
+    </div>
+  </div>
+</article>
+
+
+
+  
+<footer>
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+				
+				
+
+
+<ul class="list-inline text-center">
+	
+
+		
+		<li>
+			<a target="_blank" href="https://github.com/Chaitanya-Shahare">
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-github fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+		
+		<li>
+			<a target="_blank" href="https://www.linkedin.com/in/cs03/">
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+		
+		<li>
+			<a href="https://twitter.com/ChaiitanyaS">
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-twitter fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+		
+		<li>
+			<a href="https://instagram.com/chaitanya_shahare_">
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+		
+		<li>
+			<a href="mailto:shaharechaitanya3@gmail.com">
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+		
+
+		
+
+		
+
+		
+		<li>
+			<a href=/index.xml>
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-rss fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+	</ul>
+
+				<p class="copyright text-muted">
+					2022 | Chaitanya Shahare
+					<br>
+					
+				</p>
+			</div>
+		</div>
+	</div>
+</footer>
+
+<script src=/js/jquery.min.js></script>
+<script src=/js/bootstrap.min.js crossorigin="anonymous"></script>
+
+
+
+<script src="/js/hux-blog.min.c4ea77041cd3edbfc8b2622cd887a9a5d8760a4162d14489e36d2a3fa4c90172.js"></script>
+
+
+<script src=/js/simple-jekyll-search.min.js></script>
+
+
+<script src="/js/search.min.53bce5da475b4d362500e5ce5dddfa22e20e1b9018777411d2020b4b839c9310.js"></script>
+
+
+
+
+
+
+<script type="text/javascript">
+	function generateCatalog(selector) {
+		_containerSelector = 'div.post-container'
+		
+		var P = $(_containerSelector), a, n, t, l, i, c;
+		a = P.find('h1,h2,h3,h4');
+		
+		$(selector).html('')
+		
+		a.each(function () {
+			n = $(this).prop('tagName').toLowerCase();
+			i = "#" + $(this).prop('id');
+			t = $(this).text();
+			c = $('<a href="' + i + '" rel="nofollow">' + t + '</a>');
+			l = $('<li class="' + n + '_nav"></li>').append(c);
+			$(selector).append(l);
+		});
+		return true;
+	}
+
+	generateCatalog(".catalog-body");
+
+	
+	$(".catalog-toggle").click((function (e) {
+		e.preventDefault();
+		$('.side-catalog').toggleClass("fold")
+	}))
+</script>
+
+
+<script type="text/javascript" src='/js/jquery.nav.min.ade6bde8f9fcc6a4b40852cb892e9f5912340ab8fe1305149d917fdd16fffd8d.js'></script>
+<script>
+	$(document).ready(function () {
+		$('.catalog-body').onePageNav({
+			currentClass: "active",
+			changeHash: !1,
+			easing: "swing",
+			filter: "",
+			scrollSpeed: 700,
+			scrollOffset: 0,
+			scrollThreshold: .2,
+			begin: null,
+			end: null,
+			scrollChange: null,
+			padding: 80
+		});
+	});
+</script>
+
+
+
+
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ERBHSP8QM4"></script>
+<script>
+var doNotTrack = false;
+if (!doNotTrack) {
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+	gtag('config', 'G-ERBHSP8QM4', { 'anonymize_ip': false });
+}
+</script>
+
+
+
+
+<script src="/zoomjs/zoom.min.js"></script>
+
+</body>
+
+</html>
