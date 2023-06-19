@@ -1,5 +1,5 @@
 ---
-title: "Where to Find or Make init.vim in Neovim"
+title: "Where to Find or Create init.vim in Neovim"
 date: 2023-06-19T21:59:49+05:30
 description: "Location of Neovim configuration file, init.vim"
 draft: false
