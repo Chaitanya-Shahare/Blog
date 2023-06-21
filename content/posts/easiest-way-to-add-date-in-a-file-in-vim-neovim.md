@@ -14,7 +14,7 @@ series: []
 comment: true
 ---
 
-To add current date and time to a file in Vim / Neovim use the following command in command mode
+To add the current date and time to a file in Vim / Neovim use the following command in command mode
 
 ```
 :.!date
