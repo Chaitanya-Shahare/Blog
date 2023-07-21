@@ -16,6 +16,8 @@ comment: true
 
 > https://youtu.be/4EP8YzcN0hQ
 
+## Instroduction
+
 ![How java code executes](/images/posts/java-dsa-kunal-kushwaha/img/2023-07-21-11-50-05.png)
 
 - extention `.java`
