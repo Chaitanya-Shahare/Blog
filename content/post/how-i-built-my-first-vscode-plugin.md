@@ -54,6 +54,7 @@ I know there might be many unknown bugs, the cool thing was that I had created m
 The VS Code documentation is pretty good for getting started with creating and publishing its extensions.
 
 The following are the documentation pages that helped me:
+
 - https://code.visualstudio.com/api/get-started/your-first-extension
 - https://code.visualstudio.com/api/working-with-extensions/publishing-extension
 
