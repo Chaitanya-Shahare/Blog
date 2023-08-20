@@ -8,8 +8,8 @@ header_img: "/images/posts/vscode-extension/banner.png"
 images:
   - /images/posts/vscode-extension/opengraph.png
 toc: true
-tags: []
-categories: []
+tags: ["vscode", "vim"]
+categories: ["vscode"]
 series: []
 comment: true
 ---
