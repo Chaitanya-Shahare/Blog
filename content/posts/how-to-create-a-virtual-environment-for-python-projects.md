@@ -1,7 +1,9 @@
 ---
 title: "How to Create a Virtual Environment for Python Projects"
 date: 2023-08-27T11:00:33+05:30
-description: ""
+description: "Creating virtual environments for Python projects is a best
+practice to manage project dependencies and isolate them from the system-wide
+Python installation."
 draft: false
 subtitle: ""
 header_img: "/images/posts/python-virtual-environment/banner.png"
@@ -17,8 +19,9 @@ comment: true
 Creating a virtual environment for your Python projects is a best practice to
 manage project dependencies and isolate them from the system-wide Python
 installation. This helps to avoid conflicts between different projects that
-might require different versions of the same package. Here's how you can create
-a virtual environment:
+might require different versions of the same package.
+
+Here's how you can create a virtual environment:
 
 ## Using virtualenv:
 
