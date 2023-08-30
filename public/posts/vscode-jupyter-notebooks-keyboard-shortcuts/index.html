@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  
+  
+    
+  
+
+  <title>15 Most used Vscode Jupyter Notebooks Keyboard Shortcuts | Chaitanya&#39;s blog</title>
+
+  
+  <meta name="author" content="Chaitanya Shahare">
+  
+  <meta name="description" content="Keyboard shortcuts for Jupyter Notebooks in Visual Studio Code to make you faster and more productive.">
+  <meta name="keywords" content="blog,developer,personal">
+
+  <meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://blog.chaitanyashahare.com/images/posts/vscode-jupyter-notebooks/opengraph.png"/>
+
+<meta name="twitter:title" content="15 Most used Vscode Jupyter Notebooks Keyboard Shortcuts"/>
+<meta name="twitter:description" content="Keyboard shortcuts for Jupyter Notebooks in Visual Studio Code to make you faster and more productive."/>
+
+  <meta property="og:title" content="15 Most used Vscode Jupyter Notebooks Keyboard Shortcuts" />
+<meta property="og:description" content="Keyboard shortcuts for Jupyter Notebooks in Visual Studio Code to make you faster and more productive." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://blog.chaitanyashahare.com/posts/vscode-jupyter-notebooks-keyboard-shortcuts/" /><meta property="og:image" content="https://blog.chaitanyashahare.com/images/posts/vscode-jupyter-notebooks/opengraph.png" /><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2023-08-30T16:47:03+05:30" />
+<meta property="article:modified_time" content="2023-08-30T16:47:03+05:30" />
+
+
+  <link rel="stylesheet" href="/css/bootstrap.min.css"  crossorigin="anonymous">
+  
+  <link href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.min.css" rel="stylesheet"
+    type="text/css">
+
+  
+  
+  <link rel="stylesheet" href="/sass/main.css">
+
+  
+  <link rel="stylesheet" href="/zoomjs/zoom.min.css">
+
+  
+
+  <script src=/js/lazysizes.min.js></script>
+
+  
+  
+
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  
+
+</head>
+
+
+
+<body ontouchstart="">
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+
+  
+  
+
+
+
+
+
+<nav class="navbar navbar-default navbar-custom navbar-fixed-top ">
+  <div class="container-fluid">
+    
+    <div class="navbar-header page-scroll">
+      <button type="button" class="navbar-toggle">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="https://blog.chaitanyashahare.com/">Chaitanya&#39;s blog</a>
+    </div>
+    
+    <div id="huxblog_navbar">
+      <div class="navbar-collapse">
+        <ul class="nav navbar-nav navbar-right">
+          
+          <li><a href="/" title="Home">Home</a></li>
+          
+          <li><a href="/archive/" title="Archive">Archive</a></li>
+          
+          <li><a href="/about/" title="About">About</a></li>
+          
+
+          <li class="search-icon">
+            <a href="javascript:void(0)">
+              <i class="fa fa-search"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+  </div>
+  
+</nav>
+<script>
+  
+  
+  
+  var $body = document.body;
+  var $toggle = document.querySelector(".navbar-toggle");
+  var $navbar = document.querySelector("#huxblog_navbar");
+  var $collapse = document.querySelector(".navbar-collapse");
+
+  var __HuxNav__ = {
+    close: function () {
+      $navbar.className = " ";
+      
+      setTimeout(function () {
+        
+        if ($navbar.className.indexOf("in") < 0) {
+          $collapse.style.height = "0px";
+        }
+      }, 400);
+    },
+    open: function () {
+      $collapse.style.height = "auto";
+      $navbar.className += " in";
+    },
+  };
+
+  
+  $toggle.addEventListener("click", function (e) {
+    if ($navbar.className.indexOf("in") > 0) {
+      __HuxNav__.close();
+    } else {
+      __HuxNav__.open();
+    }
+  });
+
+  
+
+  document.addEventListener("click", function (e) {
+    if (e.target == $toggle) return;
+    if (e.target.className == "icon-bar") return;
+    __HuxNav__.close();
+  });
+</script>
+  
+<div class="search-page">
+  <div class="search-icon-close-container">
+    <span class="search-icon-close">
+      <i class="fa fa-chevron-down"></i>
+    </span>
+  </div>
+  <div class="search-main container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <form></form>
+        <input type="text" id="search-input" placeholder="$ grep...">
+        </form>
+        <div id="search-results" class="mini-post-list"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+  
+
+
+<style type="text/css">
+  header.intro-header {
+    position: relative;
+    background-image: url('/images/posts/vscode-extension/banner.png');
+  }
+</style>
+
+<header class="intro-header ">
+
+  <div class="header-mask"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <div class="post-heading">
+          <div class="tags">
+            
+            <a class="tag" href="/tags/vscode/" title="vscode">vscode</a>
+            
+            <a class="tag" href="/tags/jupyter/" title="jupyter">jupyter</a>
+            
+          </div>
+          <h1>15 Most used Vscode Jupyter Notebooks Keyboard Shortcuts</h1>
+          <h2 class="subheading"></h2>
+          <span class="meta">
+            Posted by  Chaitanya Shahare 
+            on Wed, Aug 30, 2023
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+  
+
+
+<article>
+  <div class="container">
+    <div class="row">
+
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              post-container">
+        <p>In the realm of data science, Jupyter Notebooks have long been a staple for
+interactive coding and analysis.
+Their seamless integration with Visual Studio
+Code (VS Code) has only added to their allure, providing a potent combination of
+code development, visualization, and documentation.</p>
+<p>To further enhance your productivity, mastering keyboard shortcuts is essential.</p>
+<p>In this guide, we&rsquo;ll delve into some of the most valuable keyboard shortcuts for working with Jupyter
+Notebooks in VS Code (.ipynb files), enabling you to streamline your workflow
+and conquer your data-driven tasks with finesse.</p>
+<h3 id="getting-started">Getting Started<a class="anchorjs-link" href="#getting-started"></a></h3><p>Before we dive into the keyboard shortcuts, it&rsquo;s crucial to ensure that you have the <strong>Jupyter extension</strong> installed in your Visual Studio Code. To do this:</p>
+<ol>
+<li>Open Visual Studio Code.</li>
+<li>Go to the Extensions view by clicking on the Extensions icon in the Activity Bar on the side of the window.</li>
+<li>Search for &ldquo;Jupyter&rdquo; and install the official Jupyter extension provided by Microsoft.</li>
+</ol>
+<p>Once the extension is installed, you&rsquo;re ready to supercharge your Jupyter Notebook experience with keyboard shortcuts.</p>
+<h3 id="essential-keyboard-shortcuts">Essential Keyboard Shortcuts<a class="anchorjs-link" href="#essential-keyboard-shortcuts"></a></h3><ol>
+<li>
+<p><strong>Shift + Enter (⇧ + ↩)</strong>: Execute the current cell and move to the next one. This is one of the fundamental shortcuts for running code in your notebook.</p>
+</li>
+<li>
+<p><strong>Ctrl + Enter (⌃ + ↩)</strong>: Execute the current cell and stay in the same cell. Useful for quickly rerunning code snippets.</p>
+</li>
+<li>
+<p><strong>Alt + Enter (⌥ + ↩)</strong>: Execute the current cell and insert a new cell below. This is a fantastic shortcut for rapid prototyping and experimentation.</p>
+</li>
+<li>
+<p><strong>Esc (⎋)</strong>: Exit edit mode in a cell. Pressing Esc allows you to navigate the notebook using keyboard shortcuts.</p>
+</li>
+<li>
+<p><strong>Enter (↩)</strong>: Enter edit mode in a cell. After pressing Enter, you can modify the content of the cell.</p>
+</li>
+<li>
+<p><strong>Y</strong>: Change the cell type to code. When you&rsquo;re in command mode (after pressing Esc), pressing &lsquo;Y&rsquo; converts the selected cell to a code cell.</p>
+</li>
+<li>
+<p><strong>M</strong>: Change the cell type to Markdown. Similarly, pressing &lsquo;M&rsquo; in command mode converts the selected cell to a Markdown cell.</p>
+</li>
+<li>
+<p><strong>A</strong>: Insert a new cell above the current cell. This is an efficient way to add cells without interrupting your flow.</p>
+</li>
+<li>
+<p><strong>B</strong>: Insert a new cell below the current cell. Combined with &lsquo;A&rsquo;, this lets you effortlessly add cells wherever you need them.</p>
+</li>
+<li>
+<p><strong>X</strong>: Cut the selected cell(s). You can then use &lsquo;V&rsquo; to paste them elsewhere.</p>
+</li>
+<li>
+<p><strong>C</strong>: Copy the selected cell(s). This is great for duplicating cells or moving them around.</p>
+</li>
+<li>
+<p><strong>V</strong>: Paste cells below the selected cell. A simple way to reproduce or rearrange your work.</p>
+</li>
+<li>
+<p><strong>Z</strong>: Undo cell deletion. Accidentally deleted a cell? Press &lsquo;Z&rsquo; in command mode to bring it back.</p>
+</li>
+<li>
+<p><strong>D, D</strong> (press &lsquo;D&rsquo; twice): Delete the selected cell(s). A quick way to clean up your notebook.</p>
+</li>
+</ol>
+<h3 id="advanced-shortcuts">Advanced Shortcuts<a class="anchorjs-link" href="#advanced-shortcuts"></a></h3><ol>
+<li>
+<p><strong>Shift + M</strong>: Merge selected cells. If you have multiple cells selected, this combines them into a single cell.</p>
+</li>
+<li>
+<p><strong>Shift + Up/Down Arrow</strong>: Extend the selected cell(s) by one row up or down. This is useful when you want to select multiple cells quickly.</p>
+</li>
+<li>
+<p><strong>Ctrl + Shift + &ldquo;-&rdquo; (⌃ + ⇧ + &ldquo;-&rdquo;)</strong>: Split the current cell into two cells at the cursor position. Perfect for dividing large cells.</p>
+</li>
+<li>
+<p><strong>Shift + Tab (⇧ + ⇥)</strong>: Indent or unindent the line where the cursor is located. Useful for organizing code neatly.</p>
+</li>
+</ol>
+<h3 id="conclusion">Conclusion<a class="anchorjs-link" href="#conclusion"></a></h3><p>Keyboard shortcuts are the unsung heroes of productivity in the world of coding and data analysis.
+By mastering these shortcuts for Jupyter Notebooks in Visual Studio Code, you can navigate, edit, and execute your code swiftly and efficiently.
+Whether you&rsquo;re a data scientist, analyst, or just someone who loves to tinker
+with data, these shortcuts will undoubtedly empower you to work with greater
+ease and confidence.</p>
+<p>Remember, practice makes perfect.
+The more you incorporate these shortcuts into your workflow, the more seamless your experience with Jupyter Notebooks in VS Code will become.</p>
+<p>Happy coding!</p>
+
+
+        <hr style="visibility: hidden;" />
+        <ul class="pager">
+          
+          <li class="previous">
+            <a href="/posts/how-to-create-a-virtual-environment-for-python-projects/" data-toggle="tooltip" data-placement="top" title="How to Create a Virtual Environment for Python Projects">
+              Previous<br>
+              <span>How to Create a Virtual Environment for Python Projects</span>
+            </a>
+          </li>
+          
+          
+        </ul>
+        <hr style="visibility: hidden;" />
+
+        
+        
+
+
+
+<div class="giscus" id="comments"></div>
+<script src="https://giscus.app/client.js" 
+  data-repo="Chaitanya-Shahare/blog-site-comments" 
+  data-repo-id="R_kgDOIa6SGg"
+  data-category="Announcements"
+  data-category-id="DIC_kwDOIa6SGs4CSgt4"
+  data-mapping="pathname"
+  data-strict="0" 
+  data-reactions-enabled="1" 
+  data-emit-metadata="0" 
+  data-input-position="top"
+  data-theme="light_tritanopia"
+  data-lang="en"
+  crossorigin="anonymous"
+  async>
+  </script>
+
+
+
+
+      </div>
+
+      
+      
+      
+      <div class="
+              col-lg-2 col-lg-offset-0
+              visible-lg-block
+              sidebar-container
+              catalog-container">
+        <div class="side-catalog">
+          <hr class="hidden-sm hidden-xs">
+          <h5>
+            <a class="catalog-toggle" href="#">CATALOG</a>
+          </h5>
+          <ul class="catalog-body"></ul>
+        </div>
+      </div>
+      
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              sidebar-container">
+
+        
+        
+        <section>
+  
+  
+  <hr class="hidden-sm hidden-xs">
+  
+  <h5>FEATURED TAGS</h5>
+  <div class="tags">
+    
+    <a href="/tags/bash/">bash</a>
+    
+    <a href="/tags/editor/">editor</a>
+    
+    <a href="/tags/front-end/">front end</a>
+    
+    <a href="/tags/git/">git</a>
+    
+    <a href="/tags/html/">html</a>
+    
+    <a href="/tags/iterm2/">iterm2</a>
+    
+    <a href="/tags/jupyter/">jupyter</a>
+    
+    <a href="/tags/keyboard-shortcuts/">keyboard-shortcuts</a>
+    
+    <a href="/tags/linux/">linux</a>
+    
+    <a href="/tags/macos/">macos</a>
+    
+    <a href="/tags/mongodb/">mongodb</a>
+    
+    <a href="/tags/mysql/">mysql</a>
+    
+    <a href="/tags/neovim/">neovim</a>
+    
+    <a href="/tags/productivity/">productivity</a>
+    
+    <a href="/tags/python/">python</a>
+    
+    <a href="/tags/react/">react</a>
+    
+    <a href="/tags/safari/">safari</a>
+    
+    <a href="/tags/ssh/">ssh</a>
+    
+    <a href="/tags/terminal/">terminal</a>
+    
+    <a href="/tags/termux/">termux</a>
+    
+    <a href="/tags/text-editor/">text-editor</a>
+    
+    <a href="/tags/ubuntu/">ubuntu</a>
+    
+    <a href="/tags/utility/">utility</a>
+    
+    <a href="/tags/vim/">vim</a>
+    
+    <a href="/tags/virtualenv/">virtualenv</a>
+    
+    <a href="/tags/vscode/">vscode</a>
+    
+    <a href="/tags/web-development/">web development</a>
+    
+    <a href="/tags/workflow/">workflow</a>
+    
+    <a href="/tags/zsh/">zsh</a>
+    
+  </div>
+</section>
+
+        
+        
+
+      </div>
+    </div>
+  </div>
+</article>
+
+
+
+  
+<footer>
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+				
+				
+
+
+<ul class="list-inline text-center">
+	
+
+		
+		<li>
+			<a target="_blank" href="https://github.com/Chaitanya-Shahare">
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-github fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+		
+		<li>
+			<a target="_blank" href="https://www.linkedin.com/in/cs03/">
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+		
+		<li>
+			<a href="https://twitter.com/ChaiitanyaS">
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-twitter fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+		
+		<li>
+			<a href="https://instagram.com/chaitanya_shahare_">
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+		
+		<li>
+			<a href="mailto:shaharechaitanya3@gmail.com">
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+		
+
+		
+
+		
+
+		
+		<li>
+			<a href=/index.xml>
+				<span class="fa-stack fa-lg">
+					<i class="fa fa-circle fa-stack-2x"></i>
+					<i class="fa fa-rss fa-stack-1x fa-inverse"></i>
+				</span>
+			</a>
+		</li>
+		
+
+	</ul>
+
+				<p class="copyright text-muted">
+					2022 | Chaitanya Shahare
+					<br>
+					
+				</p>
+			</div>
+		</div>
+	</div>
+</footer>
+
+<script src=/js/jquery.min.js></script>
+<script src=/js/bootstrap.min.js crossorigin="anonymous"></script>
+
+
+
+<script src="/js/hux-blog.min.c4ea77041cd3edbfc8b2622cd887a9a5d8760a4162d14489e36d2a3fa4c90172.js"></script>
+
+
+<script src=/js/simple-jekyll-search.min.js></script>
+
+
+<script src="/js/search.min.53bce5da475b4d362500e5ce5dddfa22e20e1b9018777411d2020b4b839c9310.js"></script>
+
+
+
+
+
+
+<script type="text/javascript">
+	function generateCatalog(selector) {
+		_containerSelector = 'div.post-container'
+		
+		var P = $(_containerSelector), a, n, t, l, i, c;
+		a = P.find('h1,h2,h3,h4');
+		
+		$(selector).html('')
+		
+		a.each(function () {
+			n = $(this).prop('tagName').toLowerCase();
+			i = "#" + $(this).prop('id');
+			t = $(this).text();
+			c = $('<a href="' + i + '" rel="nofollow">' + t + '</a>');
+			l = $('<li class="' + n + '_nav"></li>').append(c);
+			$(selector).append(l);
+		});
+		return true;
+	}
+
+	generateCatalog(".catalog-body");
+
+	
+	$(".catalog-toggle").click((function (e) {
+		e.preventDefault();
+		$('.side-catalog').toggleClass("fold")
+	}))
+</script>
+
+
+<script type="text/javascript" src='/js/jquery.nav.min.ade6bde8f9fcc6a4b40852cb892e9f5912340ab8fe1305149d917fdd16fffd8d.js'></script>
+<script>
+	$(document).ready(function () {
+		$('.catalog-body').onePageNav({
+			currentClass: "active",
+			changeHash: !1,
+			easing: "swing",
+			filter: "",
+			scrollSpeed: 700,
+			scrollOffset: 0,
+			scrollThreshold: .2,
+			begin: null,
+			end: null,
+			scrollChange: null,
+			padding: 80
+		});
+	});
+</script>
+
+
+
+
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ERBHSP8QM4"></script>
+<script>
+var doNotTrack = false;
+if (!doNotTrack) {
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+	gtag('config', 'G-ERBHSP8QM4', { 'anonymize_ip': false });
+}
+</script>
+
+
+
+
+<script src="/zoomjs/zoom.min.js"></script>
+
+</body>
+
+</html>
