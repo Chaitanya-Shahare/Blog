@@ -25,32 +25,59 @@ a pro using Vim-like keybindings? In this blog post, I'll explore various
 shortcuts that will take your music exploration to the next level.
 Let's get started!
 
-## Vim-Like Keybindings for YouTube Music
+## Playback Control
 
-1. **Navigation Shortcuts**
+Let's start with the shortcuts that give you command over playback:
 
-   - `j` and `k`: Scroll up and down through your playlist or library.
-   - `h` and `l`: Navigate backward and forward between sections and songs.
-   - `Space`: Play or pause a song.
-   - `Enter`: Open the selected item.
+- **Play/Pause**: `SPACE` or `;` - Toggle between playing and pausing a song.
 
-2. **Playback Control**
+- **Next Song**: `j` or `SHIFT + n` - Move to the next track.
 
-   - `n` and `p`: Play the next or previous track.
-   - `shift + /`: Shuffle your playlist.
-   - `shift + n` and `shift + p`: Skip to the next or previous video in the current playlist.
+- **Previous Song**: `k` or `SHIFT + p` - Go back to the previous track.
 
-3. **Volume Control**
+- **Forward 10s**: `l` or `SHIFT + right arrow` - Fast forward by 10 seconds.
 
-   - `+` and `-`: Increase or decrease the volume.
-   - `m`: Mute or unmute.
+- **Back 10s**: `h` or `SHIFT + left arrow` - Rewind 10 seconds.
 
-4. **Search and Navigate**
+- **Forward 1s**: `SHIFT + l` or `CTRL + SHIFT + right arrow` - Fast forward by 1 second.
 
-	- `/`: Start a search.
-	- `Esc`: Clear the search bar.
-	- `q`: Toggle queue.
-	- `tab` and `shift + tab`: Navigate through search results and settings.
+- **Back 1s**: `SHIFT + h` or `CTRL + SHIFT + left arrow` - Go back 1 second.
+
+- **Shuffle Queue**: `s` - Shuffle your queue.
+
+- **Toggle Repeat**: `r` - Toggle the repeat mode.
+
+## General Control
+
+In addition to playback, here are some general control shortcuts:
+
+- **Increase Volume**: `=` - Raise the volume.
+
+- **Decrease Volume**: `-` - Lower the volume.
+
+- **Toggle Mute**: `m` - Mute and unmute.
+
+- **Toggle Queue/Expanded Player**: `q` or `ESC` - Switch between the queue and expanded player views.
+
+- **Toggle Full Screen**: `f` - Expand your player to full screen mode.
+
+- **Like Current Song**: `+` - Show your appreciation for a song.
+
+- **Dislike Current Song**: `_` - Express your feelings about a song.
+
+## Navigation
+
+To navigate through YouTube Music efficiently, try these shortcuts:
+
+- **Go to Home**: `gh` - Quickly return to the home page.
+
+- **Go to Explore**: `ge` - Explore new music.
+
+- **Go to Library**: `gl` - Access your music library.
+
+- **Go to Settings**: `g,` - Navigate to settings.
+
+- **Search**: `/` - Start searching for your favorite tracks.
 
 
 ## Accessing the Shortcut Reference
