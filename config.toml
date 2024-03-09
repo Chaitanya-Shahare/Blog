@@ -87,7 +87,15 @@ enable = true
 gravatarEmail = ""
 # Overwritten by your gravatar image if `gravatarEmail` is filled
 avatar = "img/memoji.jpeg"
-bio = "a personal blog website"
+bio = """
+
+Hey there, I’m Chaitanya, a software developer based in Mumbai.
+
+This is where I showcase my innovative projects and share my journey of crafting solutions that make a difference.
+
+Welcome to my blog!
+
+"""
 
 [params.social]
 rss_enable = true
