@@ -4,7 +4,7 @@ title = "Chaitanya's blog"
 theme = "puppet"
 # themesDir = "../.."
 
-copyright = "2022 | Chaitanya Shahare"
+copyright = "2024 | Chaitanya Shahare"
 paginate = 5
 languageCode = "en"
 defaultContentLanguage = "en"
