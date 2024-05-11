@@ -112,6 +112,8 @@ operations and more detailed web views.
   outputs.
 - **Fork and clone**: Fork repositories directly from the CLI and clone them
   with a single command, `gh repo fork <repository-name> --clone`.
+- **Sync a Forked Repository**: Keep your forked repository up-to-date with the 
+  original by running `gh repo sync`.
 - **Use Aliases**: For frequently used commands, set up aliases in your shell
   to reduce typing and speed up your workflow.
 - **Scripting**: Automate repetitive tasks by scripting sequences of GitHub CLI
