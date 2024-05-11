@@ -57,6 +57,11 @@ weight = 10
 # url = "/series/themes-guide/"
 # weight = 20
 [[menu.main]]
+identifier = "gsoc"
+name = "GSoC"
+url = "/series/gsoc/"
+weight = 20
+[[menu.main]]
 identifier = "about"
 name = "About"
 url = "/about/"
