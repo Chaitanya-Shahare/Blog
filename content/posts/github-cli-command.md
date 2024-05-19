@@ -8,7 +8,7 @@ header_img: "/black-background.jpg"
 images:
 - default_opengraph.png
 toc: true
-tags: ["GitHub", "CLI", "Git"]
+tags: ["github", "cli", "git"]
 categories: []
 series: []
 comment: true
