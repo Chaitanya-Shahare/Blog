@@ -1,7 +1,9 @@
 ---
 title: "Week 1 at Google Summer of Code @LLVM.org: Kicking Off the Community Bonding Period"
 date: 2024-05-12T11:25:18+05:30
-description: "Discover the highlights of my first week in Google Summer of Code 2024, where I began redesigning the LLVM.org website. I'll share insights into my initial setup, first contributions, and what I've learned along the way." 
+description: "Discover the highlights of my first week in Google Summer of Code
+2024, where I began redesigning the LLVM.org website. I'll share insights into
+my initial setup, first contributions, and what I've learned along the way." 
 draft: false
 subtitle: ""
 header_img: "/images/posts/gsoc/banner.png"
