@@ -53,8 +53,15 @@ information. You can view the pull request for this update
 
 ### Repo: [compiler-research/compiler-research.github.io](https://github.com/compiler-research/compiler-research.github.io)
 
+- **Issues Raised:**
+  - [**Issue #196:**](https://github.com/compiler-research/compiler-research.github.io/issues/196) Enhancement: Blog landing page
+
 - **Pull Requests Raised:**
+  - [**PR #197:**](https://github.com/compiler-research/compiler-research.github.io/pull/197) Add post metadata on blog landing page
   - [**PR #199:**](https://github.com/compiler-research/compiler-research.github.io/pull/199) Add Tags to blog posts
+
+- **Pull Requests Merged:**
+  - [**PR #197:**](https://github.com/compiler-research/compiler-research.github.io/pull/197) Add post metadata on blog landing page
 
 ## Challenges and Learnings
 
