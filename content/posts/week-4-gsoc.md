@@ -1,7 +1,7 @@
 ---
-title: "Week 3 at Google Summer of Code @LLVM.org: Getting a few responses on survey"
+title: "Week 4 at GSoC @ LLVM: Getting a few responses on survey"
 date: 2024-06-05T21:37:12+05:30
-description: ""
+description: "Week 4 of my Google Summer of Code journey with The LLVM Compiler Infrastructure has been pretty exciting. Here's an update on my progress."
 draft: false
 subtitle: ""
 header_img: "/images/posts/gsoc/banner.png"
