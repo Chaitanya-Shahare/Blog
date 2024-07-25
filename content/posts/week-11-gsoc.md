@@ -1,5 +1,5 @@
 ---
-title: "Week 11 Gsoc"
+title: "Week 11 Google Summer of Code @ LLVM"
 date: 2024-07-25T22:58:41+05:30
 description: ""
 draft: false
@@ -28,6 +28,9 @@ This week I presented the project in LLVM's GSoC mini-conference. I also started
 I presented the LLVM.org website redesign project in the LLVM's GSoC
 mini-conference. The presentation included the progress made so far, the design
 mockup, and the feedback form for the design mockup. The presentation went well, but I couldn't get any feedback on my work as there was limited time and we were just given 3 - 5 minutes to present our project.
+
+Here's the link to the presentation: [LLVM Website Redesign
+Presentation](/assets/docs/llvm-website-redesign-chaitanya-shahare-23-07-2024.pdf)
 
 ## Compiler Research Website 🖥
 
