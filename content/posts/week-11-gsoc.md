@@ -42,11 +42,11 @@ blogs landing page. I made the padding consistent across the website.
 ### Repo: [compiler-research/compiler-research.github.io](github.com/compiler-research/compiler-research.github.io)
 
 - **Issues:**
-  - [**Issue #231:**](https://github.com/compiler-research/compiler-research.github.io/issues/231)
+  - [**Issue #231: Bug: No padding on blogs landing page on mobile**](https://github.com/compiler-research/compiler-research.github.io/issues/231)
 - **Pull Requests Raised:**
-  - [**PR #235:**](https://github.com/compiler-research/compiler-research.github.io/pull/235)
+  - [**PR #235: Fix blogs landing page padding**](https://github.com/compiler-research/compiler-research.github.io/pull/235)
 - **Pull Requests Merged:**
-  - [**PR #235:**](https://github.com/compiler-research/compiler-research.github.io/pull/235)
+  - [**PR #235: Fix blogs landing page padding**](https://github.com/compiler-research/compiler-research.github.io/pull/235)
 
 ## Conclusion 🏁
 
