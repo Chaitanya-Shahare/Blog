@@ -18,6 +18,10 @@ comment: true
 
 This week I completed the theme switcher and made the website responsive. I am now working on adding a navbar menu to the website.
 
+## Video demo
+
+{{< youtube jSYweKD7Vgk >}}
+
 ## Theme Switcher 🌈
 
 I completed the theme switcher this week. The theme switcher allows users to switch between light and dark themes on the website. Users can now choose the theme they prefer for the website.
