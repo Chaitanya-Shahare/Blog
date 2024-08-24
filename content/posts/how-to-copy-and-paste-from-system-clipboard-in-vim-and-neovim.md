@@ -16,19 +16,31 @@ comment: true
 
 ## Command
 
-To copy and paste from system clipboard in Vim and Neovim, you can use the following command:
+To copy and paste from the system clipboard in Vim and Neovim, you can use the following command:
+
+### Vimscript (for Vim and Neovim with `init.vim`)
 
 ```vim
 set clipboard=unnamedplus
 ```
 
-You can write in the `~/.vimrc` for **Vim** or `~/.config/nvim/init.vim` for **Neovim** file to make it permanent.
+Add this line to your `~/.vimrc` for **Vim** or `~/.config/nvim/init.vim` for **Neovim** to make it permanent:
 
 ```vim
 set clipboard=unnamedplus
 ```
+
+### Lua (for Neovim with `init.lua`)
+
+If you're using Neovim with `init.lua`, add the following line to enable system clipboard access:
+
+```lua
+vim.opt.clipboard = "unnamedplus"
+```
+
+This will ensure that Vim/Neovim uses the system clipboard for all yank, delete, change, and put operations.
 
 ## Usage
 
-- Copied text on your system clipboard can be pasted in Vim or Neovim using `p` or `P` command.
-- Text can be copied from Vim or Neovim using `y` command and pasted in any other application with `ctrl + v` or `cmd + v`.
+- Copied text from your system clipboard can be pasted in Vim or Neovim using the `p` or `P` commands.
+- Text copied from Vim or Neovim using the `y` command can be pasted in any other application using `Ctrl + V` (or `Cmd + V` on macOS).
