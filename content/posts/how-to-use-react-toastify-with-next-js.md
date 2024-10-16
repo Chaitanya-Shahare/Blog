@@ -8,7 +8,7 @@ header_img: "/black-background.jpg"
 images:
 - default_opengraph.png
 toc: true
-tags: ["nextjs", "react"]
+tags: ["nextjs", "reactjs"]
 categories: []
 series: []
 comment: true
