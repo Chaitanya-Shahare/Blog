@@ -1,5 +1,5 @@
 ---
-title: "Week 25 Google Summer of Code @ LLVM"
+title: "Week 25 Google Summer of Code 2024 Wrap Up"
 date: 2024-11-07T11:36:16+05:30
 description: "Wrapping up GSoC 2024 at LLVM Compiler Infrastructure"
 draft: false
