@@ -3,7 +3,13 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2024-11-07T11:36:16+05:30</lastmod>
+    <lastmod>2025-10-22T18:20:44+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/how-to-stay-productive-as-a-software-engineer/</loc>
+    <lastmod>2025-10-22T18:20:44+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2025-10-22T18:20:44+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/series/gsoc/</loc>
     <lastmod>2024-11-07T11:36:16+05:30</lastmod>
@@ -15,9 +21,6 @@
     <lastmod>2024-11-07T11:36:16+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/opensource/</loc>
-    <lastmod>2024-11-07T11:36:16+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/</loc>
     <lastmod>2024-11-07T11:36:16+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/series/</loc>

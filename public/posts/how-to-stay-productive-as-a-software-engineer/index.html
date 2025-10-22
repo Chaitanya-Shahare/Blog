@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  
+    
+  <title>How to Stay Productive as a Software Engineer | Chaitanya&#39;s blog</title>
+  <meta name="author" content="Chaitanya Shahare">
+  <meta name="description" content="Practical strategies to maintain high productivity as a software engineer, from task management to continuous learning.">
+  <meta name="keywords" content="blog,developer,personal">
+
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="http://localhost:1313/default_opengraph.png">
+  <meta name="twitter:title" content="How to Stay Productive as a Software Engineer">
+  <meta name="twitter:description" content="Practical strategies to maintain high productivity as a software engineer, from task management to continuous learning.">
+      <meta name="twitter:site" content="@ChaiitanyaS">
+
+  <meta property="og:url" content="http://localhost:1313/posts/how-to-stay-productive-as-a-software-engineer/">
+  <meta property="og:site_name" content="Chaitanya&#39;s blog">
+  <meta property="og:title" content="How to Stay Productive as a Software Engineer">
+  <meta property="og:description" content="Practical strategies to maintain high productivity as a software engineer, from task management to continuous learning.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2025-10-22T18:20:44+05:30">
+    <meta property="article:modified_time" content="2025-10-22T18:20:44+05:30">
+    <meta property="og:image" content="http://localhost:1313/default_opengraph.png">
+
+  <link rel="stylesheet" href="/css/bootstrap.min.css"  crossorigin="anonymous">
+  
+  <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.1/css/all.min.css" rel="stylesheet" type="text/css">
+
+  <link rel="stylesheet" href="/sass/main.css">
+
+  <link rel="stylesheet" href="/zoomjs/zoom.min.css">
+
+  <script src=/js/lazysizes.min.js></script>
+
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  
+
+</head>
+
+
+
+<body ontouchstart="">
+  
+  
+  <nav class="navbar navbar-default navbar-custom navbar-fixed-top ">
+  <div class="container-fluid">
+    
+    <div class="navbar-header page-scroll">
+      <button type="button" class="navbar-toggle">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="http://localhost:1313/">Chaitanya&#39;s blog</a>
+    </div>
+    
+    <div id="huxblog_navbar">
+      <div class="navbar-collapse">
+        <ul class="nav navbar-nav navbar-right">
+          
+          <li><a href="/" title="Home">Home</a></li>
+          
+          <li><a href="/archive/" title="Archive">Archive</a></li>
+          
+          <li><a href="/series/gsoc/" title="GSoC">GSoC</a></li>
+          
+          <li><a href="/about/" title="About">About</a></li>
+          
+
+          <li class="search-icon">
+            <a href="javascript:void(0)">
+              <i class="fa fa-search"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+  </div>
+  
+</nav>
+<script>
+  
+  
+  
+  var $body = document.body;
+  var $toggle = document.querySelector(".navbar-toggle");
+  var $navbar = document.querySelector("#huxblog_navbar");
+  var $collapse = document.querySelector(".navbar-collapse");
+
+  var __HuxNav__ = {
+    close: function () {
+      $navbar.className = " ";
+      
+      setTimeout(function () {
+        
+        if ($navbar.className.indexOf("in") < 0) {
+          $collapse.style.height = "0px";
+        }
+      }, 400);
+    },
+    open: function () {
+      $collapse.style.height = "auto";
+      $navbar.className += " in";
+    },
+  };
+
+  
+  $toggle.addEventListener("click", function (e) {
+    if ($navbar.className.indexOf("in") > 0) {
+      __HuxNav__.close();
+    } else {
+      __HuxNav__.open();
+    }
+  });
+
+  
+
+  document.addEventListener("click", function (e) {
+    if (e.target == $toggle) return;
+    if (e.target.className == "icon-bar") return;
+    __HuxNav__.close();
+  });
+</script>
+  
+<div class="search-page">
+  <div class="search-icon-close-container">
+    <span class="search-icon-close">
+      <i class="fa fa-chevron-down"></i>
+    </span>
+  </div>
+  <div class="search-main container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <form></form>
+        <input type="text" id="search-input" placeholder="$ grep...">
+        </form>
+        <div id="search-results" class="mini-post-list"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+  
+
+
+<style type="text/css">
+  header.intro-header {
+    position: relative;
+    background-image: url('/black-background.jpg');
+  }
+</style>
+
+<header class="intro-header ">
+
+  <div class="header-mask"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <div class="post-heading">
+          <div class="tags">
+            
+          </div>
+          <h1>How to Stay Productive as a Software Engineer</h1>
+          <h2 class="subheading"></h2>
+          <span class="meta">
+            Posted by  Chaitanya Shahare 
+            on Wed, Oct 22, 2025
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+  
+
+
+<article>
+  <div class="container">
+    <div class="row">
+
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              post-container">
+        <p>Productivity as a software engineer isn’t just about cranking out more code—it’s about working smarter, staying focused, and constantly refining how you work. In this post, I want to share six simple yet practical strategies that have genuinely helped me stay productive and balanced. These aren’t abstract ideas or buzzwords, but real habits and approaches that make it easier to deliver good work without burning out along the way.</p>
+<h2 id="1-always-work-from-a-list">1. Always work from a list<a class="anchorjs-link" href="#1-always-work-from-a-list"></a></h2><p>Have your todo list of tasks ready the day before or every morning. This will help you with a clear roadmap to get your tasks done.</p>
+<p>Make sure the list is ordered by priority (highest priority first) and do not pick up a low priority task when a high priority task is incomplete. Exception being if the low priority task takes less than 2 minutes.</p>
+<blockquote>
+<p>Think strategically, act tactically.</p>
+</blockquote>
+<p>Plan like an engineer and then code like a programmer.</p>
+<h2 id="2-track-time-spent-on-each-tasks">2. Track time spent on each tasks<a class="anchorjs-link" href="#2-track-time-spent-on-each-tasks"></a></h2><p>We need to be aware of on which tasks we are spending our time. For this its important to track your time on each task.</p>
+<p>You can you a sophisticated time tracker or just add a nested bullet point in your task list with the time spent in sessions and define a session duration for yourself and set a timer, when it goes off increment the session.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-md" data-lang="md"><span style="display:flex;"><span><span style="color:#ff79c6">- [ ]</span> Write code
+</span></span><span style="display:flex;"><span>	<span style="color:#ff79c6">-</span> Sessions(25 min): 2
+</span></span></code></pre></div><p>Its pretty simple but effective.</p>
+<blockquote>
+<p>Simplicity scales, complexity fails.</p>
+</blockquote>
+<h2 id="3-ask-questions--doubt-upfront">3. Ask questions &amp; doubt upfront<a class="anchorjs-link" href="#3-ask-questions--doubt-upfront"></a></h2><p>Whenever we are getting a task assigned ask the clarifying questions upfront and do not wait for trying all the approaches and then clarifying your doubts, this will only slow you down.</p>
+<p>And if the assigner is busy you have to wait on them to proceed anyway, so why not just ask doubts upfront.</p>
+<h2 id="4-dont-be-stuck">4. Don&rsquo;t be stuck<a class="anchorjs-link" href="#4-dont-be-stuck"></a></h2><p>Asking for help is a skill and as software engineers its pretty important. We all can figure out a problem given enough time, but thats the luxury we don&rsquo;t have. We need to ship fast. So if you are stuck for more than <strong>1 session</strong> ask for help to some one who knows the technology or the problem.</p>
+<h2 id="5-understanding-the-code-you-write">5. Understanding the code you write<a class="anchorjs-link" href="#5-understanding-the-code-you-write"></a></h2><p>In this age of AI its pretty easy to out source the boring parts to AI, prompt -&gt; copy paste code -&gt; everything works.</p>
+<p>But theres a problem, if we have a problem in the future that build on this problem, we won&rsquo;t be able to figure it out as easily as if we had stoped and took some time to understand the solution from the AI, if the approach was novel enough maybe even took some notes.</p>
+<p>We need to think with the bigger picture in mind, we need to grow as a software engineer.</p>
+<h2 id="6-taking-notes-for-concepts-that-are-new-to-you">6. Taking notes for concepts that are new to you<a class="anchorjs-link" href="#6-taking-notes-for-concepts-that-are-new-to-you"></a></h2><p>Notes will save you a lot of time when you encounter a problem you&rsquo;ve encountered a similar problem before.</p>
+<p>We have all been there, we have a problem, after a lot of research we solve it, after a while we again have the same problem, we know we had found a solution to it but do not remember the solution, now we have to do the entire research process again.</p>
+<p>If we are just a bit disciplined in taking notes on things that are new to us and that we can easily forget, we don&rsquo;t have to worry about such problems.</p>
+<blockquote>
+<p>Bonus: Writing notes help consolidate and clarify our own thoughts.</p>
+</blockquote>
+<h2 id="conclusion">Conclusion<a class="anchorjs-link" href="#conclusion"></a></h2><p>This is by no means an exhaustive list, but these are the things that keep me productive throughout the day as a software engineer.</p>
+
+
+        <hr style="visibility: hidden;" />
+        <ul class="pager">
+          
+          <li class="previous">
+            <a href="/posts/week-25-gsoc/" data-toggle="tooltip" data-placement="top" title="Week 25 Google Summer of Code 2024 Wrap Up">
+              Previous<br>
+              <span>Week 25 Google Summer of Code 2024 Wrap Up</span>
+            </a>
+          </li>
+          
+          
+        </ul>
+        <hr style="visibility: hidden;" />
+
+        
+        
+
+
+
+<div class="giscus" id="comments"></div>
+<script src="https://giscus.app/client.js" 
+  data-repo="Chaitanya-Shahare/blog-site-comments" 
+  data-repo-id="R_kgDOIa6SGg"
+  data-category="Announcements"
+  data-category-id="DIC_kwDOIa6SGs4CSgt4"
+  data-mapping="pathname"
+  data-strict="0" 
+  data-reactions-enabled="1" 
+  data-emit-metadata="0" 
+  data-input-position="top"
+  data-theme="light_tritanopia"
+  data-lang="en"
+  crossorigin="anonymous"
+  async>
+  </script>
+
+
+
+
+      </div>
+
+      
+      
+      
+      <div class="
+              col-lg-2 col-lg-offset-0
+              visible-lg-block
+              sidebar-container
+              catalog-container">
+        <div class="side-catalog">
+          <hr class="hidden-sm hidden-xs">
+          <h5>
+            <a class="catalog-toggle" href="#">CATALOG</a>
+          </h5>
+          <ul class="catalog-body"></ul>
+        </div>
+      </div>
+      
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              sidebar-container">
+
+        
+        
+        <section>
+  
+  
+  <hr class="hidden-sm hidden-xs">
+  
+  <h5>FEATURED TAGS</h5>
+  <div class="tags">
+    
+    <a href="/tags/bash/">Bash</a>
+    
+    <a href="/tags/cli/">Cli</a>
+    
+    <a href="/tags/editor/">Editor</a>
+    
+    <a href="/tags/front-end/">Front End</a>
+    
+    <a href="/tags/git/">Git</a>
+    
+    <a href="/tags/github/">Github</a>
+    
+    <a href="/tags/gitlab/">Gitlab</a>
+    
+    <a href="/tags/goals/">Goals</a>
+    
+    <a href="/tags/gsoc/">Gsoc</a>
+    
+    <a href="/tags/homebrew/">Homebrew</a>
+    
+    <a href="/tags/html/">Html</a>
+    
+    <a href="/tags/iterm2/">Iterm2</a>
+    
+    <a href="/tags/jupyter/">Jupyter</a>
+    
+    <a href="/tags/keybindings/">Keybindings</a>
+    
+    <a href="/tags/keyboard-shortcut/">Keyboard-Shortcut</a>
+    
+    <a href="/tags/keyboard-shortcuts/">Keyboard-Shortcuts</a>
+    
+    <a href="/tags/linux/">Linux</a>
+    
+    <a href="/tags/llvm/">Llvm</a>
+    
+    <a href="/tags/mac/">Mac</a>
+    
+    <a href="/tags/macos/">Macos</a>
+    
+    <a href="/tags/markdown/">Markdown</a>
+    
+    <a href="/tags/mongodb/">Mongodb</a>
+    
+    <a href="/tags/music/">Music</a>
+    
+    <a href="/tags/mysql/">Mysql</a>
+    
+    <a href="/tags/neovim/">Neovim</a>
+    
+    <a href="/tags/nextjs/">Nextjs</a>
+    
+    <a href="/tags/node_modules/">Node_modules</a>
+    
+    <a href="/tags/nodejs/">Nodejs</a>
+    
+    <a href="/tags/nvim/">Nvim</a>
+    
+    <a href="/tags/obsidian/">Obsidian</a>
+    
+    <a href="/tags/opensource/">Opensource</a>
+    
+    <a href="/tags/package-manager/">Package-Manager</a>
+    
+    <a href="/tags/productivity/">Productivity</a>
+    
+    <a href="/tags/python/">Python</a>
+    
+    <a href="/tags/react/">React</a>
+    
+    <a href="/tags/reactjs/">Reactjs</a>
+    
+    <a href="/tags/rebase/">Rebase</a>
+    
+    <a href="/tags/safari/">Safari</a>
+    
+    <a href="/tags/searching/">Searching</a>
+    
+    <a href="/tags/self-improvement/">Self-Improvement</a>
+    
+    <a href="/tags/shortcuts/">Shortcuts</a>
+    
+    <a href="/tags/ssh/">Ssh</a>
+    
+    <a href="/tags/terminal/">Terminal</a>
+    
+    <a href="/tags/termux/">Termux</a>
+    
+    <a href="/tags/text-editor/">Text-Editor</a>
+    
+    <a href="/tags/ubuntu/">Ubuntu</a>
+    
+    <a href="/tags/utility/">Utility</a>
+    
+    <a href="/tags/vim/">Vim</a>
+    
+    <a href="/tags/vimwiki/">Vimwiki</a>
+    
+    <a href="/tags/virtualenv/">Virtualenv</a>
+    
+    <a href="/tags/vscode/">Vscode</a>
+    
+    <a href="/tags/web-development/">Web Development</a>
+    
+    <a href="/tags/workflow/">Workflow</a>
+    
+    <a href="/tags/youtube/">Youtube</a>
+    
+    <a href="/tags/zsh/">Zsh</a>
+    
+  </div>
+</section>
+
+        
+        
+
+      </div>
+    </div>
+  </div>
+</article>
+
+
+
+  
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        
+        <ul class="list-inline text-center">
+
+<li>
+  <a href="https://github.com/Chaitanya-Shahare" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-github fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li>
+
+<li>
+  <a href="https://linkedin.com/in/cs03/" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li>
+
+<li>
+  <a href="https://twitter.com/ChaiitanyaS" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-twitter fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li>
+
+<li>
+  <a href="https://www.instagram.com/chaitanya_shahare_" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-instagram fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li></ul>
+
+        <p class="copyright text-muted">
+          2025 | Chaitanya Shahare  
+          <br>
+          Powered by <a href="https://gohugo.io">Hugo</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src=/js/jquery.min.js></script>
+<script src=/js/bootstrap.min.js crossorigin="anonymous"></script>
+
+
+
+<script src="/js/hux-blog.min.c4ea77041cd3edbfc8b2622cd887a9a5d8760a4162d14489e36d2a3fa4c90172.js"></script>
+
+
+<script src=/js/simple-jekyll-search.min.js></script>
+
+
+<script src="/js/search.min.53bce5da475b4d362500e5ce5dddfa22e20e1b9018777411d2020b4b839c9310.js"></script>
+
+
+
+
+
+
+<script type="text/javascript">
+  function generateCatalog(selector) {
+    _containerSelector = 'div.post-container'
+    
+    var P = $(_containerSelector), a, n, t, l, i, c;
+    a = P.find('h1,h2,h3,h4');
+    
+    $(selector).html('')
+    
+    a.each(function () {
+      n = $(this).prop('tagName').toLowerCase();
+      i = "#" + $(this).prop('id');
+      t = $(this).text();
+      c = $('<a href="' + i + '" rel="nofollow">' + t + '</a>');
+      l = $('<li class="' + n + '_nav"></li>').append(c);
+      $(selector).append(l);
+    });
+    return true;
+  }
+
+  generateCatalog(".catalog-body");
+
+  
+  $(".catalog-toggle").click((function (e) {
+    e.preventDefault();
+    $('.side-catalog').toggleClass("fold")
+  }))
+</script>
+
+
+<script type="text/javascript" src='/js/jquery.nav.min.ade6bde8f9fcc6a4b40852cb892e9f5912340ab8fe1305149d917fdd16fffd8d.js'></script>
+<script>
+   $(document).ready( function () {
+    $('.catalog-body').onePageNav({
+      currentClass: "active",
+      changeHash: !1,
+      easing: "swing",
+      filter: "",
+      scrollSpeed: 700,
+      scrollOffset: 0,
+      scrollThreshold: .2,
+      begin: null,
+      end: null,
+      scrollChange: null,
+      padding: 80
+    });
+  });
+</script>
+
+
+
+
+
+
+
+<script src="/zoomjs/zoom.min.js"></script>
+
+</body>
+
+</html>
