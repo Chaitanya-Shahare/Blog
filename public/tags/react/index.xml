@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>react on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/tags/react/</link>
-    <description>Recent content in react on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>React on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/tags/react/</link>
+    <description>Recent content in React on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Sun, 01 Jan 2023 22:42:47 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/tags/react/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/react/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>How to make a new React Project</title>
-      <link>https://blog.chaitanyashahare.com/posts/new-react-project/</link>
+      <link>http://localhost:1313/posts/new-react-project/</link>
       <pubDate>Sun, 01 Jan 2023 22:42:47 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/new-react-project/</guid>
-      <description>Prerequisitesnodejs &amp;amp; npm must be installed&#xA;create-react-appUse the following command in the terminal&#xA;$ npx create-react-app dirName This creates a directory with the name &amp;lsquo;dirName&amp;rsquo;, which has all the necessary files for a react project.</description>
+      <guid>http://localhost:1313/posts/new-react-project/</guid>
+      <description>&lt;h2 id=&#34;prerequisites&#34;&gt;Prerequisites&lt;a class=&#34;anchorjs-link&#34; href=&#34;#prerequisites&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;nodejs &amp;amp; npm must be installed&lt;/p&gt;&#xA;&lt;h2 id=&#34;create-react-app&#34;&gt;create-react-app&lt;a class=&#34;anchorjs-link&#34; href=&#34;#create-react-app&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Use the following command in the terminal&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;$ npx create-react-app dirName&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;This creates a directory with the name &amp;lsquo;dirName&amp;rsquo;, which has all the necessary files for a react project.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

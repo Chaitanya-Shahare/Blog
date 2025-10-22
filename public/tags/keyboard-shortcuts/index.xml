@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>keyboard-shortcuts on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/tags/keyboard-shortcuts/</link>
-    <description>Recent content in keyboard-shortcuts on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Keyboard-Shortcuts on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/tags/keyboard-shortcuts/</link>
+    <description>Recent content in Keyboard-Shortcuts on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Fri, 28 Jul 2023 06:31:00 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/tags/keyboard-shortcuts/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/keyboard-shortcuts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Effortless MacOS Desktop Navigation: Boost Your Productivity and Master Your Workflow</title>
-      <link>https://blog.chaitanyashahare.com/posts/how-to-navigate-macos-desktops-like-a-pro/</link>
+      <link>http://localhost:1313/posts/how-to-navigate-macos-desktops-like-a-pro/</link>
       <pubDate>Fri, 28 Jul 2023 06:31:00 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/how-to-navigate-macos-desktops-like-a-pro/</guid>
-      <description>IntroductionAny one who has used a mac knows that the whole MacOS experience revolves around the concept of desktops. Desktops are a way to organize your workflow, and keep your work organized.&#xA;The problem is that most people don&amp;rsquo;t use desktops to their full potential. Most of us rely on multiple 3-finger swipes on the trackpad to navigate to the desktop we want.&#xA;In this blog post, I will show you some shortcuts that you can enable to make this process effortless.</description>
+      <guid>http://localhost:1313/posts/how-to-navigate-macos-desktops-like-a-pro/</guid>
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;a class=&#34;anchorjs-link&#34; href=&#34;#introduction&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Any one who has used a mac knows that the whole MacOS experience revolves&#xA;around the concept of desktops.&#xA;Desktops are a way to organize your workflow, and keep your work organized.&lt;/p&gt;&#xA;&lt;p&gt;The problem is that most people don&amp;rsquo;t use desktops to their full potential.&#xA;Most of us rely on multiple 3-finger swipes on the trackpad to navigate to the desktop we want.&lt;/p&gt;&#xA;&lt;p&gt;In this blog post, I will show you some shortcuts that you can enable to make this process effortless.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

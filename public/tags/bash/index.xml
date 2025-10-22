@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>bash on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/tags/bash/</link>
-    <description>Recent content in bash on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Bash on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/tags/bash/</link>
+    <description>Recent content in Bash on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Wed, 21 Aug 2024 12:06:23 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/tags/bash/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/bash/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>How to Publish a Bash Script to Homebrew</title>
-      <link>https://blog.chaitanyashahare.com/posts/how-to-publish-a-bash-script-to-homebrew/</link>
+      <link>http://localhost:1313/posts/how-to-publish-a-bash-script-to-homebrew/</link>
       <pubDate>Wed, 21 Aug 2024 12:06:23 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/how-to-publish-a-bash-script-to-homebrew/</guid>
-      <description>Homebrew is a popular package manager for macOS (and Linux) that allows you to distribute scripts and tools easily. In this guide, we&amp;rsquo;ll walk through how to publish a bash script to Homebrew so that others can install it via brew install.&#xA;1. Create the Repository for Your ScriptThe first step is to create a GitHub repository for your script.&#xA;Go to GitHub and create a new repository. Name it something relevant to your script (e.</description>
+      <guid>http://localhost:1313/posts/how-to-publish-a-bash-script-to-homebrew/</guid>
+      <description>&lt;p&gt;Homebrew is a popular package manager for macOS (and Linux) that allows you to distribute scripts and tools easily. In this guide, we&amp;rsquo;ll walk through how to publish a bash script to Homebrew so that others can install it via &lt;code&gt;brew install&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-create-the-repository-for-your-script&#34;&gt;1. Create the Repository for Your Script&lt;a class=&#34;anchorjs-link&#34; href=&#34;#1-create-the-repository-for-your-script&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;The first step is to create a GitHub repository for your script.&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Go to &lt;a href=&#34;https://github.com&#34; target=&#34;_blank&#34;&gt;GitHub&lt;/a&gt; and create a new repository. Name it something relevant to your script (e.g., &lt;code&gt;block-site&lt;/code&gt;).&lt;/li&gt;&#xA;&lt;li&gt;Clone the repository to your local machine:&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git clone https://github.com/yourusername/block-site.git&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;&#xA;&lt;li&gt;Inside the repository, add your bash script (e.g., &lt;code&gt;block_site.sh&lt;/code&gt;).&lt;/li&gt;&#xA;&lt;li&gt;Commit and push the script:&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git add block_site.sh&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git commit -m &lt;span style=&#34;color:#f1fa8c&#34;&gt;&amp;#34;Add block site script&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git push origin main&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h2 id=&#34;2-create-a-release-for-the-repository&#34;&gt;2. Create a Release for the Repository&lt;a class=&#34;anchorjs-link&#34; href=&#34;#2-create-a-release-for-the-repository&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Once your script is in the repository, you&amp;rsquo;ll need to create a versioned release. This is essential for Homebrew to fetch your script.&lt;/p&gt;</description>
     </item>
     <item>
       <title>How to Make a Bash Script Executable</title>
-      <link>https://blog.chaitanyashahare.com/posts/08-how-to-make-a-bash-script-executable/</link>
+      <link>http://localhost:1313/posts/08-how-to-make-a-bash-script-executable/</link>
       <pubDate>Tue, 22 Nov 2022 12:31:37 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/08-how-to-make-a-bash-script-executable/</guid>
-      <description>Bash scripts can be used to automate bash shell commands, they have the extention .sh. I personally use these to do some repetitive tasks like deploying a new post to this site.&#xA;To run a bash script you need to use the following command syntax in the command line:&#xA;sh ./address/scriptName.sh But the script is not executable by itself, to make it executable follow the following steps&#xA;1. Add approriate shebangFor bash add the following shebang at the top of the script</description>
+      <guid>http://localhost:1313/posts/08-how-to-make-a-bash-script-executable/</guid>
+      <description>&lt;p&gt;Bash scripts can be used to automate bash shell commands, they have the extention &lt;code&gt;.sh&lt;/code&gt;.&#xA;I personally use these to do some repetitive tasks like deploying a new post to this site.&lt;/p&gt;&#xA;&lt;p&gt;To run a bash script you need to use the following command syntax in the command line:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sh ./address/scriptName.sh&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;But the script is not executable by itself,&#xA;to make it executable follow the following steps&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-add-approriate-shebang&#34;&gt;1. Add approriate shebang&lt;a class=&#34;anchorjs-link&#34; href=&#34;#1-add-approriate-shebang&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;For bash add the following shebang at the top of the script&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

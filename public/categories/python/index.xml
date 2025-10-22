@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>python on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/categories/python/</link>
-    <description>Recent content in python on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Python on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/categories/python/</link>
+    <description>Recent content in Python on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Sun, 27 Aug 2023 11:00:33 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/categories/python/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/categories/python/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>How to Create a Virtual Environment for Python Projects</title>
-      <link>https://blog.chaitanyashahare.com/posts/how-to-create-a-virtual-environment-for-python-projects/</link>
+      <link>http://localhost:1313/posts/how-to-create-a-virtual-environment-for-python-projects/</link>
       <pubDate>Sun, 27 Aug 2023 11:00:33 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/how-to-create-a-virtual-environment-for-python-projects/</guid>
-      <description>Creating a virtual environment for your Python projects is a best practice to manage project dependencies and isolate them from the system-wide Python installation. This helps to avoid conflicts between different projects that might require different versions of the same package.&#xA;Here&amp;rsquo;s how you can create a virtual environment:&#xA;Using virtualenv: Install virtualenv (if not already installed): Open your terminal or command prompt and run: pip install virtualenv&#xA;Navigate to your project directory: Open the terminal and navigate to the directory where you want to create your virtual environment.</description>
+      <guid>http://localhost:1313/posts/how-to-create-a-virtual-environment-for-python-projects/</guid>
+      <description>&lt;p&gt;Creating a virtual environment for your Python projects is a best practice to&#xA;manage project dependencies and isolate them from the system-wide Python&#xA;installation. This helps to avoid conflicts between different projects that&#xA;might require different versions of the same package.&lt;/p&gt;&#xA;&lt;p&gt;Here&amp;rsquo;s how you can create a virtual environment:&lt;/p&gt;&#xA;&lt;h2 id=&#34;using-virtualenv&#34;&gt;Using virtualenv:&lt;a class=&#34;anchorjs-link&#34; href=&#34;#using-virtualenv&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Install virtualenv (if not already installed):&lt;/strong&gt; Open your terminal or&#xA;command prompt and run: &lt;code&gt;pip install virtualenv&lt;/code&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Navigate to your project directory:&lt;/strong&gt; Open the terminal and navigate to the&#xA;directory where you want to create your virtual environment.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

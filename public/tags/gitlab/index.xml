@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>gitlab on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/tags/gitlab/</link>
-    <description>Recent content in gitlab on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Gitlab on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/tags/gitlab/</link>
+    <description>Recent content in Gitlab on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Sun, 19 May 2024 22:16:28 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/tags/gitlab/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/gitlab/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Essential GitLab CLI Commands for Efficiency</title>
-      <link>https://blog.chaitanyashahare.com/posts/gitlab-cli-command/</link>
+      <link>http://localhost:1313/posts/gitlab-cli-command/</link>
       <pubDate>Sun, 19 May 2024 22:16:28 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/gitlab-cli-command/</guid>
-      <description>GitLab, a popular platform for collaborative software development, offers a robust suite of tools to manage your repositories, CI/CD pipelines, and more. Among these tools, the GitLab CLI (Command Line Interface), known as glab, is a powerful asset that can streamline your workflow. Whether you’re an experienced developer or a newcomer, mastering glab can significantly boost your productivity. This blog post will guide you through the most useful glab commands to enhance your development process.</description>
+      <guid>http://localhost:1313/posts/gitlab-cli-command/</guid>
+      <description>&lt;p&gt;GitLab, a popular platform for collaborative software development, offers a&#xA;robust suite of tools to manage your repositories, CI/CD pipelines, and more.&#xA;Among these tools, the GitLab CLI (Command Line Interface), known as &lt;code&gt;glab&lt;/code&gt;, is&#xA;a powerful asset that can streamline your workflow. Whether you’re an&#xA;experienced developer or a newcomer, mastering &lt;code&gt;glab&lt;/code&gt; can significantly boost&#xA;your productivity. This blog post will guide you through the most useful &lt;code&gt;glab&lt;/code&gt;&#xA;commands to enhance your development process.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

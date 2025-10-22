@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>text-editor on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/tags/text-editor/</link>
-    <description>Recent content in text-editor on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Text-Editor on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/tags/text-editor/</link>
+    <description>Recent content in Text-Editor on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Sun, 13 Nov 2022 12:40:47 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/tags/text-editor/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/text-editor/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Why Vim Is Just Better</title>
-      <link>https://blog.chaitanyashahare.com/posts/03-why-vim-is-just-better/</link>
+      <link>http://localhost:1313/posts/03-why-vim-is-just-better/</link>
       <pubDate>Sun, 13 Nov 2022 12:40:47 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/03-why-vim-is-just-better/</guid>
-      <description>What is Vim?According to the Vim&amp;rsquo;s official website, Vim is a highly configurable text editor built to make creating and changing any kind of text very efficient. It is included as &amp;ldquo;vi&amp;rdquo; with most UNIX systems and with Apple OS X. Also it is free &amp;amp; opensource.&#xA;Vim features Its memory footprint is very low and is a terminal app. It is command centric. You can perform complex text related task with few commands.</description>
+      <guid>http://localhost:1313/posts/03-why-vim-is-just-better/</guid>
+      <description>&lt;p&gt;&lt;figure&gt;&#xA;  &lt;a class=&#34;paragraph-image&#34;&gt;&#xA;    &lt;img data-src=&#34;https://download.logo.wine/logo/Vim_%28text_editor%29/Vim_%28text_editor%29-Logo.wine.png&#34; data-action=&#34;zoom&#34; alt=&#34;Vim logo&#34;  class=&#34;lazyload&#34;&gt;&#xA;  &lt;/a&gt;&#xA;  &#xA;&lt;/figure&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-is-vim&#34;&gt;What is Vim?&lt;a class=&#34;anchorjs-link&#34; href=&#34;#what-is-vim&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;According to the Vim&amp;rsquo;s &lt;a href=&#34;https://www.vim.org&#34; target=&#34;_blank&#34;&gt;official website&lt;/a&gt;,&#xA;Vim is a highly configurable text editor built to make creating and changing any kind of text very efficient. It is included as &amp;ldquo;vi&amp;rdquo; with most UNIX systems and with Apple OS X.&#xA;Also it is free &amp;amp; opensource.&lt;/p&gt;&#xA;&lt;h2 id=&#34;vim-features&#34;&gt;Vim features&lt;a class=&#34;anchorjs-link&#34; href=&#34;#vim-features&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;&#xA;&lt;li&gt;Its memory footprint is very low and is a terminal app.&lt;/li&gt;&#xA;&lt;li&gt;It is command centric. You can perform complex text related task with few commands.&lt;/li&gt;&#xA;&lt;li&gt;It is highly configurable and uses simple text file to store its configuration.&lt;/li&gt;&#xA;&lt;li&gt;There are many plug-in available for Vim. Its functionality can be extended in great manner using these plug-in.&lt;/li&gt;&#xA;&lt;li&gt;It supports multiple windows. Using this feature screen can be split into multiple windows.&lt;/li&gt;&#xA;&lt;li&gt;Same as multiple windows, it also supports multiple buffers.&lt;/li&gt;&#xA;&lt;li&gt;It supports multiple tabs which allows to work on multiple files.&lt;/li&gt;&#xA;&lt;li&gt;It supports recording features which allows to record and play Vim commands in repeated manner.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;advantages-over-other-textcode-editors&#34;&gt;Advantages over other text/code editors&lt;a class=&#34;anchorjs-link&#34; href=&#34;#advantages-over-other-textcode-editors&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;&#xA;&lt;li&gt;It uses a mode based workflow - normal mode, insert mode, etc.&lt;/li&gt;&#xA;&lt;li&gt;It can do everything with just the keyboard so you don&amp;rsquo;t have to reach for the mouse.&lt;/li&gt;&#xA;&lt;li&gt;It can be customised to the users needs, can even be configured to be used as a fully loaded IDE.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;vim-as-ide&#34;&gt;Vim as IDE&lt;a class=&#34;anchorjs-link&#34; href=&#34;#vim-as-ide&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;&lt;figure&gt;&#xA;  &lt;a class=&#34;paragraph-image&#34;&gt;&#xA;    &lt;img data-src=&#34;https://user-images.githubusercontent.com/13142418/176910121-8e7ca78f-8434-4ac7-9b02-08c4d15f8ad9.png&#34; data-action=&#34;zoom&#34; alt=&#34;SpacVim home page&#34;  class=&#34;lazyload&#34;&gt;&#xA;  &lt;/a&gt;&#xA;  &#xA;&lt;/figure&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

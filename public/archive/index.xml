@@ -2,11 +2,11 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Archive on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/archive/</link>
+    <link>http://localhost:1313/archive/</link>
     <description>Recent content in Archive on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
-    <atom:link href="https://blog.chaitanyashahare.com/archive/index.xml" rel="self" type="application/rss+xml" />
+    <copyright>2025 | Chaitanya Shahare</copyright>
+    <atom:link href="http://localhost:1313/archive/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>

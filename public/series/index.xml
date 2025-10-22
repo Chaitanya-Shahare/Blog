@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Series on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/series/</link>
+    <link>http://localhost:1313/series/</link>
     <description>Recent content in Series on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Thu, 07 Nov 2024 11:36:16 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/series/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/series/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Google Summer of Code</title>
-      <link>https://blog.chaitanyashahare.com/series/gsoc/</link>
+      <link>http://localhost:1313/series/gsoc/</link>
       <pubDate>Thu, 07 Nov 2024 11:36:16 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/series/gsoc/</guid>
+      <guid>http://localhost:1313/series/gsoc/</guid>
       <description></description>
     </item>
   </channel>

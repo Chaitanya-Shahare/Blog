@@ -1,34 +1,34 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>web development on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/tags/web-development/</link>
-    <description>Recent content in web development on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Web Development on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/tags/web-development/</link>
+    <description>Recent content in Web Development on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Sun, 12 May 2024 09:59:59 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/tags/web-development/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/web-development/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>LLVM.org Website Redesign GSoC Project Introduction</title>
-      <link>https://blog.chaitanyashahare.com/posts/llvm-org-website-redesign-gsoc-project-introduction/</link>
+      <link>http://localhost:1313/posts/llvm-org-website-redesign-gsoc-project-introduction/</link>
       <pubDate>Sun, 12 May 2024 09:59:59 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/llvm-org-website-redesign-gsoc-project-introduction/</guid>
-      <description>IntroductionI’m Chaitanya Shahare, a passionate full-stack web developer and a pre-final-year Mechanical Engineering student at the National Institute of Technology Srinagar, India. This summer, I&amp;rsquo;m delighted to embark on an exciting journey with LLVM as Google Summer of Code 2024 contributor, where I&amp;rsquo;ll be contributing to the LLVM project by improving the look and feel of its central hub, the LLVM.org website.&#xA;Mentors: Tanya Lattner and Vassil Vassilev&#xA;Why I Chose LLVM.</description>
+      <guid>http://localhost:1313/posts/llvm-org-website-redesign-gsoc-project-introduction/</guid>
+      <description>&lt;h3 id=&#34;introduction&#34;&gt;Introduction&lt;a class=&#34;anchorjs-link&#34; href=&#34;#introduction&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;I’m Chaitanya Shahare, a passionate full-stack web developer and a pre-final-year&#xA;Mechanical Engineering student at the National Institute of Technology&#xA;Srinagar, India. This summer, I&amp;rsquo;m delighted to embark on an exciting journey with LLVM as&#xA;Google Summer of Code 2024 contributor, where I&amp;rsquo;ll be contributing to the LLVM project by&#xA;improving the look and feel of its central hub, the LLVM.org website.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Mentors&lt;/strong&gt;: &lt;a href=&#34;https://github.com/tlattner&#34; target=&#34;_blank&#34;&gt;Tanya Lattner&lt;/a&gt; and &lt;a href=&#34;https://github.com/vgvassilev&#34; target=&#34;_blank&#34;&gt;Vassil Vassilev&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;why-i-chose-llvmorg&#34;&gt;Why I Chose LLVM.org&lt;a class=&#34;anchorjs-link&#34; href=&#34;#why-i-chose-llvmorg&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;My fascination with coding and web development is about&#xA;making a real impact. LLVM.org is not just a website; it&amp;rsquo;s a vital resource for&#xA;developers, researchers, and enthusiasts involved in the LLVM project. The site&#xA;provides crucial information, updates, and tools needed by the LLVM community&#xA;to thrive. Over time, the website has grown organically, which now calls for a&#xA;systematic redesign to enhance its functionality and aesthetic appeal. My&#xA;project focuses on making LLVM.org more modern, navigable, and user-friendly,&#xA;ensuring it continues to serve as a robust platform supporting innovation in&#xA;compiler technology.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Vscode Like Live Server for Terminal</title>
-      <link>https://blog.chaitanyashahare.com/posts/04-vscode-like-live-server-for-terminal/</link>
+      <link>http://localhost:1313/posts/04-vscode-like-live-server-for-terminal/</link>
       <pubDate>Tue, 15 Nov 2022 10:38:55 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/04-vscode-like-live-server-for-terminal/</guid>
-      <description>What is Live Server?Live Server lets the user to see the real time changes done in .html files in a browser.&#xA;Live Server in VS CodeIn Visual Studio Code, there&amp;rsquo;s a plugin &amp;lsquo;Live Server&amp;rsquo; which let&amp;rsquo;s the user host a local live server to see the changes in there html project.&#xA;live-serverlive-server is an npm package which basically sets up a live server.&#xA;RequirementsMust have node &amp;amp; npm installed.&#xA;InstallationRun the following command in the terminal.</description>
+      <guid>http://localhost:1313/posts/04-vscode-like-live-server-for-terminal/</guid>
+      <description>&lt;h2 id=&#34;what-is-live-server&#34;&gt;What is Live Server?&lt;a class=&#34;anchorjs-link&#34; href=&#34;#what-is-live-server&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Live Server lets the user to see the real time changes done in .html files in a browser.&lt;/p&gt;&#xA;&lt;h2 id=&#34;live-server-in-vs-code&#34;&gt;Live Server in VS Code&lt;a class=&#34;anchorjs-link&#34; href=&#34;#live-server-in-vs-code&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;In Visual Studio Code, there&amp;rsquo;s a plugin &amp;lsquo;Live Server&amp;rsquo; which let&amp;rsquo;s the user host a local live server&#xA;to see the changes in there html project.&lt;/p&gt;&#xA;&lt;h2 id=&#34;live-server&#34;&gt;live-server&lt;a class=&#34;anchorjs-link&#34; href=&#34;#live-server&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;live-server is an &lt;code&gt;npm&lt;/code&gt; package which basically sets up a live server.&lt;/p&gt;&#xA;&lt;h2 id=&#34;requirements&#34;&gt;Requirements&lt;a class=&#34;anchorjs-link&#34; href=&#34;#requirements&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Must have &lt;code&gt;node&lt;/code&gt; &amp;amp; &lt;code&gt;npm&lt;/code&gt; installed.&lt;/p&gt;&#xA;&lt;h2 id=&#34;installation&#34;&gt;Installation&lt;a class=&#34;anchorjs-link&#34; href=&#34;#installation&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Run the following command in the terminal.&lt;/p&gt;</description>
     </item>
     <item>
       <title>How to add social media preview (WhatsApp card) to your website</title>
-      <link>https://blog.chaitanyashahare.com/posts/02-how-to-add-social-media-preview/</link>
+      <link>http://localhost:1313/posts/02-how-to-add-social-media-preview/</link>
       <pubDate>Mon, 24 Oct 2022 23:07:10 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/02-how-to-add-social-media-preview/</guid>
-      <description>You might have come across some websites that when shared on social media platforms like Twitter &amp;amp; WhatsApp shows a preview card of the website which typically includes an image and a short description of the page. This is accomplished with the use of OpenGraph protocol. This is used to add meta data to your websites.&#xA;How to add social media previewThis is done by adding OpenGraph meta tags to the &amp;lt;head&amp;gt; tag of the HTML file.</description>
+      <guid>http://localhost:1313/posts/02-how-to-add-social-media-preview/</guid>
+      <description>&lt;p&gt;You might have come across some websites that when shared on social media platforms like Twitter &amp;amp; WhatsApp shows a preview card of the website which typically includes an image and a short description of the page. This is accomplished with the use of OpenGraph protocol. This is used to add meta data to your websites.&lt;/p&gt;&#xA;&lt;p&gt;&lt;figure&gt;&#xA;  &lt;a class=&#34;paragraph-image&#34;&gt;&#xA;    &lt;img data-src=&#34;https://chaitanyashahare.hashnode.dev/_next/image?url=https%3A%2F%2Fcdn.hashnode.com%2Fres%2Fhashnode%2Fimage%2Fupload%2Fv1666528513855%2F9R9hl2uyo.png%3Fw%3D1600%26h%3D840%26fit%3Dcrop%26crop%3Dentropy%26auto%3Dcompress%2Cformat%26format%3Dwebp&amp;amp;w=3840&amp;amp;q=75&#34; data-action=&#34;zoom&#34; alt=&#34;Opengraph example on WhatsApp&#34;  class=&#34;lazyload&#34;&gt;&#xA;  &lt;/a&gt;&#xA;  &#xA;&lt;/figure&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;how-to-add-social-media-preview&#34;&gt;How to add social media preview&lt;a class=&#34;anchorjs-link&#34; href=&#34;#how-to-add-social-media-preview&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;This is done by adding OpenGraph meta tags to the &lt;code&gt;&amp;lt;head&amp;gt;&lt;/code&gt; tag of the HTML file. For example:&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

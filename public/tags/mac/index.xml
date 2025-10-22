@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>mac on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/tags/mac/</link>
-    <description>Recent content in mac on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Mac on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/tags/mac/</link>
+    <description>Recent content in Mac on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Sat, 21 Oct 2023 10:50:52 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/tags/mac/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/mac/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Open Control Center on Mac With a Keyboard Shortcut</title>
-      <link>https://blog.chaitanyashahare.com/posts/open-control-center-with-a-keyboard-shortcut/</link>
+      <link>http://localhost:1313/posts/open-control-center-with-a-keyboard-shortcut/</link>
       <pubDate>Sat, 21 Oct 2023 10:50:52 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/open-control-center-with-a-keyboard-shortcut/</guid>
-      <description>Looking to boost your Mac&amp;rsquo;s functionality with a quick shortcut? I&amp;rsquo;ve got you covered! Learn how to open Control Center in macOS effortlessly by using Fn + C. It&amp;rsquo;s a time-saving trick that grants you instant access to key settings and features. Here&amp;rsquo;s how:&#xA;Locate the &amp;lsquo;Fn&amp;rsquo; Key: Find the &amp;lsquo;Fn&amp;rsquo; key on your Mac&amp;rsquo;s keyboard. It&amp;rsquo;s usually in the lower-left corner.&#xA;Press &amp;lsquo;Fn + C&amp;rsquo;: With your &amp;lsquo;Fn&amp;rsquo; key identified, simply press it simultaneously with the &amp;lsquo;C&amp;rsquo; key.</description>
+      <guid>http://localhost:1313/posts/open-control-center-with-a-keyboard-shortcut/</guid>
+      <description>&lt;p&gt;Looking to boost your Mac&amp;rsquo;s functionality with a quick shortcut? I&amp;rsquo;ve got you&#xA;covered! Learn how to open Control Center in macOS effortlessly by using &lt;code&gt;Fn + C&lt;/code&gt;. It&amp;rsquo;s a time-saving trick that grants you instant access to key settings and&#xA;features. Here&amp;rsquo;s how:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Locate the &amp;lsquo;Fn&amp;rsquo; Key:&lt;/strong&gt; Find the &amp;lsquo;Fn&amp;rsquo; key on your Mac&amp;rsquo;s keyboard. It&amp;rsquo;s&#xA;usually in the lower-left corner.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Press &amp;lsquo;Fn + C&amp;rsquo;:&lt;/strong&gt; With your &amp;lsquo;Fn&amp;rsquo; key identified, simply press it&#xA;simultaneously with the &amp;lsquo;C&amp;rsquo; key.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

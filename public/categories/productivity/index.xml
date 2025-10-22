@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>productivity on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/categories/productivity/</link>
-    <description>Recent content in productivity on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Productivity on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/categories/productivity/</link>
+    <description>Recent content in Productivity on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Sun, 14 May 2023 19:29:26 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/categories/productivity/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/categories/productivity/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>From Cramped to Comfy: My College Hostel Room Budget Desk Setup that Changed the Game</title>
-      <link>https://blog.chaitanyashahare.com/posts/hostel-room-budget-desk-setup/</link>
+      <link>http://localhost:1313/posts/hostel-room-budget-desk-setup/</link>
       <pubDate>Sun, 14 May 2023 19:29:26 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/hostel-room-budget-desk-setup/</guid>
-      <description>Desk setups are pretty important when you have to spend hours in front of a computer. This is especially true for a college student.&#xA;So, I&amp;rsquo;ll be sharing my Budget, Minimal Desk setup in my hostel room at the National Institute of Technology Srinagar (NITSRI).&#xA;Things to keep in mind As this is a hostel room setup can&amp;rsquo;t have anything expensive as it can be damaged and budget of course. It shouldn&amp;rsquo;t occupy much space as hostel rooms are pretty small and you have to share them with others.</description>
+      <guid>http://localhost:1313/posts/hostel-room-budget-desk-setup/</guid>
+      <description>&lt;p&gt;Desk setups are pretty important when you have to spend hours in front of a computer.&#xA;This is especially true for a college student.&lt;/p&gt;&#xA;&lt;p&gt;So, I&amp;rsquo;ll be sharing my &lt;strong&gt;Budget&lt;/strong&gt;, &lt;strong&gt;Minimal&lt;/strong&gt; Desk setup in my hostel room at the National Institute of Technology Srinagar (NITSRI).&lt;/p&gt;&#xA;&lt;h2 id=&#34;things-to-keep-in-mind&#34;&gt;Things to keep in mind&lt;a class=&#34;anchorjs-link&#34; href=&#34;#things-to-keep-in-mind&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;&#xA;&lt;li&gt;As this is a hostel room setup can&amp;rsquo;t have anything expensive as it can be damaged and budget of course.&lt;/li&gt;&#xA;&lt;li&gt;It shouldn&amp;rsquo;t occupy much space as hostel rooms are pretty small and you have to share them with others. In my case, 4 roommates.&lt;/li&gt;&#xA;&lt;li&gt;Another reason for a minimal setup is you have to move through hostels each year of college and eventually you have to move out, so it must be easy to transport.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;lets-get-started&#34;&gt;Let&amp;rsquo;s get started&lt;a class=&#34;anchorjs-link&#34; href=&#34;#lets-get-started&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;&lt;figure&gt;&#xA;  &lt;a class=&#34;paragraph-image&#34;&gt;&#xA;    &lt;img data-src=&#34;http://localhost:1313/images/posts/desk-setup/setup.jpg&#34; data-action=&#34;zoom&#34; alt=&#34;setup&#34;  class=&#34;lazyload&#34;&gt;&#xA;  &lt;/a&gt;&#xA;  &#xA;&lt;/figure&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Maximize Your Productivity: Create a Schedule with ChatGPT and Sync it with Google Calendar</title>
-      <link>https://blog.chaitanyashahare.com/posts/maximise-your-productivity-create-a-schedule-with-chatgpt-and-sync-it-with-google-calendar/</link>
+      <link>http://localhost:1313/posts/maximise-your-productivity-create-a-schedule-with-chatgpt-and-sync-it-with-google-calendar/</link>
       <pubDate>Tue, 09 May 2023 15:00:16 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/maximise-your-productivity-create-a-schedule-with-chatgpt-and-sync-it-with-google-calendar/</guid>
-      <description>IntroductionPlanning ahead is arguably the most important skill for being more productive. Nothing notable can be accomplished without a plan. A daily schedule can help you achieve your goals and remove the stress of wondering what to do next.&#xA;With a good plan and schedule, you can sit back and relax when it&amp;rsquo;s time to relax and get things done when you&amp;rsquo;ve planned it. You can be assured that you have adequate time for all your commitments.</description>
+      <guid>http://localhost:1313/posts/maximise-your-productivity-create-a-schedule-with-chatgpt-and-sync-it-with-google-calendar/</guid>
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;a class=&#34;anchorjs-link&#34; href=&#34;#introduction&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Planning ahead is arguably the most important skill for being more productive.&#xA;Nothing notable can be accomplished without a plan. A daily schedule can help&#xA;you achieve your goals and remove the stress of wondering what to do next.&lt;/p&gt;&#xA;&lt;p&gt;With a good plan and schedule, you can sit back and relax when it&amp;rsquo;s time to&#xA;relax and get things done when you&amp;rsquo;ve planned it. You can be assured that you&#xA;have adequate time for all your commitments.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

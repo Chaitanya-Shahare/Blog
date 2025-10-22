@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>markdown on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/tags/markdown/</link>
-    <description>Recent content in markdown on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Markdown on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/tags/markdown/</link>
+    <description>Recent content in Markdown on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Tue, 28 May 2024 22:21:44 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/tags/markdown/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/markdown/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Friendship Broken with Vimwiki, Now Obsidian.nvim is My New Best Friend</title>
-      <link>https://blog.chaitanyashahare.com/posts/vimwiki-to-obsidian/</link>
+      <link>http://localhost:1313/posts/vimwiki-to-obsidian/</link>
       <pubDate>Tue, 28 May 2024 22:21:44 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/vimwiki-to-obsidian/</guid>
-      <description>In the search for the perfect note-taking tool, we often stumble upon a solution that works great for a while, only to find ourselves needing something more later on. That was my journey with Vimwiki. It was a reliable tool, but as my needs evolved, I found myself struggling with its limitations. That’s when I discovered Obsidian.nvim, and it quickly became my new favorite.&#xA;Why I Needed a Change1. Filetype IssuesOne of the main problems I faced with Vimwiki was that all my Markdown files were being assigned the Vimwiki filetype.</description>
+      <guid>http://localhost:1313/posts/vimwiki-to-obsidian/</guid>
+      <description>&lt;p&gt;In the search for the perfect note-taking tool, we often stumble upon a&#xA;solution that works great for a while, only to find ourselves needing something&#xA;more later on. That was my journey with Vimwiki. It was a reliable tool, but as&#xA;my needs evolved, I found myself struggling with its limitations. That’s when I&#xA;discovered Obsidian.nvim, and it quickly became my new favorite.&lt;/p&gt;&#xA;&lt;h2 id=&#34;why-i-needed-a-change&#34;&gt;Why I Needed a Change&lt;a class=&#34;anchorjs-link&#34; href=&#34;#why-i-needed-a-change&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;h3 id=&#34;1-filetype-issues&#34;&gt;1. &lt;strong&gt;Filetype Issues&lt;/strong&gt;&lt;a class=&#34;anchorjs-link&#34; href=&#34;#1-filetype-issues&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;One of the main problems I faced with Vimwiki was that all my Markdown files&#xA;were being assigned the Vimwiki filetype. This created numerous issues:&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

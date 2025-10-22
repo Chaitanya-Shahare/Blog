@@ -1,48 +1,48 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>vscode on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/tags/vscode/</link>
-    <description>Recent content in vscode on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Vscode on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/tags/vscode/</link>
+    <description>Recent content in Vscode on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Wed, 30 Aug 2023 16:47:03 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/tags/vscode/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/vscode/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>15 Most used Vscode Jupyter Notebooks Keyboard Shortcuts</title>
-      <link>https://blog.chaitanyashahare.com/posts/vscode-jupyter-notebooks-keyboard-shortcuts/</link>
+      <link>http://localhost:1313/posts/vscode-jupyter-notebooks-keyboard-shortcuts/</link>
       <pubDate>Wed, 30 Aug 2023 16:47:03 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/vscode-jupyter-notebooks-keyboard-shortcuts/</guid>
-      <description>In the realm of data science, Jupyter Notebooks have long been a staple for interactive coding and analysis. Their seamless integration with Visual Studio Code (VS Code) has only added to their allure, providing a potent combination of code development, visualization, and documentation.&#xA;To further enhance your productivity, mastering keyboard shortcuts is essential.&#xA;In this guide, we&amp;rsquo;ll delve into some of the most valuable keyboard shortcuts for working with Jupyter Notebooks in VS Code (.</description>
+      <guid>http://localhost:1313/posts/vscode-jupyter-notebooks-keyboard-shortcuts/</guid>
+      <description>&lt;p&gt;In the realm of data science, Jupyter Notebooks have long been a staple for&#xA;interactive coding and analysis.&#xA;Their seamless integration with Visual Studio&#xA;Code (VS Code) has only added to their allure, providing a potent combination of&#xA;code development, visualization, and documentation.&lt;/p&gt;&#xA;&lt;p&gt;To further enhance your productivity, mastering keyboard shortcuts is essential.&lt;/p&gt;&#xA;&lt;p&gt;In this guide, we&amp;rsquo;ll delve into some of the most valuable keyboard shortcuts for working with Jupyter&#xA;Notebooks in VS Code (.ipynb files), enabling you to streamline your workflow&#xA;and conquer your data-driven tasks with finesse.&lt;/p&gt;</description>
     </item>
     <item>
       <title>How to Add Relative Line Numbers in Vscode</title>
-      <link>https://blog.chaitanyashahare.com/posts/how-to-add-relative-line-numbers-in-vscode/</link>
+      <link>http://localhost:1313/posts/how-to-add-relative-line-numbers-in-vscode/</link>
       <pubDate>Sun, 20 Aug 2023 10:05:02 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/how-to-add-relative-line-numbers-in-vscode/</guid>
-      <description>IntroductionIf you are a vim user switching to VSCode for some reason you might want the line numbers to be relative. This is a simple guide to do that.&#xA;Steps Open the command palette by pressing Ctrl+Shift+P or Cmd+Shift+P on Mac. Type settings.json and select Preferences: Open Settings (JSON). Add the following line to the file: &amp;#34;editor.lineNumbers&amp;#34;: &amp;#34;relative&amp;#34; Save the file and you are done. ConclusionThis is a simple guide to add relative line numbers in vscode.</description>
+      <guid>http://localhost:1313/posts/how-to-add-relative-line-numbers-in-vscode/</guid>
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;a class=&#34;anchorjs-link&#34; href=&#34;#introduction&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;If you are a vim user switching to VSCode for some reason you might want the line numbers to be relative. This is a simple guide to do that.&lt;/p&gt;&#xA;&lt;h2 id=&#34;steps&#34;&gt;Steps&lt;a class=&#34;anchorjs-link&#34; href=&#34;#steps&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ol&gt;&#xA;&lt;li&gt;Open the command palette by pressing &lt;code&gt;Ctrl+Shift+P&lt;/code&gt; or &lt;code&gt;Cmd+Shift+P&lt;/code&gt; on Mac.&lt;/li&gt;&#xA;&lt;li&gt;Type &lt;code&gt;settings.json&lt;/code&gt; and select &lt;code&gt;Preferences: Open Settings (JSON)&lt;/code&gt;.&lt;/li&gt;&#xA;&lt;li&gt;Add the following line to the file:&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-json&#34; data-lang=&#34;json&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f1fa8c&#34;&gt;&amp;#34;editor.lineNumbers&amp;#34;&lt;/span&gt;: &lt;span style=&#34;color:#f1fa8c&#34;&gt;&amp;#34;relative&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol start=&#34;4&#34;&gt;&#xA;&lt;li&gt;Save the file and you are done.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h2 id=&#34;conclusion&#34;&gt;Conclusion&lt;a class=&#34;anchorjs-link&#34; href=&#34;#conclusion&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;This is a simple guide to add relative line numbers in vscode. If you have any&#xA;questions or suggestions feel free to reach out to me.&lt;/p&gt;</description>
     </item>
     <item>
       <title>How to Automatically Change the Matching Closing Tag in Vscode</title>
-      <link>https://blog.chaitanyashahare.com/posts/how-to-automatically-change-the-matching-closing-tag-in-vscode/</link>
+      <link>http://localhost:1313/posts/how-to-automatically-change-the-matching-closing-tag-in-vscode/</link>
       <pubDate>Sun, 20 Aug 2023 09:32:48 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/how-to-automatically-change-the-matching-closing-tag-in-vscode/</guid>
-      <description>IntroductionWhen you are writing HTML code in VSCode, you might have noticed that the closing tag is not changed automatically when you change the starting tag. This is because VSCode does not have this feature turned on by default. But you can enable this feature by installing an extension.&#xA;But if you don&amp;rsquo;t want to install any extension you can do in it one of the following ways.&#xA;1. User Settings Open user settings by pressing Cmd + , on Mac or Ctrl + , on Windows and Linux.</description>
+      <guid>http://localhost:1313/posts/how-to-automatically-change-the-matching-closing-tag-in-vscode/</guid>
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;a class=&#34;anchorjs-link&#34; href=&#34;#introduction&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;When you are writing &lt;strong&gt;HTML&lt;/strong&gt; code in &lt;strong&gt;VSCode&lt;/strong&gt;, you might have noticed that the&#xA;closing tag is not changed automatically when you change the starting tag.&#xA;This is because &lt;em&gt;VSCode&lt;/em&gt; does not have this feature turned on by default.&#xA;But you can enable this feature by installing an extension.&lt;/p&gt;&#xA;&lt;p&gt;But if you don&amp;rsquo;t want to install any extension you can do in it one of the following ways.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-user-settings&#34;&gt;1. User Settings&lt;a class=&#34;anchorjs-link&#34; href=&#34;#1-user-settings&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ol&gt;&#xA;&lt;li&gt;Open user settings by pressing &lt;code&gt;Cmd + ,&lt;/code&gt; on Mac or &lt;code&gt;Ctrl + ,&lt;/code&gt; on Windows and Linux.&lt;/li&gt;&#xA;&lt;li&gt;Search for &lt;code&gt;Editor: Linked Editing&lt;/code&gt; and enable it.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;&lt;figure&gt;&#xA;  &lt;a class=&#34;paragraph-image&#34;&gt;&#xA;    &lt;img data-src=&#34;http://localhost:1313/images/posts/vscode-closing-tag/1.png&#34; data-action=&#34;zoom&#34; alt=&#34;Linked Editing in user settings&#34;  class=&#34;lazyload&#34;&gt;&#xA;  &lt;/a&gt;&#xA;  &#xA;&lt;/figure&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Change VS Code Terminal Position to Right Side for a Neat Workspace</title>
-      <link>https://blog.chaitanyashahare.com/posts/how-to-change-vscode-terminal-position-to-right-pane/</link>
+      <link>http://localhost:1313/posts/how-to-change-vscode-terminal-position-to-right-pane/</link>
       <pubDate>Thu, 03 Aug 2023 16:43:54 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/how-to-change-vscode-terminal-position-to-right-pane/</guid>
-      <description>IntroductionVisual Studio Code is a great editor for developers. It has a lot of features and extensions that make it a great choice for developers. One of the features that I like the most is the integrated terminal. It is very useful for running commands and scripts without leaving the editor.&#xA;But the default position of the terminal is at the bottom of the editor. This is not a good position for the terminal as it takes up a lot of space and makes the editor look cluttered.</description>
+      <guid>http://localhost:1313/posts/how-to-change-vscode-terminal-position-to-right-pane/</guid>
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;a class=&#34;anchorjs-link&#34; href=&#34;#introduction&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Visual Studio Code is a great editor for developers. It has a lot of features&#xA;and extensions that make it a great choice for developers. One of the features&#xA;that I like the most is the integrated terminal. It is very useful for running&#xA;commands and scripts without leaving the editor.&lt;/p&gt;&#xA;&lt;p&gt;But the default position of the terminal is at the bottom of the editor. This is&#xA;not a good position for the terminal as it takes up a lot of space and makes the&#xA;editor look cluttered.&lt;/p&gt;</description>
     </item>
     <item>
       <title>The Neovim vs Vscode Conundrum Why I Switched Back to Neovim</title>
-      <link>https://blog.chaitanyashahare.com/posts/the-neovim-vs-vscode-conundrum-why-i-switched-back-to-neovim/</link>
+      <link>http://localhost:1313/posts/the-neovim-vs-vscode-conundrum-why-i-switched-back-to-neovim/</link>
       <pubDate>Mon, 15 May 2023 12:34:35 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/the-neovim-vs-vscode-conundrum-why-i-switched-back-to-neovim/</guid>
-      <description>I&amp;rsquo;ve been always obsessed with efficiency and getting things done faster. Right about when I was getting started with coding in my 2nd semester I discovered Vim. Ever since then, I knew, in spite of the steep learning curve, I had to learn it to make my coding experience more efficient. I&amp;rsquo;ve been a loyal Vim user for about 8 months, in which I switched to Neovim and customized it with plugins and scripts to my liking and I was pretty satisfied with my editor.</description>
+      <guid>http://localhost:1313/posts/the-neovim-vs-vscode-conundrum-why-i-switched-back-to-neovim/</guid>
+      <description>&lt;!-- ## Introduction --&gt;&#xA;&lt;p&gt;I&amp;rsquo;ve been always obsessed with efficiency and getting things done faster.&#xA;Right about when I was getting started with coding in my 2nd semester I discovered Vim.&#xA;Ever since then, I knew, in spite of the steep learning curve, I had to learn it to make my coding experience more efficient.&#xA;I&amp;rsquo;ve been a loyal Vim user for about 8 months, in which I switched to &lt;strong&gt;Neovim&lt;/strong&gt; and customized it with plugins&#xA;and scripts to my liking and I was pretty satisfied with my editor.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

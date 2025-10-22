@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>searching on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/tags/searching/</link>
-    <description>Recent content in searching on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Searching on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/tags/searching/</link>
+    <description>Recent content in Searching on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Thu, 19 Oct 2023 21:41:45 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/tags/searching/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/searching/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Effortless Case-Insensitive Searching in Vim and Neovim</title>
-      <link>https://blog.chaitanyashahare.com/posts/case-insensitive-searching-in-vim-neovim/</link>
+      <link>http://localhost:1313/posts/case-insensitive-searching-in-vim-neovim/</link>
       <pubDate>Thu, 19 Oct 2023 21:41:45 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/case-insensitive-searching-in-vim-neovim/</guid>
-      <description>IntroductionVim and Neovim are powerful text editors, and efficient searching is a crucial skill for every user. In this blog post, we&amp;rsquo;ll dive straight into the valuable world of case-insensitive searching, allowing you to find text without worrying about letter case. Whether you use Vim or Neovim, this tip is for you.&#xA;Enabling Case-Insensitive Search1. Ignoring CaseTo enable case-insensitive searching in Vim or Neovim, type the following command:&#xA;:set ignorecase Now Vim or Neovim will search without considering letter case.</description>
+      <guid>http://localhost:1313/posts/case-insensitive-searching-in-vim-neovim/</guid>
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;a class=&#34;anchorjs-link&#34; href=&#34;#introduction&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Vim and Neovim are powerful text editors, and efficient searching is a crucial skill for every user. In this blog post, we&amp;rsquo;ll dive straight into the valuable world of case-insensitive searching, allowing you to find text without worrying about letter case. Whether you use Vim or Neovim, this tip is for you.&lt;/p&gt;&#xA;&lt;h2 id=&#34;enabling-case-insensitive-search&#34;&gt;Enabling Case-Insensitive Search&lt;a class=&#34;anchorjs-link&#34; href=&#34;#enabling-case-insensitive-search&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;h3 id=&#34;1-ignoring-case&#34;&gt;1. Ignoring Case&lt;a class=&#34;anchorjs-link&#34; href=&#34;#1-ignoring-case&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;To enable case-insensitive searching in Vim or Neovim, type the following command:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;:set ignorecase&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Now Vim or Neovim will search without considering letter case.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

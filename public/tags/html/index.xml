@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>html on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/tags/html/</link>
-    <description>Recent content in html on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Html on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/tags/html/</link>
+    <description>Recent content in Html on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Sun, 20 Aug 2023 09:32:48 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/tags/html/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/html/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>How to Automatically Change the Matching Closing Tag in Vscode</title>
-      <link>https://blog.chaitanyashahare.com/posts/how-to-automatically-change-the-matching-closing-tag-in-vscode/</link>
+      <link>http://localhost:1313/posts/how-to-automatically-change-the-matching-closing-tag-in-vscode/</link>
       <pubDate>Sun, 20 Aug 2023 09:32:48 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/how-to-automatically-change-the-matching-closing-tag-in-vscode/</guid>
-      <description>IntroductionWhen you are writing HTML code in VSCode, you might have noticed that the closing tag is not changed automatically when you change the starting tag. This is because VSCode does not have this feature turned on by default. But you can enable this feature by installing an extension.&#xA;But if you don&amp;rsquo;t want to install any extension you can do in it one of the following ways.&#xA;1. User Settings Open user settings by pressing Cmd + , on Mac or Ctrl + , on Windows and Linux.</description>
+      <guid>http://localhost:1313/posts/how-to-automatically-change-the-matching-closing-tag-in-vscode/</guid>
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;a class=&#34;anchorjs-link&#34; href=&#34;#introduction&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;When you are writing &lt;strong&gt;HTML&lt;/strong&gt; code in &lt;strong&gt;VSCode&lt;/strong&gt;, you might have noticed that the&#xA;closing tag is not changed automatically when you change the starting tag.&#xA;This is because &lt;em&gt;VSCode&lt;/em&gt; does not have this feature turned on by default.&#xA;But you can enable this feature by installing an extension.&lt;/p&gt;&#xA;&lt;p&gt;But if you don&amp;rsquo;t want to install any extension you can do in it one of the following ways.&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-user-settings&#34;&gt;1. User Settings&lt;a class=&#34;anchorjs-link&#34; href=&#34;#1-user-settings&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ol&gt;&#xA;&lt;li&gt;Open user settings by pressing &lt;code&gt;Cmd + ,&lt;/code&gt; on Mac or &lt;code&gt;Ctrl + ,&lt;/code&gt; on Windows and Linux.&lt;/li&gt;&#xA;&lt;li&gt;Search for &lt;code&gt;Editor: Linked Editing&lt;/code&gt; and enable it.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;&lt;figure&gt;&#xA;  &lt;a class=&#34;paragraph-image&#34;&gt;&#xA;    &lt;img data-src=&#34;http://localhost:1313/images/posts/vscode-closing-tag/1.png&#34; data-action=&#34;zoom&#34; alt=&#34;Linked Editing in user settings&#34;  class=&#34;lazyload&#34;&gt;&#xA;  &lt;/a&gt;&#xA;  &#xA;&lt;/figure&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>How to add social media preview (WhatsApp card) to your website</title>
-      <link>https://blog.chaitanyashahare.com/posts/02-how-to-add-social-media-preview/</link>
+      <link>http://localhost:1313/posts/02-how-to-add-social-media-preview/</link>
       <pubDate>Mon, 24 Oct 2022 23:07:10 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/02-how-to-add-social-media-preview/</guid>
-      <description>You might have come across some websites that when shared on social media platforms like Twitter &amp;amp; WhatsApp shows a preview card of the website which typically includes an image and a short description of the page. This is accomplished with the use of OpenGraph protocol. This is used to add meta data to your websites.&#xA;How to add social media previewThis is done by adding OpenGraph meta tags to the &amp;lt;head&amp;gt; tag of the HTML file.</description>
+      <guid>http://localhost:1313/posts/02-how-to-add-social-media-preview/</guid>
+      <description>&lt;p&gt;You might have come across some websites that when shared on social media platforms like Twitter &amp;amp; WhatsApp shows a preview card of the website which typically includes an image and a short description of the page. This is accomplished with the use of OpenGraph protocol. This is used to add meta data to your websites.&lt;/p&gt;&#xA;&lt;p&gt;&lt;figure&gt;&#xA;  &lt;a class=&#34;paragraph-image&#34;&gt;&#xA;    &lt;img data-src=&#34;https://chaitanyashahare.hashnode.dev/_next/image?url=https%3A%2F%2Fcdn.hashnode.com%2Fres%2Fhashnode%2Fimage%2Fupload%2Fv1666528513855%2F9R9hl2uyo.png%3Fw%3D1600%26h%3D840%26fit%3Dcrop%26crop%3Dentropy%26auto%3Dcompress%2Cformat%26format%3Dwebp&amp;amp;w=3840&amp;amp;q=75&#34; data-action=&#34;zoom&#34; alt=&#34;Opengraph example on WhatsApp&#34;  class=&#34;lazyload&#34;&gt;&#xA;  &lt;/a&gt;&#xA;  &#xA;&lt;/figure&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;how-to-add-social-media-preview&#34;&gt;How to add social media preview&lt;a class=&#34;anchorjs-link&#34; href=&#34;#how-to-add-social-media-preview&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;This is done by adding OpenGraph meta tags to the &lt;code&gt;&amp;lt;head&amp;gt;&lt;/code&gt; tag of the HTML file. For example:&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

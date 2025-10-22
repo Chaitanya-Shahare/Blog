@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>ubuntu on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/tags/ubuntu/</link>
-    <description>Recent content in ubuntu on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Ubuntu on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/tags/ubuntu/</link>
+    <description>Recent content in Ubuntu on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Sun, 27 Nov 2022 04:38:36 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/tags/ubuntu/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/ubuntu/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>How to Install Apps Using Terminal in Ubuntu 22.10</title>
-      <link>https://blog.chaitanyashahare.com/posts/10-how-to-install-apps-using-terminal-in-ubuntu-22.10/</link>
+      <link>http://localhost:1313/posts/10-how-to-install-apps-using-terminal-in-ubuntu-22.10/</link>
       <pubDate>Sun, 27 Nov 2022 04:38:36 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/10-how-to-install-apps-using-terminal-in-ubuntu-22.10/</guid>
-      <description>Using terminal is the easiest way to install apps in linux&#xA;Installing appsTo install apps use the following command:&#xA;$ sudo apt install packageName Replace packageName with the name of the package&#xA;Uninstalling appsUsing removeTo uninstall apps use the following command:&#xA;$ sudo apt remove packageNamudo/ Replace packageName with the name of the package&#xA;or&#xA;Using purge$ sudo apt purge packageName Replace packageName with the name of the package&#xA;Difference between remove &amp;amp; purgeThe primary difference being ‘remove‘ and ‘purge‘ is that ‘remove‘ only gets rid of the package leaving any configuration files untouched.</description>
+      <guid>http://localhost:1313/posts/10-how-to-install-apps-using-terminal-in-ubuntu-22.10/</guid>
+      <description>&lt;p&gt;Using terminal is the easiest way to install apps in linux&lt;/p&gt;&#xA;&lt;h2 id=&#34;installing-apps&#34;&gt;Installing apps&lt;a class=&#34;anchorjs-link&#34; href=&#34;#installing-apps&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;To install apps use the following command:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;$ sudo apt install packageName&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;em&gt;Replace packageName with the name of the package&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;uninstalling-apps&#34;&gt;Uninstalling apps&lt;a class=&#34;anchorjs-link&#34; href=&#34;#uninstalling-apps&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;h3 id=&#34;using-remove&#34;&gt;Using remove&lt;a class=&#34;anchorjs-link&#34; href=&#34;#using-remove&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;To uninstall apps use the following command:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;$ sudo apt remove packageNamudo/&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;em&gt;Replace packageName with the name of the package&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;or&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;using-purge&#34;&gt;Using purge&lt;a class=&#34;anchorjs-link&#34; href=&#34;#using-purge&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;$ sudo apt purge packageName&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;em&gt;Replace packageName with the name of the package&lt;/em&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

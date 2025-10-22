@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>ssh on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/tags/ssh/</link>
-    <description>Recent content in ssh on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Ssh on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/tags/ssh/</link>
+    <description>Recent content in Ssh on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Mon, 06 Feb 2023 23:09:52 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/tags/ssh/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/ssh/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>How to SSH into MacOS from another device</title>
-      <link>https://blog.chaitanyashahare.com/posts/ssh-macos/</link>
+      <link>http://localhost:1313/posts/ssh-macos/</link>
       <pubDate>Mon, 06 Feb 2023 23:09:52 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/ssh-macos/</guid>
-      <description>SSH (Secure Shell) is a protocol used for secure communication between two devices over a network. It is commonly used to connect to remote servers or to control other devices. In this article, I will show you how to SSH into a macOS device from another device, such as a Windows PC, Linux machine, or another macOS device.&#xA;Step 1: Enable SSH on the Target macOS DeviceFirst, you need to enable SSH on the target macOS device.</description>
+      <guid>http://localhost:1313/posts/ssh-macos/</guid>
+      <description>&lt;p&gt;SSH (Secure Shell) is a protocol used for secure communication between two devices over a network.&#xA;It is commonly used to connect to remote servers or to control other devices.&#xA;In this article, I will show you how to SSH into a macOS device from another device, such as a Windows PC, Linux machine, or another macOS device.&lt;/p&gt;&#xA;&lt;h2 id=&#34;step-1-enable-ssh-on-the-target-macos-device&#34;&gt;Step 1: Enable SSH on the Target macOS Device&lt;a class=&#34;anchorjs-link&#34; href=&#34;#step-1-enable-ssh-on-the-target-macos-device&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;First, you need to enable SSH on the target macOS device.&#xA;To do this, go to &amp;ldquo;System Preferences&amp;rdquo; &amp;gt; &amp;ldquo;Sharing&amp;rdquo; and check the &amp;ldquo;Remote Login&amp;rdquo; option.&#xA;By default, SSH listens on port 22, but you can specify a different port if desired.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

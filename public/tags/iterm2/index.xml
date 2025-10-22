@@ -1,34 +1,34 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>iterm2 on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/tags/iterm2/</link>
-    <description>Recent content in iterm2 on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Iterm2 on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/tags/iterm2/</link>
+    <description>Recent content in Iterm2 on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Wed, 13 Sep 2023 20:32:25 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/tags/iterm2/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/iterm2/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>How to Remove Title Bar in Iterm2</title>
-      <link>https://blog.chaitanyashahare.com/posts/how-to-remove-title-bar-in-iterm2/</link>
+      <link>http://localhost:1313/posts/how-to-remove-title-bar-in-iterm2/</link>
       <pubDate>Wed, 13 Sep 2023 20:32:25 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/how-to-remove-title-bar-in-iterm2/</guid>
-      <description>Preview Steps Open Iterm2 Preferences Go to Profiles tab Select your profile Go to Window tab Select No Title Bar from Style dropdown Done! </description>
+      <guid>http://localhost:1313/posts/how-to-remove-title-bar-in-iterm2/</guid>
+      <description>&lt;h2 id=&#34;preview&#34;&gt;Preview&lt;a class=&#34;anchorjs-link&#34; href=&#34;#preview&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;&lt;figure&gt;&#xA;  &lt;a class=&#34;paragraph-image&#34;&gt;&#xA;    &lt;img data-src=&#34;http://localhost:1313/images/posts/iterm2-title-bar/preview.png&#34; data-action=&#34;zoom&#34; alt=&#34;Preview&#34;  class=&#34;lazyload&#34;&gt;&#xA;  &lt;/a&gt;&#xA;  &#xA;&lt;/figure&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;steps&#34;&gt;Steps&lt;a class=&#34;anchorjs-link&#34; href=&#34;#steps&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ol&gt;&#xA;&lt;li&gt;Open Iterm2 Preferences&lt;/li&gt;&#xA;&lt;li&gt;Go to &lt;code&gt;Profiles&lt;/code&gt; tab&lt;/li&gt;&#xA;&lt;li&gt;Select your profile&lt;/li&gt;&#xA;&lt;li&gt;Go to &lt;code&gt;Window&lt;/code&gt; tab&lt;/li&gt;&#xA;&lt;li&gt;Select &lt;code&gt;No Title Bar&lt;/code&gt; from &lt;code&gt;Style&lt;/code&gt; dropdown&#xA;&lt;figure&gt;&#xA;  &lt;a class=&#34;paragraph-image&#34;&gt;&#xA;    &lt;img data-src=&#34;http://localhost:1313/images/posts/iterm2-title-bar/step-1.png&#34; data-action=&#34;zoom&#34; alt=&#34;iterm2 preferences&#34;  class=&#34;lazyload&#34;&gt;&#xA;  &lt;/a&gt;&#xA;  &#xA;&lt;/figure&gt;&lt;/li&gt;&#xA;&lt;li&gt;Done!&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
     </item>
     <item>
       <title>How to Make MacOS Terminal Beautiful With Background Image</title>
-      <link>https://blog.chaitanyashahare.com/posts/how-to-make-macos-terminal-beautiful-with-background-image/</link>
+      <link>http://localhost:1313/posts/how-to-make-macos-terminal-beautiful-with-background-image/</link>
       <pubDate>Thu, 29 Dec 2022 22:42:24 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/how-to-make-macos-terminal-beautiful-with-background-image/</guid>
-      <description>IntroductionMacOS&amp;rsquo;s default Terminal as of it is, is pretty boring and not very good to look at.&#xA;It&amp;rsquo;s just some text on a solid background.&#xA;The easiest way to customise your terminal is to add a background.&#xA;Following are the steps for the same:&#xA;Install Iterm2Iterm2 is a terminal emulator, does everything the default Terminal does and more.&#xA;https://iterm2.com&#xA;TransparencyIterm -&amp;gt; Preferences -&amp;gt; Profiles -&amp;gt; Window -&amp;gt; Transparency&#xA;Full screenIterm Preferences -&amp;gt; General -&amp;gt; Window -&amp;gt; Native full screen windows</description>
+      <guid>http://localhost:1313/posts/how-to-make-macos-terminal-beautiful-with-background-image/</guid>
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;a class=&#34;anchorjs-link&#34; href=&#34;#introduction&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;MacOS&amp;rsquo;s default Terminal as of it is,&#xA;is pretty boring and not very good to look at.&lt;/p&gt;&#xA;&lt;p&gt;It&amp;rsquo;s just some text on a solid background.&lt;/p&gt;&#xA;&lt;p&gt;The easiest way to customise your terminal is to add a background.&lt;/p&gt;&#xA;&lt;p&gt;Following are the steps for the same:&lt;/p&gt;&#xA;&lt;h2 id=&#34;install-iterm2&#34;&gt;Install Iterm2&lt;a class=&#34;anchorjs-link&#34; href=&#34;#install-iterm2&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Iterm2 is a terminal emulator, does everything the default Terminal does&#xA;and more.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://iterm2.com&#34; target=&#34;_blank&#34;&gt;https://iterm2.com&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;transparency&#34;&gt;Transparency&lt;a class=&#34;anchorjs-link&#34; href=&#34;#transparency&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Iterm -&amp;gt; Preferences -&amp;gt; Profiles -&amp;gt; Window -&amp;gt; Transparency&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;figure&gt;&#xA;  &lt;a class=&#34;paragraph-image&#34;&gt;&#xA;    &lt;img data-src=&#34;http://localhost:1313/images/posts/15/transparency.png&#34; data-action=&#34;zoom&#34; alt=&#34;Transparency Preferences screenshot&#34;  class=&#34;lazyload&#34;&gt;&#xA;  &lt;/a&gt;&#xA;  &#xA;&lt;/figure&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>How to hide split pane title bars in Iterm2 MacOS</title>
-      <link>https://blog.chaitanyashahare.com/posts/how-to-hide-split-pane-title-bars-in-iterm2-macos/</link>
+      <link>http://localhost:1313/posts/how-to-hide-split-pane-title-bars-in-iterm2-macos/</link>
       <pubDate>Mon, 26 Dec 2022 23:53:07 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/how-to-hide-split-pane-title-bars-in-iterm2-macos/</guid>
-      <description>StepsIterm2 preferences -&amp;gt; Appearance -&amp;gt; Panes -&amp;gt; toggle off show per-pane title bar&#xA;Before After Other tips Split pane shortcuts Cmd + d - for splitting window vertically Cmd + Shift + d - for splitting window horizontally References Iterm2 Documentation </description>
+      <guid>http://localhost:1313/posts/how-to-hide-split-pane-title-bars-in-iterm2-macos/</guid>
+      <description>&lt;h2 id=&#34;steps&#34;&gt;Steps&lt;a class=&#34;anchorjs-link&#34; href=&#34;#steps&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Iterm2 preferences -&amp;gt; Appearance -&amp;gt; Panes -&amp;gt; toggle off show per-pane title bar&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;figure&gt;&#xA;  &lt;a class=&#34;paragraph-image&#34;&gt;&#xA;    &lt;img data-src=&#34;http://localhost:1313/images/posts/14/preferences.png&#34; data-action=&#34;zoom&#34; alt=&#34;Screenshot of the preferences window&#34;  class=&#34;lazyload&#34;&gt;&#xA;  &lt;/a&gt;&#xA;  &#xA;&lt;/figure&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;before&#34;&gt;Before&lt;a class=&#34;anchorjs-link&#34; href=&#34;#before&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;&lt;figure&gt;&#xA;  &lt;a class=&#34;paragraph-image&#34;&gt;&#xA;    &lt;img data-src=&#34;http://localhost:1313/images/posts/14/withTitle.png&#34; data-action=&#34;zoom&#34; alt=&#34;Screenshot of the iTerm2 window with pane titles&#34;  class=&#34;lazyload&#34;&gt;&#xA;  &lt;/a&gt;&#xA;  &#xA;&lt;/figure&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;after&#34;&gt;After&lt;a class=&#34;anchorjs-link&#34; href=&#34;#after&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;&lt;figure&gt;&#xA;  &lt;a class=&#34;paragraph-image&#34;&gt;&#xA;    &lt;img data-src=&#34;http://localhost:1313/images/posts/14/withoutTitle.png&#34; data-action=&#34;zoom&#34; alt=&#34;Screenshot of the iTerm2 window without pane titles&#34;  class=&#34;lazyload&#34;&gt;&#xA;  &lt;/a&gt;&#xA;  &#xA;&lt;/figure&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;other-tips&#34;&gt;Other tips&lt;a class=&#34;anchorjs-link&#34; href=&#34;#other-tips&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;&#xA;&lt;li&gt;Split pane shortcuts&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;Cmd + d&lt;/code&gt; - for splitting window vertically&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;Cmd + Shift + d&lt;/code&gt; - for splitting window horizontally&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;references&#34;&gt;References&lt;a class=&#34;anchorjs-link&#34; href=&#34;#references&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://iterm2.com/documentation.html&#34; target=&#34;_blank&#34;&gt;Iterm2 Documentation&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

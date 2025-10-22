@@ -2,19 +2,19 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Git on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/categories/git/</link>
+    <link>http://localhost:1313/categories/git/</link>
     <description>Recent content in Git on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Sat, 04 May 2024 21:49:34 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/categories/git/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/categories/git/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Understanding Git Merge vs. Git Rebase: A Guide for Beginners and Beyond</title>
-      <link>https://blog.chaitanyashahare.com/posts/git-merge-vs-rebase/</link>
+      <link>http://localhost:1313/posts/git-merge-vs-rebase/</link>
       <pubDate>Sat, 04 May 2024 21:49:34 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/git-merge-vs-rebase/</guid>
-      <description>IntroductionGit is a powerful tool for version control, enabling teams and individuals to track changes, collaborate, and manage code effectively. Two of the most commonly used commands in Git are git merge and git rebase. Both commands are instrumental in integrating changes from one branch into another, but they do so in different ways that can significantly affect the project history and the overall workflow. This blog post aims to demystify these commands for beginners while providing valuable insights for more experienced users.</description>
+      <guid>http://localhost:1313/posts/git-merge-vs-rebase/</guid>
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;a class=&#34;anchorjs-link&#34; href=&#34;#introduction&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Git is a powerful tool for version control, enabling teams and individuals to track changes, collaborate, and manage code effectively. Two of the most commonly used commands in Git are &lt;code&gt;git merge&lt;/code&gt; and &lt;code&gt;git rebase&lt;/code&gt;. Both commands are instrumental in integrating changes from one branch into another, but they do so in different ways that can significantly affect the project history and the overall workflow. This blog post aims to demystify these commands for beginners while providing valuable insights for more experienced users.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

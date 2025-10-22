@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>music on Chaitanya&#39;s blog</title>
-    <link>https://blog.chaitanyashahare.com/tags/music/</link>
-    <description>Recent content in music on Chaitanya&#39;s blog</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Music on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/tags/music/</link>
+    <description>Recent content in Music on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
     <language>en</language>
-    <copyright>2024 | Chaitanya Shahare</copyright>
+    <copyright>2025 | Chaitanya Shahare</copyright>
     <lastBuildDate>Sat, 21 Oct 2023 11:00:08 +0530</lastBuildDate>
-    <atom:link href="https://blog.chaitanyashahare.com/tags/music/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/music/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Elevate Your Youtube Music Experience: Navigating YouTube Music with Vim-Like Keybindings</title>
-      <link>https://blog.chaitanyashahare.com/posts/youtube-music-vim-keybindings/</link>
+      <link>http://localhost:1313/posts/youtube-music-vim-keybindings/</link>
       <pubDate>Sat, 21 Oct 2023 11:00:08 +0530</pubDate>
-      <guid>https://blog.chaitanyashahare.com/posts/youtube-music-vim-keybindings/</guid>
-      <description>IntroductionYouTube Music is a fantastic platform for discovering and enjoying your favorite tunes. However, did you know that you can navigate YouTube Music like a pro using Vim-like keybindings? In this blog post, I&amp;rsquo;ll explore various shortcuts that will take your music exploration to the next level. Let&amp;rsquo;s get started!&#xA;Playback ControlLet&amp;rsquo;s start with the shortcuts that give you command over playback:&#xA;Play/Pause: SPACE or ; - Toggle between playing and pausing a song.</description>
+      <guid>http://localhost:1313/posts/youtube-music-vim-keybindings/</guid>
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;a class=&#34;anchorjs-link&#34; href=&#34;#introduction&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;YouTube Music is a fantastic platform for discovering and enjoying your&#xA;favorite tunes. However, did you know that you can navigate YouTube Music like&#xA;a pro using Vim-like keybindings? In this blog post, I&amp;rsquo;ll explore various&#xA;shortcuts that will take your music exploration to the next level.&#xA;Let&amp;rsquo;s get started!&lt;/p&gt;&#xA;&lt;h2 id=&#34;playback-control&#34;&gt;Playback Control&lt;a class=&#34;anchorjs-link&#34; href=&#34;#playback-control&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Let&amp;rsquo;s start with the shortcuts that give you command over playback:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Play/Pause&lt;/strong&gt;: &lt;code&gt;SPACE&lt;/code&gt; or &lt;code&gt;;&lt;/code&gt; - Toggle between playing and pausing a song.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
