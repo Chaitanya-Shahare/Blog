@@ -20,6 +20,7 @@ But when I finally tried typing with it, I realized how much I was going to miss
 
 So I got to work.
 
+
 ## Design philosophy
 
 Set the goals up front, build a first version, use it for a few weeks, then fix whatever hurts. 
