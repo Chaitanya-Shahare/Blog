@@ -34,9 +34,9 @@ Set the goals up front, build a first version, use it for a few weeks, then fix 
 Goals:
 1. Transitioning from a regular QWERTY keyboard should be easy.
 2. Numbers and symbols should be accessible in the same layer.
-3. Shifted symbols should not require pressing two modifiers (layer + shift).
-4. No home row mods.
-5. Navigation layer should mimic vim motions.
+3. Shifted symbols[^shifted-symbols] should not require pressing two modifiers (layer + shift).
+4. No home row mods[^home-row-mods].
+5. Navigation layer[^layer] should mimic vim motions.
 
 
 ## 0. Base layer
@@ -130,12 +130,12 @@ This layer isn’t meant to replace a mouse completely. It’s a supplement for 
 Mouse movement uses h, j, k, l.  
 Scrolling uses the same fingers one row below.
 
-Mouse clicks need three keys. The right-hand thumb cluster is perfect:
+Mouse clicks need three keys. The right-hand thumb cluster[^thumb-cluster] is perfect:
 - Primary thumb = left click
 - Secondary left thumb = right click
 - Secondary right thumb = middle click
 
-Using the thumb cluster also enables click-and-hold for drag and drop.
+Using the thumb cluster[^thumb-cluster] also enables click-and-hold for drag and drop.
 
 ## 5. Bluetooth layer
 
@@ -149,11 +149,11 @@ Straightforward. Four profile keys and one clear key. All on the right-hand thir
 
 I wanted no home row mods. I’ve tried them on a regular keyboard and kept triggering mods while typing fast.
 
-So I put the main modifiers (Control, Option, Command) on the left-hand thumb cluster, following the MacBook layout. This keeps the transition smooth and ensures I always have access to them, which is critical for shortcuts like screenshots.
+So I put the main modifiers (Control, Option, Command) on the left-hand thumb cluster[^thumb-cluster], following the MacBook layout. This keeps the transition smooth and ensures I always have access to them, which is critical for shortcuts like screenshots.
 
-**Shift** needed to be on the thumb too so I can hold it without contorting my hand. It sits on the leftmost secondary key of the right thumb cluster. I also needed a secondary Shift for shortcuts, so I put one on the left-hand bottom-left key.
+**Shift** needed to be on the thumb too so I can hold it without contorting my hand. It sits on the leftmost secondary key of the right thumb cluster[^thumb-cluster]. I also needed a secondary Shift for shortcuts, so I put one on the left-hand bottom-left key.
 
-**Spacebar** is the most-used key, so it lives on the primary right thumb key. Tap = space, hold = num layer.
+**Spacebar** is the most-used key, so it lives on the primary right thumb key. Tap = space, hold = num layer. [^tap-hold]
 
 **Enter** is on the rightmost secondary right thumb key. Tap = enter, hold = function layer.
 
@@ -176,3 +176,14 @@ Designing a layout for a split keyboard is a fun process and the result is tailo
 - My keyboard configuration: [https://github.com/Chaitanya-Shahare/zmk-for-keyboards](https://github.com/Chaitanya-Shahare/zmk-for-keyboards)
 - Keymap editor UI: [https://nickcoutsos.github.io/keymap-editor/](https://nickcoutsos.github.io/keymap-editor/)
 - Firmware: [https://zmk.dev/](https://zmk.dev/)
+
+[^home-row-mods]: Home row mods: A technique where the home-row letters (ASDF / JKL;) act as modifiers like Ctrl/Alt/Shift when held, but produce normal characters when tapped. Popular in ergonomic keyboards, but easy to trigger accidentally.
+
+[^shifted-symbols]: Shifted symbols: Characters produced by holding Shift and pressing a number key, such as `! @ # $ % ^ & * ( )`. When using layers, these often require both a layer key and Shift unless specifically redesigned.
+
+[^layer]: Layer: A virtual “keyboard mode” that remaps keys to different functions. Split keyboards rely heavily on layers to replace missing physical keys such as function rows, arrows, and symbols.
+
+[^thumb-cluster]: Thumb cluster: A set of thumb-accessible keys on ergonomic keyboards, used for high-frequency actions like Space, Enter, Shift, or layer toggles, reducing strain compared to stretching fingers for them.
+
+[^tap-hold]: Tap-Hold: A dual-function key. A quick tap sends a normal keypress (like Space), while holding the same key activates another behavior (such as entering a layer).
+
