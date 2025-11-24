@@ -16,7 +16,13 @@ comment: true
 
 I recently got a Corne split keyboard, as I was facing some wrist pain due to a lot of typing (lifting is more to blame).
 
-But when I finally tried typing with it, I realized how much I was going to miss the number row and the symbols. That meant I could design a keyboard layout 100% tailored for me.
+
+![corne with rgb](/images/posts/corne/1.png)
+
+
+![corne with mouse](/images/posts/corne/2.png)
+
+But when I finally tried typing with it, I realized how much I was going to miss the number row, the symbols and special characters. That meant I could design a keyboard layout 100% tailored for me.
 
 So I got to work.
 
