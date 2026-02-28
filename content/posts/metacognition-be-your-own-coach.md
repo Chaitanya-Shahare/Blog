@@ -8,8 +8,8 @@ header_img: "/black-background.jpg"
 images:
 - default_opengraph.png
 toc: true
-tags: []
-categories: ['self-improvement', 'productivity']
+tags: ["self-improvement", "productivity", "learning", "feedback", "coaching"]
+categories: []
 series: []
 comment: true
 ---
