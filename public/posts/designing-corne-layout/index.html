@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  
+    
+  <title>Designing a Practical Split Keyboard Layout for the Corne | Chaitanya&#39;s blog</title>
+  <meta name="author" content="Chaitanya Shahare">
+  <meta name="description" content="I recently got a Corne split keyboard, as I was facing some wrist pain due to a lot of typing (lifting is more to blame).
+
+  
+    
+  
+  
+
+
+  
+    
+  
+  
+
+But when I finally tried typing with it, I realized how much I was going to miss the number row, the symbols and special characters. That meant I could design a keyboard layout 100% tailored for me.">
+  <meta name="keywords" content="blog,developer,personal">
+
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="http://localhost:1313/images/posts/corne/opengraph.png">
+  <meta name="twitter:title" content="Designing a Practical Split Keyboard Layout for the Corne">
+  <meta name="twitter:description" content="I recently got a Corne split keyboard, as I was facing some wrist pain due to a lot of typing (lifting is more to blame).
+But when I finally tried typing with it, I realized how much I was going to miss the number row, the symbols and special characters. That meant I could design a keyboard layout 100% tailored for me.">
+      <meta name="twitter:site" content="@ChaiitanyaS">
+
+  <meta property="og:url" content="http://localhost:1313/posts/designing-corne-layout/">
+  <meta property="og:site_name" content="Chaitanya&#39;s blog">
+  <meta property="og:title" content="Designing a Practical Split Keyboard Layout for the Corne">
+  <meta property="og:description" content="I recently got a Corne split keyboard, as I was facing some wrist pain due to a lot of typing (lifting is more to blame).
+But when I finally tried typing with it, I realized how much I was going to miss the number row, the symbols and special characters. That meant I could design a keyboard layout 100% tailored for me.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2025-11-23T21:49:55+05:30">
+    <meta property="article:modified_time" content="2025-11-23T21:49:55+05:30">
+    <meta property="article:tag" content="Split Keyboard">
+    <meta property="article:tag" content="Corne">
+    <meta property="article:tag" content="Keyboard Layout">
+    <meta property="article:tag" content="Mechanical Keyboard">
+    <meta property="og:image" content="http://localhost:1313/images/posts/corne/opengraph.png">
+
+  <link rel="stylesheet" href="/css/bootstrap.min.css"  crossorigin="anonymous">
+  
+  <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.1/css/all.min.css" rel="stylesheet" type="text/css">
+
+  <link rel="stylesheet" href="/sass/main.css">
+
+  <link rel="stylesheet" href="/zoomjs/zoom.min.css">
+
+  <script src=/js/lazysizes.min.js></script>
+
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  
+
+</head>
+
+
+
+<body ontouchstart="">
+  
+  
+  <nav class="navbar navbar-default navbar-custom navbar-fixed-top ">
+  <div class="container-fluid">
+    
+    <div class="navbar-header page-scroll">
+      <button type="button" class="navbar-toggle">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="http://localhost:1313/">Chaitanya&#39;s blog</a>
+    </div>
+    
+    <div id="huxblog_navbar">
+      <div class="navbar-collapse">
+        <ul class="nav navbar-nav navbar-right">
+          
+          <li><a href="/" title="Home">Home</a></li>
+          
+          <li><a href="/archive/" title="Archive">Archive</a></li>
+          
+          <li><a href="/series/gsoc/" title="GSoC">GSoC</a></li>
+          
+          <li><a href="/about/" title="About">About</a></li>
+          
+
+          <li class="search-icon">
+            <a href="javascript:void(0)">
+              <i class="fa fa-search"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+  </div>
+  
+</nav>
+<script>
+  
+  
+  
+  var $body = document.body;
+  var $toggle = document.querySelector(".navbar-toggle");
+  var $navbar = document.querySelector("#huxblog_navbar");
+  var $collapse = document.querySelector(".navbar-collapse");
+
+  var __HuxNav__ = {
+    close: function () {
+      $navbar.className = " ";
+      
+      setTimeout(function () {
+        
+        if ($navbar.className.indexOf("in") < 0) {
+          $collapse.style.height = "0px";
+        }
+      }, 400);
+    },
+    open: function () {
+      $collapse.style.height = "auto";
+      $navbar.className += " in";
+    },
+  };
+
+  
+  $toggle.addEventListener("click", function (e) {
+    if ($navbar.className.indexOf("in") > 0) {
+      __HuxNav__.close();
+    } else {
+      __HuxNav__.open();
+    }
+  });
+
+  
+
+  document.addEventListener("click", function (e) {
+    if (e.target == $toggle) return;
+    if (e.target.className == "icon-bar") return;
+    __HuxNav__.close();
+  });
+</script>
+  
+<div class="search-page">
+  <div class="search-icon-close-container">
+    <span class="search-icon-close">
+      <i class="fa fa-chevron-down"></i>
+    </span>
+  </div>
+  <div class="search-main container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <form></form>
+        <input type="text" id="search-input" placeholder="$ grep...">
+        </form>
+        <div id="search-results" class="mini-post-list"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+  
+
+
+<style type="text/css">
+  header.intro-header {
+    position: relative;
+    background-image: url('/images/posts/corne/banner.png');
+  }
+</style>
+
+<header class="intro-header ">
+
+  <div class="header-mask"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <div class="post-heading">
+          <div class="tags">
+            
+            <a class="tag" href="/tags/split-keyboard/" title="Split Keyboard">Split Keyboard</a>
+            
+            <a class="tag" href="/tags/corne/" title="Corne">Corne</a>
+            
+            <a class="tag" href="/tags/keyboard-layout/" title="Keyboard Layout">Keyboard Layout</a>
+            
+            <a class="tag" href="/tags/mechanical-keyboard/" title="Mechanical Keyboard">Mechanical Keyboard</a>
+            
+          </div>
+          <h1>Designing a Practical Split Keyboard Layout for the Corne</h1>
+          <h2 class="subheading"></h2>
+          <span class="meta">
+            Posted by  Chaitanya Shahare 
+            on Sun, Nov 23, 2025
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+  
+
+
+<article>
+  <div class="container">
+    <div class="row">
+
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              post-container">
+        <p>I recently got a Corne split keyboard, as I was facing some wrist pain due to a lot of typing (lifting is more to blame).</p>
+<p><figure>
+  <a class="paragraph-image">
+    <img data-src="/images/posts/corne/1.png" data-action="zoom" alt="corne with rgb"  class="lazyload">
+  </a>
+  
+</figure></p>
+<p><figure>
+  <a class="paragraph-image">
+    <img data-src="/images/posts/corne/2.png" data-action="zoom" alt="corne with mouse"  class="lazyload">
+  </a>
+  
+</figure></p>
+<p>But when I finally tried typing with it, I realized how much I was going to miss the number row, the symbols and special characters. That meant I could design a keyboard layout 100% tailored for me.</p>
+<p>So I got to work.</p>
+<h2 id="design-philosophy">Design philosophy<a class="anchorjs-link" href="#design-philosophy"></a></h2><p>Set the goals up front, build a first version, use it for a few weeks, then fix whatever hurts.</p>
+<p>Goals:</p>
+<ol>
+<li>Transitioning from a regular QWERTY keyboard should be easy.</li>
+<li>Numbers and symbols should be accessible in the same layer.</li>
+<li>Shifted symbols<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> should not require pressing two modifiers (layer + shift).</li>
+<li>No home row mods<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup>.</li>
+<li>Navigation layer<sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup> should mimic vim motions.</li>
+</ol>
+<h2 id="0-base-layer">0. Base layer<a class="anchorjs-link" href="#0-base-layer"></a></h2><p><figure>
+  <a class="paragraph-image">
+    <img data-src="/images/posts/corne/base.png" data-action="zoom" alt="base layer"  class="lazyload">
+  </a>
+  
+</figure></p>
+<p>I didn’t want to make any changes to the base layer (qwerty), which helped me reach ~80% of my regular typing speed in about a week.</p>
+<h2 id="1-nav-layer">1. Nav layer<a class="anchorjs-link" href="#1-nav-layer"></a></h2><p><figure>
+  <a class="paragraph-image">
+    <img data-src="/images/posts/corne/nav.png" data-action="zoom" alt="nav layer"  class="lazyload">
+  </a>
+  
+</figure></p>
+<p>Arrow keys go on h, j, k, l. Vim motions are second nature.</p>
+<p>Home, Page Up, Page Down, and End live on the right-hand third row.</p>
+<p>Home and End go to index and pinky—intuitive opposites.<br>
+Page Down is on the middle finger because I use it frequently. That leaves Page Up for the ring finger.</p>
+<p>Caps Word sits on the pinky on the second row.</p>
+<h2 id="2-num-layer">2. Num layer<a class="anchorjs-link" href="#2-num-layer"></a></h2><p><figure>
+  <a class="paragraph-image">
+    <img data-src="/images/posts/corne/num.png" data-action="zoom" alt="num layer"  class="lazyload">
+  </a>
+  
+</figure></p>
+<p>This was the hardest layer to design.</p>
+<p>Goals and constraints:</p>
+<ol>
+<li>Numbers and symbols live on the same layer.</li>
+<li>Each key uses the same finger as on a regular keyboard, making switching stress-free.</li>
+</ol>
+<h3 id="num-row-vs-num-pad">Num row vs num pad<a class="anchorjs-link" href="#num-row-vs-num-pad"></a></h3><p>Easy decision. I needed something close to a laptop layout, so I went with the num row.</p>
+<h3 id="num-row-symbols-and-special-characters">Num row symbols and special characters<a class="anchorjs-link" href="#num-row-symbols-and-special-characters"></a></h3><p>Because I didn’t want to hold two modifiers for special characters, using the shifted num row was not an option.</p>
+<p>To keep finger assignments consistent with a traditional keyboard—and maintain the number-to-symbol pairing—I placed the symbols on the second row.</p>
+<p>Tilde and backtick sit on the leftmost keys of row 1 and row 2. Arbitrary choice.</p>
+<p>Remaining characters were:</p>
+<ul>
+<li>Brackets</li>
+<li>Braces</li>
+<li>Plus</li>
+<li>Minus</li>
+<li>Equals</li>
+<li>Underscore</li>
+<li>Pipe</li>
+<li>Backslash</li>
+</ul>
+<p>Brackets and braces usually appear as pairs. I placed them together on the left side on the third row. This is a drastic change because both the finger and the hand differ from a standard keyboard.</p>
+<p>Plus, minus, equals, and underscore also form natural pairs, so I placed them on the right-hand third row.</p>
+<p>Pipe and backslash went to the innermost keys on the third row. Another arbitrary placement.</p>
+<h2 id="3-function-layer">3. Function layer<a class="anchorjs-link" href="#3-function-layer"></a></h2><p><figure>
+  <a class="paragraph-image">
+    <img data-src="/images/posts/corne/func.png" data-action="zoom" alt="function layer"  class="lazyload">
+  </a>
+  
+</figure></p>
+<p>This layer is mainly for function keys. I don’t use them often, but they’re useful when needed.</p>
+<p>It also handles media control, brightness, and keyboard settings (RGB brightness, color, effect, etc.).</p>
+<p>I chose a numpad-style layout for the function keys on the left hand.</p>
+<p>Media, brightness, and keyboard controls go on the right hand.</p>
+<p>For media controls, I needed matched finger usage:</p>
+<ul>
+<li>Previous Track + Volume Down</li>
+<li>Play/Pause + Mute</li>
+<li>Next Track + Volume Up</li>
+</ul>
+<p>I placed each pair in the same column on the second and third rows. Track controls get the second row for faster access.</p>
+<p>Screen brightness needs only two keys, so I put them on the pinky column: row 2 for brightness up, row 3 for brightness down.</p>
+<p>Keyboard RGB: top-right key toggles RGB. Effect key to the left of it. Brightness sits on the first column, rows 2 and 3. Hue and saturation (two keys each) go in pairs on the first row. Hue first because I change color more often.</p>
+<h2 id="4-mouse-layer">4. Mouse layer<a class="anchorjs-link" href="#4-mouse-layer"></a></h2><p><figure>
+  <a class="paragraph-image">
+    <img data-src="/images/posts/corne/mouse.png" data-action="zoom" alt="mouse layer"  class="lazyload">
+  </a>
+  
+</figure></p>
+<p>This layer isn’t meant to replace a mouse completely. It’s a supplement for quick, simple tasks.</p>
+<p>Mouse movement uses h, j, k, l.<br>
+Scrolling uses the same fingers one row below.</p>
+<p>Mouse clicks need three keys. The right-hand thumb cluster<sup id="fnref:4"><a href="#fn:4" class="footnote-ref" role="doc-noteref">4</a></sup> is perfect:</p>
+<ul>
+<li>Primary thumb = left click</li>
+<li>Secondary left thumb = right click</li>
+<li>Secondary right thumb = middle click</li>
+</ul>
+<p>Using the thumb cluster<sup id="fnref1:4"><a href="#fn:4" class="footnote-ref" role="doc-noteref">4</a></sup> also enables click-and-hold for drag and drop.</p>
+<h2 id="5-bluetooth-layer">5. Bluetooth layer<a class="anchorjs-link" href="#5-bluetooth-layer"></a></h2><p><figure>
+  <a class="paragraph-image">
+    <img data-src="/images/posts/corne/bluetooth.png" data-action="zoom" alt="mouse layer"  class="lazyload">
+  </a>
+  
+</figure></p>
+<p>Straightforward. Four profile keys and one clear key. All on the right-hand third row. Entering this layer requires a complex chord.</p>
+<h2 id="modifiers">Modifiers<a class="anchorjs-link" href="#modifiers"></a></h2><p><figure>
+  <a class="paragraph-image">
+    <img data-src="/images/posts/corne/base.png" data-action="zoom" alt="base layer"  class="lazyload">
+  </a>
+  
+</figure></p>
+<p>I wanted no home row mods. I’ve tried them on a regular keyboard and kept triggering mods while typing fast.</p>
+<p>So I put the main modifiers (Control, Option, Command) on the left-hand thumb cluster<sup id="fnref2:4"><a href="#fn:4" class="footnote-ref" role="doc-noteref">4</a></sup>, following the MacBook layout. This keeps the transition smooth and ensures I always have access to them, which is critical for shortcuts like screenshots.</p>
+<p><strong>Shift</strong> needed to be on the thumb too so I can hold it without contorting my hand. It sits on the leftmost secondary key of the right thumb cluster<sup id="fnref3:4"><a href="#fn:4" class="footnote-ref" role="doc-noteref">4</a></sup>. I also needed a secondary Shift for shortcuts, so I put one on the left-hand bottom-left key.</p>
+<p><strong>Spacebar</strong> is the most-used key, so it lives on the primary right thumb key. Tap = space, hold = num layer. <sup id="fnref:5"><a href="#fn:5" class="footnote-ref" role="doc-noteref">5</a></sup></p>
+<p><strong>Enter</strong> is on the rightmost secondary right thumb key. Tap = enter, hold = function layer.</p>
+<p><strong>Escape</strong> is leftmost on the second row with a tap-hold that leads to the nav layer.</p>
+<p><strong>Tab</strong> is top-left on the left hand.</p>
+<p><strong>Backspace</strong> is top-right on the right hand.</p>
+<h2 id="what-can-be-improved">What can be improved<a class="anchorjs-link" href="#what-can-be-improved"></a></h2><p>Mouse movement has no acceleration. It becomes annoying fast.</p>
+<h2 id="conclusion">Conclusion<a class="anchorjs-link" href="#conclusion"></a></h2><p>Designing a layout for a split keyboard is a fun process and the result is tailored to how you actually work. I don’t want to fall down the configuration rabbit hole, so I’ll stick to this layout until something breaks. Then I’ll redesign based on real problems.</p>
+<h2 id="resources">Resources<a class="anchorjs-link" href="#resources"></a></h2><ul>
+<li>My keyboard configuration: <a href="https://github.com/Chaitanya-Shahare/zmk-for-keyboards" target="_blank">https://github.com/Chaitanya-Shahare/zmk-for-keyboards</a></li>
+<li>Keymap editor UI: <a href="https://nickcoutsos.github.io/keymap-editor/" target="_blank">https://nickcoutsos.github.io/keymap-editor/</a></li>
+<li>Firmware: <a href="https://zmk.dev/" target="_blank">https://zmk.dev/</a></li>
+</ul>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Shifted symbols: Characters produced by holding Shift and pressing a number key, such as <code>! @ # $ % ^ &amp; * ( )</code>. When using layers, these often require both a layer key and Shift unless specifically redesigned.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>Home row mods: A technique where the home-row letters (ASDF / JKL;) act as modifiers like Ctrl/Alt/Shift when held, but produce normal characters when tapped. Popular in ergonomic keyboards, but easy to trigger accidentally.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:3">
+<p>Layer: A virtual “keyboard mode” that remaps keys to different functions. Split keyboards rely heavily on layers to replace missing physical keys such as function rows, arrows, and symbols.&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:4">
+<p>Thumb cluster: A set of thumb-accessible keys on ergonomic keyboards, used for high-frequency actions like Space, Enter, Shift, or layer toggles, reducing strain compared to stretching fingers for them.&#160;<a href="#fnref:4" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref1:4" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref2:4" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref3:4" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:5">
+<p>Tap-Hold: A dual-function key. A quick tap sends a normal keypress (like Space), while holding the same key activates another behavior (such as entering a layer).&#160;<a href="#fnref:5" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+
+
+        <hr style="visibility: hidden;" />
+        <ul class="pager">
+          
+          <li class="previous">
+            <a href="/posts/how-to-stay-productive-as-a-software-engineer/" data-toggle="tooltip" data-placement="top" title="How to Stay Productive as a Software Engineer">
+              Previous<br>
+              <span>How to Stay Productive as a Software Engineer</span>
+            </a>
+          </li>
+          
+          
+          <li class="next">
+            <a href="/posts/trust-the-process-but-audit-it/" data-toggle="tooltip" data-placement="top" title="Trust the Process... but Audit It">
+              Next<br>
+              <span>Trust the Process... but Audit It</span>
+            </a>
+          </li>
+          
+        </ul>
+        <hr style="visibility: hidden;" />
+
+        
+        
+
+
+
+<div class="giscus" id="comments"></div>
+<script src="https://giscus.app/client.js" 
+  data-repo="Chaitanya-Shahare/blog-site-comments" 
+  data-repo-id="R_kgDOIa6SGg"
+  data-category="Announcements"
+  data-category-id="DIC_kwDOIa6SGs4CSgt4"
+  data-mapping="pathname"
+  data-strict="0" 
+  data-reactions-enabled="1" 
+  data-emit-metadata="0" 
+  data-input-position="top"
+  data-theme="light_tritanopia"
+  data-lang="en"
+  crossorigin="anonymous"
+  async>
+  </script>
+
+
+
+
+      </div>
+
+      
+      
+      
+      <div class="
+              col-lg-2 col-lg-offset-0
+              visible-lg-block
+              sidebar-container
+              catalog-container">
+        <div class="side-catalog">
+          <hr class="hidden-sm hidden-xs">
+          <h5>
+            <a class="catalog-toggle" href="#">CATALOG</a>
+          </h5>
+          <ul class="catalog-body"></ul>
+        </div>
+      </div>
+      
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              sidebar-container">
+
+        
+        
+        <section>
+  
+  
+  <hr class="hidden-sm hidden-xs">
+  
+  <h5>FEATURED TAGS</h5>
+  <div class="tags">
+    
+    <a href="/tags/bash/">Bash</a>
+    
+    <a href="/tags/cli/">Cli</a>
+    
+    <a href="/tags/consistency/">Consistency</a>
+    
+    <a href="/tags/corne/">Corne</a>
+    
+    <a href="/tags/course-correction/">Course Correction</a>
+    
+    <a href="/tags/editor/">Editor</a>
+    
+    <a href="/tags/front-end/">Front End</a>
+    
+    <a href="/tags/git/">Git</a>
+    
+    <a href="/tags/github/">Github</a>
+    
+    <a href="/tags/gitlab/">Gitlab</a>
+    
+    <a href="/tags/goals/">Goals</a>
+    
+    <a href="/tags/gsoc/">Gsoc</a>
+    
+    <a href="/tags/habits/">Habits</a>
+    
+    <a href="/tags/homebrew/">Homebrew</a>
+    
+    <a href="/tags/html/">Html</a>
+    
+    <a href="/tags/iterm2/">Iterm2</a>
+    
+    <a href="/tags/jupyter/">Jupyter</a>
+    
+    <a href="/tags/keybindings/">Keybindings</a>
+    
+    <a href="/tags/keyboard-layout/">Keyboard Layout</a>
+    
+    <a href="/tags/keyboard-shortcut/">Keyboard-Shortcut</a>
+    
+    <a href="/tags/keyboard-shortcuts/">Keyboard-Shortcuts</a>
+    
+    <a href="/tags/linux/">Linux</a>
+    
+    <a href="/tags/llvm/">Llvm</a>
+    
+    <a href="/tags/mac/">Mac</a>
+    
+    <a href="/tags/macos/">Macos</a>
+    
+    <a href="/tags/markdown/">Markdown</a>
+    
+    <a href="/tags/mechanical-keyboard/">Mechanical Keyboard</a>
+    
+    <a href="/tags/mongodb/">Mongodb</a>
+    
+    <a href="/tags/music/">Music</a>
+    
+    <a href="/tags/mysql/">Mysql</a>
+    
+    <a href="/tags/neovim/">Neovim</a>
+    
+    <a href="/tags/nextjs/">Nextjs</a>
+    
+    <a href="/tags/node_modules/">Node_modules</a>
+    
+    <a href="/tags/nodejs/">Nodejs</a>
+    
+    <a href="/tags/nvim/">Nvim</a>
+    
+    <a href="/tags/obsidian/">Obsidian</a>
+    
+    <a href="/tags/opensource/">Opensource</a>
+    
+    <a href="/tags/package-manager/">Package-Manager</a>
+    
+    <a href="/tags/philosophy/">Philosophy</a>
+    
+    <a href="/tags/productivity/">Productivity</a>
+    
+    <a href="/tags/python/">Python</a>
+    
+    <a href="/tags/react/">React</a>
+    
+    <a href="/tags/reactjs/">Reactjs</a>
+    
+    <a href="/tags/rebase/">Rebase</a>
+    
+    <a href="/tags/safari/">Safari</a>
+    
+    <a href="/tags/searching/">Searching</a>
+    
+    <a href="/tags/self-improvement/">Self-Improvement</a>
+    
+    <a href="/tags/shortcuts/">Shortcuts</a>
+    
+    <a href="/tags/split-keyboard/">Split Keyboard</a>
+    
+    <a href="/tags/ssh/">Ssh</a>
+    
+    <a href="/tags/terminal/">Terminal</a>
+    
+    <a href="/tags/termux/">Termux</a>
+    
+    <a href="/tags/text-editor/">Text-Editor</a>
+    
+    <a href="/tags/ubuntu/">Ubuntu</a>
+    
+    <a href="/tags/utility/">Utility</a>
+    
+    <a href="/tags/vim/">Vim</a>
+    
+    <a href="/tags/vimwiki/">Vimwiki</a>
+    
+    <a href="/tags/virtualenv/">Virtualenv</a>
+    
+    <a href="/tags/vscode/">Vscode</a>
+    
+    <a href="/tags/web-development/">Web Development</a>
+    
+    <a href="/tags/workflow/">Workflow</a>
+    
+    <a href="/tags/youtube/">Youtube</a>
+    
+    <a href="/tags/zsh/">Zsh</a>
+    
+  </div>
+</section>
+
+        
+        
+
+      </div>
+    </div>
+  </div>
+</article>
+
+
+
+  
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        
+        <ul class="list-inline text-center">
+
+<li>
+  <a href="https://github.com/Chaitanya-Shahare" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-github fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li>
+
+<li>
+  <a href="https://linkedin.com/in/cs03/" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li>
+
+<li>
+  <a href="https://twitter.com/ChaiitanyaS" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-twitter fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li>
+
+<li>
+  <a href="https://www.instagram.com/chaitanya_shahare_" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-instagram fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li></ul>
+
+        <p class="copyright text-muted">
+          2025 | Chaitanya Shahare  
+          <br>
+          Powered by <a href="https://gohugo.io">Hugo</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src=/js/jquery.min.js></script>
+<script src=/js/bootstrap.min.js crossorigin="anonymous"></script>
+
+
+
+<script src="/js/hux-blog.min.c4ea77041cd3edbfc8b2622cd887a9a5d8760a4162d14489e36d2a3fa4c90172.js"></script>
+
+
+<script src=/js/simple-jekyll-search.min.js></script>
+
+
+<script src="/js/search.min.53bce5da475b4d362500e5ce5dddfa22e20e1b9018777411d2020b4b839c9310.js"></script>
+
+
+
+
+
+
+<script type="text/javascript">
+  function generateCatalog(selector) {
+    _containerSelector = 'div.post-container'
+    
+    var P = $(_containerSelector), a, n, t, l, i, c;
+    a = P.find('h1,h2,h3,h4');
+    
+    $(selector).html('')
+    
+    a.each(function () {
+      n = $(this).prop('tagName').toLowerCase();
+      i = "#" + $(this).prop('id');
+      t = $(this).text();
+      c = $('<a href="' + i + '" rel="nofollow">' + t + '</a>');
+      l = $('<li class="' + n + '_nav"></li>').append(c);
+      $(selector).append(l);
+    });
+    return true;
+  }
+
+  generateCatalog(".catalog-body");
+
+  
+  $(".catalog-toggle").click((function (e) {
+    e.preventDefault();
+    $('.side-catalog').toggleClass("fold")
+  }))
+</script>
+
+
+<script type="text/javascript" src='/js/jquery.nav.min.ade6bde8f9fcc6a4b40852cb892e9f5912340ab8fe1305149d917fdd16fffd8d.js'></script>
+<script>
+   $(document).ready( function () {
+    $('.catalog-body').onePageNav({
+      currentClass: "active",
+      changeHash: !1,
+      easing: "swing",
+      filter: "",
+      scrollSpeed: 700,
+      scrollOffset: 0,
+      scrollThreshold: .2,
+      begin: null,
+      end: null,
+      scrollChange: null,
+      padding: 80
+    });
+  });
+</script>
+
+
+
+
+
+
+
+<script src="/zoomjs/zoom.min.js"></script>
+
+</body>
+
+</html>

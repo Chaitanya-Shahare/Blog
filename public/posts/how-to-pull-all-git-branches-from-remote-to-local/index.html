@@ -219,7 +219,7 @@ Resources Stackoverflow solution: https://stackoverflow.com/questions/10312521/h
         <h2 id="problem">Problem<a class="anchorjs-link" href="#problem"></a></h2><p>When you clone a repo to your local machine, it doesn&rsquo;t pull all the branches to your local.
 Then you have to manually pull the branches you want.</p>
 <h2 id="solution">Solution<a class="anchorjs-link" href="#solution"></a></h2><p>To pull all the branches from the remote, run the following command</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>git branch -r | grep -v <span style="color:#f1fa8c">&#39;\-&gt;&#39;</span> | sed <span style="color:#f1fa8c">&#34;s,\x1B\[[0-9;]*[a-zA-Z],,g&#34;</span> | <span style="color:#ff79c6">while</span> <span style="color:#8be9fd;font-style:italic">read</span> remote; <span style="color:#ff79c6">do</span> git branch --track <span style="color:#f1fa8c">&#34;</span><span style="color:#f1fa8c">${</span><span style="color:#8be9fd;font-style:italic">remote</span>#origin/<span style="color:#f1fa8c">}</span><span style="color:#f1fa8c">&#34;</span> <span style="color:#f1fa8c">&#34;</span><span style="color:#8be9fd;font-style:italic">$remote</span><span style="color:#f1fa8c">&#34;</span>; <span style="color:#ff79c6">done</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>git branch -r | grep -v <span style="color:#f1fa8c">&#39;\-&gt;&#39;</span> | sed <span style="color:#f1fa8c">&#34;s,\x1B\[[0-9;]*[a-zA-Z],,g&#34;</span> | <span style="color:#ff79c6">while</span> <span style="color:#8be9fd;font-style:italic">read</span> remote; <span style="color:#ff79c6">do</span> git branch --track <span style="color:#f1fa8c">&#34;</span><span style="color:#f1fa8c">${</span><span style="color:#8be9fd;font-style:italic">remote</span>#origin/<span style="color:#f1fa8c">}</span><span style="color:#f1fa8c">&#34;</span> <span style="color:#f1fa8c">&#34;</span><span style="color:#8be9fd;font-style:italic">$remote</span><span style="color:#f1fa8c">&#34;</span>; <span style="color:#ff79c6">done</span>
 </span></span><span style="display:flex;"><span>git fetch --all
 </span></span><span style="display:flex;"><span>git pull --all
 </span></span></code></pre></div><p>Done!</p>
@@ -313,6 +313,12 @@ Then you have to manually pull the branches you want.</p>
     
     <a href="/tags/cli/">Cli</a>
     
+    <a href="/tags/consistency/">Consistency</a>
+    
+    <a href="/tags/corne/">Corne</a>
+    
+    <a href="/tags/course-correction/">Course Correction</a>
+    
     <a href="/tags/editor/">Editor</a>
     
     <a href="/tags/front-end/">Front End</a>
@@ -327,6 +333,8 @@ Then you have to manually pull the branches you want.</p>
     
     <a href="/tags/gsoc/">Gsoc</a>
     
+    <a href="/tags/habits/">Habits</a>
+    
     <a href="/tags/homebrew/">Homebrew</a>
     
     <a href="/tags/html/">Html</a>
@@ -336,6 +344,8 @@ Then you have to manually pull the branches you want.</p>
     <a href="/tags/jupyter/">Jupyter</a>
     
     <a href="/tags/keybindings/">Keybindings</a>
+    
+    <a href="/tags/keyboard-layout/">Keyboard Layout</a>
     
     <a href="/tags/keyboard-shortcut/">Keyboard-Shortcut</a>
     
@@ -350,6 +360,8 @@ Then you have to manually pull the branches you want.</p>
     <a href="/tags/macos/">Macos</a>
     
     <a href="/tags/markdown/">Markdown</a>
+    
+    <a href="/tags/mechanical-keyboard/">Mechanical Keyboard</a>
     
     <a href="/tags/mongodb/">Mongodb</a>
     
@@ -373,6 +385,8 @@ Then you have to manually pull the branches you want.</p>
     
     <a href="/tags/package-manager/">Package-Manager</a>
     
+    <a href="/tags/philosophy/">Philosophy</a>
+    
     <a href="/tags/productivity/">Productivity</a>
     
     <a href="/tags/python/">Python</a>
@@ -390,6 +404,8 @@ Then you have to manually pull the branches you want.</p>
     <a href="/tags/self-improvement/">Self-Improvement</a>
     
     <a href="/tags/shortcuts/">Shortcuts</a>
+    
+    <a href="/tags/split-keyboard/">Split Keyboard</a>
     
     <a href="/tags/ssh/">Ssh</a>
     

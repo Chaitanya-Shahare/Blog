@@ -226,20 +226,20 @@ import &#34;react-toastify/dist/ReactToastify.css&#34;; 3. New component for Toa
         <p>React Toastify is a popular library for showing toasts in React applications.
 It&rsquo;s easy to use and has a lot of customization options. In this post, we will
 see how to use React Toastify with NextJS.</p>
-<h2 id="1-installation">1. Installation<a class="anchorjs-link" href="#1-installation"></a></h2><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sh" data-lang="sh"><span style="display:flex;"><span>npm install --save react-toastify
+<h2 id="1-installation">1. Installation<a class="anchorjs-link" href="#1-installation"></a></h2><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-sh" data-lang="sh"><span style="display:flex;"><span>npm install --save react-toastify
 </span></span></code></pre></div><h2 id="2-import-css">2. Import CSS<a class="anchorjs-link" href="#2-import-css"></a></h2><p><code>app/layout.tsx</code></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#ff79c6">import</span> <span style="color:#f1fa8c">&#34;react-toastify/dist/ReactToastify.css&#34;</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#ff79c6">import</span> <span style="color:#f1fa8c">&#34;react-toastify/dist/ReactToastify.css&#34;</span>;
 </span></span></code></pre></div><h2 id="3-new-component-for-toastcontainer">3. New component for ToastContainer<a class="anchorjs-link" href="#3-new-component-for-toastcontainer"></a></h2><p><code>app/components/next-toast-container.tsx</code></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-jsx" data-lang="jsx"><span style="display:flex;"><span><span style="color:#f1fa8c">&#34;use client&#34;</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-jsx" data-lang="jsx"><span style="display:flex;"><span><span style="color:#f1fa8c">&#34;use client&#34;</span>;
 </span></span><span style="display:flex;"><span><span style="color:#ff79c6">export</span> { ToastContainer } from <span style="color:#f1fa8c">&#34;react-toastify&#34;</span>;
 </span></span></code></pre></div><p>We are doing this because, by default all the components in NextJS are server-side rendered, but we want to use the ToastContainer on the client-side only.
 If we make the <code>app/layout.tsx</code> component client-side rendered, then the whole app will be client-side rendered, which is not what we want.</p>
 <p>That&rsquo;s why we are essentially creating a new component that will be client-side rendered &amp; just exports the <code>ToastContainer</code> from <code>react-toastify</code>.</p>
 <h2 id="4-import-toast-container">4. Import Toast container<a class="anchorjs-link" href="#4-import-toast-container"></a></h2><p><code>app/layout.tsx</code></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-jsx" data-lang="jsx"><span style="display:flex;"><span><span style="color:#ff79c6">import</span> { ToastContainer } from <span style="color:#f1fa8c">&#34;@/components/next-toast-container&#34;</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-jsx" data-lang="jsx"><span style="display:flex;"><span><span style="color:#ff79c6">import</span> { ToastContainer } from <span style="color:#f1fa8c">&#34;@/components/next-toast-container&#34;</span>;
 </span></span><span style="display:flex;"><span><span style="color:#ff79c6">import</span> { Bounce } from <span style="color:#f1fa8c">&#34;react-toastify&#34;</span>;
 </span></span></code></pre></div><h2 id="5-use-toast-container">5. Use Toast container<a class="anchorjs-link" href="#5-use-toast-container"></a></h2><p><code>app/layout.tsx</code></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-tsx" data-lang="tsx"><span style="display:flex;"><span><span style="color:#ff79c6">export</span> <span style="color:#ff79c6">default</span> <span style="color:#8be9fd;font-style:italic">function</span> RootLayout({
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-tsx" data-lang="tsx"><span style="display:flex;"><span><span style="color:#ff79c6">export</span> <span style="color:#ff79c6">default</span> <span style="color:#8be9fd;font-style:italic">function</span> RootLayout({
 </span></span><span style="display:flex;"><span>  children,
 </span></span><span style="display:flex;"><span>}<span style="color:#ff79c6">:</span> Readonly<span style="color:#ff79c6">&lt;</span>{
 </span></span><span style="display:flex;"><span>  children: <span style="color:#8be9fd">React.ReactNode</span>;
@@ -267,7 +267,7 @@ If we make the <code>app/layout.tsx</code> component client-side rendered, then 
 </span></span><span style="display:flex;"><span>    &lt;/<span style="color:#ff79c6">html</span>&gt;
 </span></span><span style="display:flex;"><span>  );
 </span></span><span style="display:flex;"><span>}
-</span></span></code></pre></div><h2 id="6-use-toast-anywhere-in-the-app">6. Use toast anywhere in the app<a class="anchorjs-link" href="#6-use-toast-anywhere-in-the-app"></a></h2><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-tsx" data-lang="tsx"><span style="display:flex;"><span>toast(<span style="color:#f1fa8c">&#39;🦄 Wow so easy!&#39;</span>, {
+</span></span></code></pre></div><h2 id="6-use-toast-anywhere-in-the-app">6. Use toast anywhere in the app<a class="anchorjs-link" href="#6-use-toast-anywhere-in-the-app"></a></h2><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-tsx" data-lang="tsx"><span style="display:flex;"><span>toast(<span style="color:#f1fa8c">&#39;🦄 Wow so easy!&#39;</span>, {
 </span></span><span style="display:flex;"><span>position<span style="color:#ff79c6">:</span> <span style="color:#f1fa8c">&#34;top-right&#34;</span>,
 </span></span><span style="display:flex;"><span>autoClose: <span style="color:#8be9fd">5000</span>,
 </span></span><span style="display:flex;"><span>hideProgressBar: <span style="color:#8be9fd">false</span>,
@@ -369,6 +369,12 @@ If we make the <code>app/layout.tsx</code> component client-side rendered, then 
     
     <a href="/tags/cli/">Cli</a>
     
+    <a href="/tags/consistency/">Consistency</a>
+    
+    <a href="/tags/corne/">Corne</a>
+    
+    <a href="/tags/course-correction/">Course Correction</a>
+    
     <a href="/tags/editor/">Editor</a>
     
     <a href="/tags/front-end/">Front End</a>
@@ -383,6 +389,8 @@ If we make the <code>app/layout.tsx</code> component client-side rendered, then 
     
     <a href="/tags/gsoc/">Gsoc</a>
     
+    <a href="/tags/habits/">Habits</a>
+    
     <a href="/tags/homebrew/">Homebrew</a>
     
     <a href="/tags/html/">Html</a>
@@ -392,6 +400,8 @@ If we make the <code>app/layout.tsx</code> component client-side rendered, then 
     <a href="/tags/jupyter/">Jupyter</a>
     
     <a href="/tags/keybindings/">Keybindings</a>
+    
+    <a href="/tags/keyboard-layout/">Keyboard Layout</a>
     
     <a href="/tags/keyboard-shortcut/">Keyboard-Shortcut</a>
     
@@ -406,6 +416,8 @@ If we make the <code>app/layout.tsx</code> component client-side rendered, then 
     <a href="/tags/macos/">Macos</a>
     
     <a href="/tags/markdown/">Markdown</a>
+    
+    <a href="/tags/mechanical-keyboard/">Mechanical Keyboard</a>
     
     <a href="/tags/mongodb/">Mongodb</a>
     
@@ -429,6 +441,8 @@ If we make the <code>app/layout.tsx</code> component client-side rendered, then 
     
     <a href="/tags/package-manager/">Package-Manager</a>
     
+    <a href="/tags/philosophy/">Philosophy</a>
+    
     <a href="/tags/productivity/">Productivity</a>
     
     <a href="/tags/python/">Python</a>
@@ -446,6 +460,8 @@ If we make the <code>app/layout.tsx</code> component client-side rendered, then 
     <a href="/tags/self-improvement/">Self-Improvement</a>
     
     <a href="/tags/shortcuts/">Shortcuts</a>
+    
+    <a href="/tags/split-keyboard/">Split Keyboard</a>
     
     <a href="/tags/ssh/">Ssh</a>
     

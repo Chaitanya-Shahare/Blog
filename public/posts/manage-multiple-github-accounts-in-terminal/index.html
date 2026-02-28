@@ -207,9 +207,9 @@
         <h2 id="introduction">Introduction:<a class="anchorjs-link" href="#introduction"></a></h2><p>Using multiple GitHub accounts is a common scenario for developers who work on personal and professional projects simultaneously. However, managing these accounts within your terminal can be a bit tricky. In this guide, I will walk you through the process of adding multiple GitHub accounts to your terminal and configuring them correctly, ensuring a seamless experience when working on different projects. So let&rsquo;s dive in and learn how to manage multiple GitHub accounts effortlessly.</p>
 <h2 id="step-1-generating-ssh-keys">Step 1: Generating SSH Keys<a class="anchorjs-link" href="#step-1-generating-ssh-keys"></a></h2><p>The first step is to generate SSH keys for each of your GitHub accounts. Open
 your terminal and navigate to the <code>.ssh</code> directory using the command</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>cd ~/.ssh
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>cd ~/.ssh
 </span></span></code></pre></div><p>Once you&rsquo;re in the directory, use the command</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>ssh-keygen -t rsa -b 4096 -C &#34;name&#34;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>ssh-keygen -t rsa -b 4096 -C &#34;name&#34;
 </span></span></code></pre></div><p>to generate the SSH key. Make sure to provide a unique
 name for each key to differentiate between accounts.</p>
 <h2 id="step-2-configuring-ssh-keys">Step 2: Configuring SSH Keys<a class="anchorjs-link" href="#step-2-configuring-ssh-keys"></a></h2><ul>
@@ -218,11 +218,11 @@ name for each key to differentiate between accounts.</p>
 </li>
 <li>
 <p>Create a <code>config</code> file in the <code>.ssh</code> directory using the command</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>$ touch ~/.ssh/config
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>$ touch ~/.ssh/config
 </span></span></code></pre></div></li>
 <li>
 <p>Open the <code>config</code> file and add the following configurations for each account:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>Host github.com-personal
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>Host github.com-personal
 </span></span><span style="display:flex;"><span>	 HostName github.com
 </span></span><span style="display:flex;"><span>	 User git
 </span></span><span style="display:flex;"><span>	 IdentityFile ~/.ssh/id_rsa_personal
@@ -235,7 +235,7 @@ name for each key to differentiate between accounts.</p>
 <h2 id="step-3-configuring-git">Step 3: Configuring Git<a class="anchorjs-link" href="#step-3-configuring-git"></a></h2><ul>
 <li>
 <p>Next, navigate to your home directory using the command <code>cd</code> and create a <code>.gitconfig</code> file using <code>touch .gitconfig</code>. Open the <code>.gitconfig</code> file and add the following configuration:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>[user]
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>[user]
 </span></span><span style="display:flex;"><span>	name = &lt;name&gt;
 </span></span><span style="display:flex;"><span>	email = &lt;email&gt;
 </span></span><span style="display:flex;"><span>
@@ -245,7 +245,7 @@ name for each key to differentiate between accounts.</p>
 </li>
 <li>
 <p>Also create <code>.gitconfig-work</code> with <code>touch ~/.gitconfig-work</code> and write it with the following configuration</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>[user]
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>[user]
 </span></span><span style="display:flex;"><span>	name = &lt;name&gt;
 </span></span><span style="display:flex;"><span>	email = &lt;email&gt;
 </span></span></code></pre></div><p>Make sure to replace <code>&lt;name&gt;</code> and <code>&lt;email&gt;</code> with your work information.</p>
@@ -255,7 +255,7 @@ name for each key to differentiate between accounts.</p>
 the command <code>cd .ssh</code>. Once inside the directory, clear any existing identities
 using <code>ssh-add -D</code>. Then, add one identity at a time using the following
 commands:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>ssh-add id_rsa_personal
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>ssh-add id_rsa_personal
 </span></span><span style="display:flex;"><span>ssh-add id_rsa_work
 </span></span></code></pre></div><p>You can verify the added identities using <code>ssh-add -l</code>.</p>
 <h2 id="step-5-testing-ssh-connection">Step 5: Testing SSH Connection<a class="anchorjs-link" href="#step-5-testing-ssh-connection"></a></h2><p>To ensure that the SSH keys are set up correctly, you can test the connection
@@ -264,7 +264,7 @@ account, replacing <code>&lt;name&gt;</code> with the appropriate account name. 
 if the SSH key is correctly associated with the respective GitHub account.</p>
 <h2 id="step-6-cloning-repositories">Step 6: Cloning Repositories<a class="anchorjs-link" href="#step-6-cloning-repositories"></a></h2><p>When cloning a repository, make sure to use the SSH link and specify the GitHub
 account name. For example:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>git clone git@github.com-&lt;name&gt;:&lt;username&gt;/&lt;repo&gt;.git
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>git clone git@github.com-&lt;name&gt;:&lt;username&gt;/&lt;repo&gt;.git
 </span></span></code></pre></div><p>Replace <code>&lt;name&gt;</code> with the appropriate account name, <code>&lt;username&gt;</code> with your
 GitHub username, and <code>&lt;repo&gt;</code> with the repository name.</p>
 <h2 id="step-7-verification">Step 7: Verification<a class="anchorjs-link" href="#step-7-verification"></a></h2><p>To verify that the configuration is correct, use the command <code>git config user.name</code>. This will display the configured username for the repository.</p>
@@ -361,6 +361,12 @@ the wrong identity.</p>
     
     <a href="/tags/cli/">Cli</a>
     
+    <a href="/tags/consistency/">Consistency</a>
+    
+    <a href="/tags/corne/">Corne</a>
+    
+    <a href="/tags/course-correction/">Course Correction</a>
+    
     <a href="/tags/editor/">Editor</a>
     
     <a href="/tags/front-end/">Front End</a>
@@ -375,6 +381,8 @@ the wrong identity.</p>
     
     <a href="/tags/gsoc/">Gsoc</a>
     
+    <a href="/tags/habits/">Habits</a>
+    
     <a href="/tags/homebrew/">Homebrew</a>
     
     <a href="/tags/html/">Html</a>
@@ -384,6 +392,8 @@ the wrong identity.</p>
     <a href="/tags/jupyter/">Jupyter</a>
     
     <a href="/tags/keybindings/">Keybindings</a>
+    
+    <a href="/tags/keyboard-layout/">Keyboard Layout</a>
     
     <a href="/tags/keyboard-shortcut/">Keyboard-Shortcut</a>
     
@@ -398,6 +408,8 @@ the wrong identity.</p>
     <a href="/tags/macos/">Macos</a>
     
     <a href="/tags/markdown/">Markdown</a>
+    
+    <a href="/tags/mechanical-keyboard/">Mechanical Keyboard</a>
     
     <a href="/tags/mongodb/">Mongodb</a>
     
@@ -421,6 +433,8 @@ the wrong identity.</p>
     
     <a href="/tags/package-manager/">Package-Manager</a>
     
+    <a href="/tags/philosophy/">Philosophy</a>
+    
     <a href="/tags/productivity/">Productivity</a>
     
     <a href="/tags/python/">Python</a>
@@ -438,6 +452,8 @@ the wrong identity.</p>
     <a href="/tags/self-improvement/">Self-Improvement</a>
     
     <a href="/tags/shortcuts/">Shortcuts</a>
+    
+    <a href="/tags/split-keyboard/">Split Keyboard</a>
     
     <a href="/tags/ssh/">Ssh</a>
     

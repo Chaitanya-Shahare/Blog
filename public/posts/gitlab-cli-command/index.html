@@ -233,33 +233,33 @@ enthusiasts.</p>
 download it from the <a href="https://gitlab.com/gitlab-org/cli/-/blob/main/README.md#installation" target="_blank">GitLab CLI repository</a>
 and install it according to your operating system’s instructions.</p>
 <p>Once installed, authenticate your session with:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab auth login
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab auth login
 </span></span></code></pre></div><p>This command will prompt you to authenticate, setting the stage for seamless
 GitLab operations.</p>
 <h2 id="essential-gitlab-cli-commands">Essential GitLab CLI Commands<a class="anchorjs-link" href="#essential-gitlab-cli-commands"></a></h2><h3 id="1-clone-a-repository">1. Clone a Repository<a class="anchorjs-link" href="#1-clone-a-repository"></a></h3><p>Start by cloning an existing repository:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab repo clone &lt;repository-name&gt;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab repo clone &lt;repository-name&gt;
 </span></span></code></pre></div><p>Replace <code>&lt;repository-name&gt;</code> with the desired repository path. This command
 integrates smoothly with other CLI workflows, saving you time.</p>
 <h3 id="2-create-a-new-repository">2. Create a New Repository<a class="anchorjs-link" href="#2-create-a-new-repository"></a></h3><p>Kickstart new projects without leaving the terminal:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab repo create &lt;new-repo-name&gt;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab repo create &lt;new-repo-name&gt;
 </span></span></code></pre></div><p>This command can also initialize your local directory as a GitLab repository
 with appropriate remote links.</p>
 <h3 id="3-list-and-check-out-merge-requests">3. List and Check Out Merge Requests<a class="anchorjs-link" href="#3-list-and-check-out-merge-requests"></a></h3><p>View all open merge requests for your current repository:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab mr list
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab mr list
 </span></span></code></pre></div><p>To check out a specific merge request into a new branch:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab mr checkout &lt;mr-id&gt;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab mr checkout &lt;mr-id&gt;
 </span></span></code></pre></div><p>This feature is particularly useful for reviewing code and managing merge
 requests directly from the command line.</p>
 <h3 id="4-create-a-merge-request">4. Create a Merge Request<a class="anchorjs-link" href="#4-create-a-merge-request"></a></h3><p>After making your changes and pushing your branch, you can easily create a
 merge request:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab mr create --source &lt;your-branch&gt; --target &lt;target-branch&gt;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab mr create --source &lt;your-branch&gt; --target &lt;target-branch&gt;
 </span></span></code></pre></div><p>Customize your merge request by adding titles, body text, reviewers, labels,
 and more right from your command prompt.</p>
 <h3 id="5-manage-issues">5. Manage Issues<a class="anchorjs-link" href="#5-manage-issues"></a></h3><p>Create a new issue with:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab issue create
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab issue create
 </span></span></code></pre></div><p>This will prompt you to add a title, body, assignees, labels, and projects.
 Similarly, you can list and filter issues with:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab issue list --label <span style="color:#f1fa8c">&#34;bug&#34;</span> --assignee &lt;username&gt;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>glab issue list --label <span style="color:#f1fa8c">&#34;bug&#34;</span> --assignee &lt;username&gt;
 </span></span></code></pre></div><p>These commands enable rapid issue management, fostering better and quicker team
 communication.</p>
 <h2 id="tips-for-maximizing-efficiency-with-gitlab-cli">Tips for Maximizing Efficiency with GitLab CLI<a class="anchorjs-link" href="#tips-for-maximizing-efficiency-with-gitlab-cli"></a></h2><ul>
@@ -363,6 +363,12 @@ your GitLab workflow transform!</p>
     
     <a href="/tags/cli/">Cli</a>
     
+    <a href="/tags/consistency/">Consistency</a>
+    
+    <a href="/tags/corne/">Corne</a>
+    
+    <a href="/tags/course-correction/">Course Correction</a>
+    
     <a href="/tags/editor/">Editor</a>
     
     <a href="/tags/front-end/">Front End</a>
@@ -377,6 +383,8 @@ your GitLab workflow transform!</p>
     
     <a href="/tags/gsoc/">Gsoc</a>
     
+    <a href="/tags/habits/">Habits</a>
+    
     <a href="/tags/homebrew/">Homebrew</a>
     
     <a href="/tags/html/">Html</a>
@@ -386,6 +394,8 @@ your GitLab workflow transform!</p>
     <a href="/tags/jupyter/">Jupyter</a>
     
     <a href="/tags/keybindings/">Keybindings</a>
+    
+    <a href="/tags/keyboard-layout/">Keyboard Layout</a>
     
     <a href="/tags/keyboard-shortcut/">Keyboard-Shortcut</a>
     
@@ -400,6 +410,8 @@ your GitLab workflow transform!</p>
     <a href="/tags/macos/">Macos</a>
     
     <a href="/tags/markdown/">Markdown</a>
+    
+    <a href="/tags/mechanical-keyboard/">Mechanical Keyboard</a>
     
     <a href="/tags/mongodb/">Mongodb</a>
     
@@ -423,6 +435,8 @@ your GitLab workflow transform!</p>
     
     <a href="/tags/package-manager/">Package-Manager</a>
     
+    <a href="/tags/philosophy/">Philosophy</a>
+    
     <a href="/tags/productivity/">Productivity</a>
     
     <a href="/tags/python/">Python</a>
@@ -440,6 +454,8 @@ your GitLab workflow transform!</p>
     <a href="/tags/self-improvement/">Self-Improvement</a>
     
     <a href="/tags/shortcuts/">Shortcuts</a>
+    
+    <a href="/tags/split-keyboard/">Split Keyboard</a>
     
     <a href="/tags/ssh/">Ssh</a>
     

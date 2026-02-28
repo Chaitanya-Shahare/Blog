@@ -232,35 +232,35 @@ efficiency, especially for command-line enthusiasts.</p>
 download it from the <a href="https://github.com/cli/cli" target="_blank">GitHub CLI repository</a> and
 install it according to your operating system&rsquo;s instructions.</p>
 <p>Once installed, authenticate your session with:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh auth login
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh auth login
 </span></span></code></pre></div><p>This command guides you through a simple authentication process, setting the
 stage for seamless GitHub operations.</p>
 <h2 id="essential-github-cli-commands">Essential GitHub CLI Commands<a class="anchorjs-link" href="#essential-github-cli-commands"></a></h2><h3 id="1-clone-a-repository">1. <strong>Clone a Repository</strong><a class="anchorjs-link" href="#1-clone-a-repository"></a></h3><p>Get started by cloning an existing repository:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh repo clone &lt;repository-name&gt;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh repo clone &lt;repository-name&gt;
 </span></span></code></pre></div><p>Replace <code>&lt;repository-name&gt;</code> with the desired repository path. This command is
 straightforward but saves time by integrating into other CLI workflows.</p>
 <h3 id="2-create-a-new-repository">2. <strong>Create a New Repository</strong><a class="anchorjs-link" href="#2-create-a-new-repository"></a></h3><p>Kickstart new projects without leaving the terminal:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh repo create &lt;new-repo-name&gt;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh repo create &lt;new-repo-name&gt;
 </span></span></code></pre></div><p>This command can also initialize your local directory as a GitHub repository
 with appropriate remote links.</p>
 <h3 id="3-list-and-check-out-pull-requests">3. <strong>List and Check Out Pull Requests</strong><a class="anchorjs-link" href="#3-list-and-check-out-pull-requests"></a></h3><p>View all open pull requests for your current repository:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh pr list
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh pr list
 </span></span></code></pre></div><p>To check out a specific pull request into a new branch:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh pr checkout &lt;pr-number&gt;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh pr checkout &lt;pr-number&gt;
 </span></span></code></pre></div><p>This feature is particularly useful for reviewing code and managing pull
 requests directly from the command line.</p>
 <h3 id="4-create-a-pull-request">4. <strong>Create a Pull Request</strong><a class="anchorjs-link" href="#4-create-a-pull-request"></a></h3><p>After making your changes and pushing your branch, you can easily create a pull request:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh pr create --base &lt;base-branch&gt; --head &lt;your-branch&gt;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh pr create --base &lt;base-branch&gt; --head &lt;your-branch&gt;
 </span></span></code></pre></div><p>Customize your pull request by adding titles, body text, reviewers, labels, and
 more right from your command prompt.</p>
 <h3 id="5-manage-issues">5. <strong>Manage Issues</strong><a class="anchorjs-link" href="#5-manage-issues"></a></h3><p>Create a new issue with:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh issue create
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh issue create
 </span></span></code></pre></div><p>This will prompt you to add a title, body, assignees, labels, and projects.
 Similarly, you can list and filter issues with:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh issue list --label <span style="color:#f1fa8c">&#34;bug&#34;</span> --assignee &lt;username&gt;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh issue list --label <span style="color:#f1fa8c">&#34;bug&#34;</span> --assignee &lt;username&gt;
 </span></span></code></pre></div><p>These commands allow for rapid issue management, fostering better and quicker team communication.</p>
 <h3 id="6-view-repository-status">6. <strong>View Repository Status</strong><a class="anchorjs-link" href="#6-view-repository-status"></a></h3><p>Quickly get a snapshot of your repository&rsquo;s status:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh repo view --web
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gh repo view --web
 </span></span></code></pre></div><p>This opens your repository in a web browser, providing a bridge between CLI
 operations and more detailed web views.</p>
 <h3 id="tips-for-maximizing-efficiency-with-github-cli">Tips for Maximizing Efficiency with GitHub CLI<a class="anchorjs-link" href="#tips-for-maximizing-efficiency-with-github-cli"></a></h3><ul>
@@ -370,6 +370,12 @@ your GitHub workflow transform!</p>
     
     <a href="/tags/cli/">Cli</a>
     
+    <a href="/tags/consistency/">Consistency</a>
+    
+    <a href="/tags/corne/">Corne</a>
+    
+    <a href="/tags/course-correction/">Course Correction</a>
+    
     <a href="/tags/editor/">Editor</a>
     
     <a href="/tags/front-end/">Front End</a>
@@ -384,6 +390,8 @@ your GitHub workflow transform!</p>
     
     <a href="/tags/gsoc/">Gsoc</a>
     
+    <a href="/tags/habits/">Habits</a>
+    
     <a href="/tags/homebrew/">Homebrew</a>
     
     <a href="/tags/html/">Html</a>
@@ -393,6 +401,8 @@ your GitHub workflow transform!</p>
     <a href="/tags/jupyter/">Jupyter</a>
     
     <a href="/tags/keybindings/">Keybindings</a>
+    
+    <a href="/tags/keyboard-layout/">Keyboard Layout</a>
     
     <a href="/tags/keyboard-shortcut/">Keyboard-Shortcut</a>
     
@@ -407,6 +417,8 @@ your GitHub workflow transform!</p>
     <a href="/tags/macos/">Macos</a>
     
     <a href="/tags/markdown/">Markdown</a>
+    
+    <a href="/tags/mechanical-keyboard/">Mechanical Keyboard</a>
     
     <a href="/tags/mongodb/">Mongodb</a>
     
@@ -430,6 +442,8 @@ your GitHub workflow transform!</p>
     
     <a href="/tags/package-manager/">Package-Manager</a>
     
+    <a href="/tags/philosophy/">Philosophy</a>
+    
     <a href="/tags/productivity/">Productivity</a>
     
     <a href="/tags/python/">Python</a>
@@ -447,6 +461,8 @@ your GitHub workflow transform!</p>
     <a href="/tags/self-improvement/">Self-Improvement</a>
     
     <a href="/tags/shortcuts/">Shortcuts</a>
+    
+    <a href="/tags/split-keyboard/">Split Keyboard</a>
     
     <a href="/tags/ssh/">Ssh</a>
     

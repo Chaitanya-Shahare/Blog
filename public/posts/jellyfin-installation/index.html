@@ -223,20 +223,20 @@ ensure that your system is up-to-date. To update your Ubuntu system, open the
 terminal by pressing Ctrl + Alt + T or by searching for the terminal in the
 applications menu. Once you have the terminal open, type the following command
 to update your system:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo apt update <span style="color:#ff79c6">&amp;&amp;</span> sudo apt upgrade 
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo apt update <span style="color:#ff79c6">&amp;&amp;</span> sudo apt upgrade 
 </span></span></code></pre></div><p>This command will update the package list and upgrade any outdated packages.</p>
 <h2 id="step-2-add-jellyfin-repository">Step 2: Add Jellyfin Repository<a class="anchorjs-link" href="#step-2-add-jellyfin-repository"></a></h2><p>Jellyfin provides a repository for Ubuntu that makes it easy to install and
 update the software. To add the Jellyfin repository, open the terminal and
 enter the following command:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo apt install apt-transport-https
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo apt install apt-transport-https
 </span></span><span style="display:flex;"><span>sudo wget -O /usr/share/keyrings/jellyfin-archive-keyring.gpg https://repo.jellyfin.org/ubuntu/jellyfin-archive-keyring.gpg
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">echo</span> <span style="color:#f1fa8c">&#34;deb [signed-by=/usr/share/keyrings/jellyfin-archive-keyring.gpg] https://repo.jellyfin.org/ubuntu </span><span style="color:#ff79c6">$(</span>lsb_release -cs<span style="color:#ff79c6">)</span><span style="color:#f1fa8c"> main&#34;</span> | sudo tee /etc/apt/sources.list.d/jellyfin.list
 </span></span></code></pre></div><h2 id="step-3-install-jellyfin">Step 3: Install Jellyfin<a class="anchorjs-link" href="#step-3-install-jellyfin"></a></h2><p>Once you have added the Jellyfin repository, update the package list again to
 include the Jellyfin packages:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo apt update 
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo apt update 
 </span></span></code></pre></div><p>After updating the package list, you can install the Jellyfin media server by
 typing the following command:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo apt install jellyfin 
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo apt install jellyfin 
 </span></span></code></pre></div><p>During the installation, you will be prompted to accept the installation of
 additional packages required for Jellyfin to run.</p>
 <h2 id="step-4-configure-jellyfin">Step 4: Configure Jellyfin<a class="anchorjs-link" href="#step-4-configure-jellyfin"></a></h2><p>Once the installation is complete, you can access the Jellyfin web interface by
@@ -247,11 +247,11 @@ IP address.</p>
 create an administrator account and set up your media libraries. Follow the
 on-screen instructions to configure Jellyfin to your liking.</p>
 <h2 id="step-5-start-and-stop-jellyfin">Step 5: Start and Stop Jellyfin<a class="anchorjs-link" href="#step-5-start-and-stop-jellyfin"></a></h2><p>To start the Jellyfin service, use the following command:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo systemctl start jellyfin 
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo systemctl start jellyfin 
 </span></span></code></pre></div><p>To stop the service, use:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo systemctl stop jellyfin 
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo systemctl stop jellyfin 
 </span></span></code></pre></div><p>You can also use the restart command to restart the service:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo systemctl restart jellyfin 
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo systemctl restart jellyfin 
 </span></span></code></pre></div><h2 id="conclusion">Conclusion<a class="anchorjs-link" href="#conclusion"></a></h2><p>Jellyfin is an excellent media server that can help you stream your media
 content to multiple devices. Installing it on Ubuntu 22.04 is a straightforward
 process that can be completed in just a few minutes. Once installed, you can
@@ -343,6 +343,12 @@ configure Jellyfin to your liking and start streaming your media content.</p>
     
     <a href="/tags/cli/">Cli</a>
     
+    <a href="/tags/consistency/">Consistency</a>
+    
+    <a href="/tags/corne/">Corne</a>
+    
+    <a href="/tags/course-correction/">Course Correction</a>
+    
     <a href="/tags/editor/">Editor</a>
     
     <a href="/tags/front-end/">Front End</a>
@@ -357,6 +363,8 @@ configure Jellyfin to your liking and start streaming your media content.</p>
     
     <a href="/tags/gsoc/">Gsoc</a>
     
+    <a href="/tags/habits/">Habits</a>
+    
     <a href="/tags/homebrew/">Homebrew</a>
     
     <a href="/tags/html/">Html</a>
@@ -366,6 +374,8 @@ configure Jellyfin to your liking and start streaming your media content.</p>
     <a href="/tags/jupyter/">Jupyter</a>
     
     <a href="/tags/keybindings/">Keybindings</a>
+    
+    <a href="/tags/keyboard-layout/">Keyboard Layout</a>
     
     <a href="/tags/keyboard-shortcut/">Keyboard-Shortcut</a>
     
@@ -380,6 +390,8 @@ configure Jellyfin to your liking and start streaming your media content.</p>
     <a href="/tags/macos/">Macos</a>
     
     <a href="/tags/markdown/">Markdown</a>
+    
+    <a href="/tags/mechanical-keyboard/">Mechanical Keyboard</a>
     
     <a href="/tags/mongodb/">Mongodb</a>
     
@@ -403,6 +415,8 @@ configure Jellyfin to your liking and start streaming your media content.</p>
     
     <a href="/tags/package-manager/">Package-Manager</a>
     
+    <a href="/tags/philosophy/">Philosophy</a>
+    
     <a href="/tags/productivity/">Productivity</a>
     
     <a href="/tags/python/">Python</a>
@@ -420,6 +434,8 @@ configure Jellyfin to your liking and start streaming your media content.</p>
     <a href="/tags/self-improvement/">Self-Improvement</a>
     
     <a href="/tags/shortcuts/">Shortcuts</a>
+    
+    <a href="/tags/split-keyboard/">Split Keyboard</a>
     
     <a href="/tags/ssh/">Ssh</a>
     

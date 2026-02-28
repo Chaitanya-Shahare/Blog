@@ -214,16 +214,16 @@ for installing &amp; managing plugins in neovim.</p>
   
 </figure></p>
 <h2 id="create-config">Create Config<a class="anchorjs-link" href="#create-config"></a></h2><p>Create a directory for Neovim config if not already</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>mkdir ~/.config/nvim
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>mkdir ~/.config/nvim
 </span></span></code></pre></div><p>Create an <code>init.vim</code> file</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>touch ~/.config/nvim/init.vim
-</span></span></code></pre></div><h2 id="vim-plug-installation">Vim-plug installation<a class="anchorjs-link" href="#vim-plug-installation"></a></h2><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-gdscript3" data-lang="gdscript3"><span style="display:flex;"><span>curl <span style="color:#ff79c6">-</span>fLo <span style="color:#ff79c6">~/.</span>config<span style="color:#ff79c6">/</span>nvim<span style="color:#ff79c6">/</span>autoload<span style="color:#ff79c6">/</span>plug<span style="color:#ff79c6">.</span>vim <span style="color:#ff79c6">--</span>create<span style="color:#ff79c6">-</span>dirs https:<span style="color:#ff79c6">//</span>raw<span style="color:#ff79c6">.</span>githubusercontent<span style="color:#ff79c6">.</span>com<span style="color:#ff79c6">/</span>junegunn<span style="color:#ff79c6">/</span>vim<span style="color:#ff79c6">-</span>plug<span style="color:#ff79c6">/</span>master<span style="color:#ff79c6">/</span>plug<span style="color:#ff79c6">.</span>vim
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>touch ~/.config/nvim/init.vim
+</span></span></code></pre></div><h2 id="vim-plug-installation">Vim-plug installation<a class="anchorjs-link" href="#vim-plug-installation"></a></h2><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-gdscript3" data-lang="gdscript3"><span style="display:flex;"><span>curl <span style="color:#ff79c6">-</span>fLo <span style="color:#ff79c6">~/.</span>config<span style="color:#ff79c6">/</span>nvim<span style="color:#ff79c6">/</span>autoload<span style="color:#ff79c6">/</span>plug<span style="color:#ff79c6">.</span>vim <span style="color:#ff79c6">--</span>create<span style="color:#ff79c6">-</span>dirs https:<span style="color:#ff79c6">//</span>raw<span style="color:#ff79c6">.</span>githubusercontent<span style="color:#ff79c6">.</span>com<span style="color:#ff79c6">/</span>junegunn<span style="color:#ff79c6">/</span>vim<span style="color:#ff79c6">-</span>plug<span style="color:#ff79c6">/</span>master<span style="color:#ff79c6">/</span>plug<span style="color:#ff79c6">.</span>vim
 </span></span></code></pre></div><h2 id="create-a-file-for-plugins">Create a file for plugins<a class="anchorjs-link" href="#create-a-file-for-plugins"></a></h2><p>Create a new file <code>plugins.vim</code> for organisation.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>mkdir ~/.config/nvim/vim-plug
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>mkdir ~/.config/nvim/vim-plug
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>touch ~/.config/nvim/vim-plug/plugins.vim
 </span></span></code></pre></div><h2 id="adding-plugins">Adding plugins<a class="anchorjs-link" href="#adding-plugins"></a></h2><p>Add the following to <code>~/.config/nvim/vim-plug/plugins.vim</code></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-gdscript3" data-lang="gdscript3"><span style="display:flex;"><span><span style="color:#f1fa8c">&#34; auto-install vim-plug</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-gdscript3" data-lang="gdscript3"><span style="display:flex;"><span><span style="color:#f1fa8c">&#34; auto-install vim-plug</span>
 </span></span><span style="display:flex;"><span><span style="color:#ff79c6">if</span> empty(glob(<span style="color:#f1fa8c">&#39;~/.config/nvim/autoload/plug.vim&#39;</span>))
 </span></span><span style="display:flex;"><span>  silent <span style="color:#ff79c6">!</span>curl <span style="color:#ff79c6">-</span>fLo <span style="color:#ff79c6">~/.</span>config<span style="color:#ff79c6">/</span>nvim<span style="color:#ff79c6">/</span>autoload<span style="color:#ff79c6">/</span>plug<span style="color:#ff79c6">.</span>vim <span style="color:#ff79c6">--</span>create<span style="color:#ff79c6">-</span>dirs
 </span></span><span style="display:flex;"><span>    \ https:<span style="color:#ff79c6">//</span>raw<span style="color:#ff79c6">.</span>githubusercontent<span style="color:#ff79c6">.</span>com<span style="color:#ff79c6">/</span>junegunn<span style="color:#ff79c6">/</span>vim<span style="color:#ff79c6">-</span>plug<span style="color:#ff79c6">/</span>master<span style="color:#ff79c6">/</span>plug<span style="color:#ff79c6">.</span>vim
@@ -243,25 +243,25 @@ for installing &amp; managing plugins in neovim.</p>
 </span></span><span style="display:flex;"><span>call plug<span style="color:#6272a4">#end()</span>
 </span></span></code></pre></div><p>We are adding 3 plugins they are optional but copy the rest of the snippet.</p>
 <p>To add a new plugin add between <code>call plug#begin()</code> &amp; <code>call plug#end()</code> in the following Syntax</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>	&#34; Comment for the plugin
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>	&#34; Comment for the plugin
 </span></span><span style="display:flex;"><span>	Plug &#39;author/plugin-name&#39;
 </span></span></code></pre></div><h2 id="source-pluginsvim">Source plugins.vim<a class="anchorjs-link" href="#source-pluginsvim"></a></h2><p>To source plugins.vim to init.vim
 add the following to <code>init.vim</code></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>source $HOME/.config/nvim/vim-plug/plugins.vim
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>source $HOME/.config/nvim/vim-plug/plugins.vim
 </span></span></code></pre></div><h2 id="vim-plug-commands">Vim-plug commands<a class="anchorjs-link" href="#vim-plug-commands"></a></h2><p>Open <code>nvim</code></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>nvim
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>nvim
 </span></span></code></pre></div><h3 id="plugin-status">Plugin Status<a class="anchorjs-link" href="#plugin-status"></a></h3><p>Check the status of your plugins</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>:PlugStatus
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>:PlugStatus
 </span></span></code></pre></div><h3 id="installing-plugins">Installing Plugins<a class="anchorjs-link" href="#installing-plugins"></a></h3><p>Install all plugins</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>:PlugInstall
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>:PlugInstall
 </span></span></code></pre></div><h3 id="updating-plugins">Updating Plugins<a class="anchorjs-link" href="#updating-plugins"></a></h3><p>To update your plugins</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>:PlugUpdate
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>:PlugUpdate
 </span></span></code></pre></div><h3 id="removing-plugins">Removing Plugins<a class="anchorjs-link" href="#removing-plugins"></a></h3><p>To remove plugins</p>
 <ol>
 <li>Remove the plugin from plugins.Vim</li>
 <li>Use the following commands</li>
 </ol>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>:PlugClean
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>:PlugClean
 </span></span></code></pre></div><h2 id="references">References<a class="anchorjs-link" href="#references"></a></h2><ul>
 <li><a href="https://github.com/junegunn/vim-plug" target="_blank">vim-plug GitHub README</a></li>
 <li><a href="https://youtu.be/QB9V__3VO2s" target="_blank">Neovim - Installing Plugins with Vim-Plug</a></li>
@@ -353,6 +353,12 @@ add the following to <code>init.vim</code></p>
     
     <a href="/tags/cli/">Cli</a>
     
+    <a href="/tags/consistency/">Consistency</a>
+    
+    <a href="/tags/corne/">Corne</a>
+    
+    <a href="/tags/course-correction/">Course Correction</a>
+    
     <a href="/tags/editor/">Editor</a>
     
     <a href="/tags/front-end/">Front End</a>
@@ -367,6 +373,8 @@ add the following to <code>init.vim</code></p>
     
     <a href="/tags/gsoc/">Gsoc</a>
     
+    <a href="/tags/habits/">Habits</a>
+    
     <a href="/tags/homebrew/">Homebrew</a>
     
     <a href="/tags/html/">Html</a>
@@ -376,6 +384,8 @@ add the following to <code>init.vim</code></p>
     <a href="/tags/jupyter/">Jupyter</a>
     
     <a href="/tags/keybindings/">Keybindings</a>
+    
+    <a href="/tags/keyboard-layout/">Keyboard Layout</a>
     
     <a href="/tags/keyboard-shortcut/">Keyboard-Shortcut</a>
     
@@ -390,6 +400,8 @@ add the following to <code>init.vim</code></p>
     <a href="/tags/macos/">Macos</a>
     
     <a href="/tags/markdown/">Markdown</a>
+    
+    <a href="/tags/mechanical-keyboard/">Mechanical Keyboard</a>
     
     <a href="/tags/mongodb/">Mongodb</a>
     
@@ -413,6 +425,8 @@ add the following to <code>init.vim</code></p>
     
     <a href="/tags/package-manager/">Package-Manager</a>
     
+    <a href="/tags/philosophy/">Philosophy</a>
+    
     <a href="/tags/productivity/">Productivity</a>
     
     <a href="/tags/python/">Python</a>
@@ -430,6 +444,8 @@ add the following to <code>init.vim</code></p>
     <a href="/tags/self-improvement/">Self-Improvement</a>
     
     <a href="/tags/shortcuts/">Shortcuts</a>
+    
+    <a href="/tags/split-keyboard/">Split Keyboard</a>
     
     <a href="/tags/ssh/">Ssh</a>
     

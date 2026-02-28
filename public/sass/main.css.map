@@ -1,7 +1,7 @@
 {
 	"version": 3,
 	"file": "main.css",
-	"sourceRoot": "/Users/chaitanyashahare/Documents/Personal/Blog",
+	"sourceRoot": "/Users/chaitanya/Documents/Blog",
 	"sources": [
 		"themes/puppet/assets/sass/main.scss",
 		"themes/puppet/assets/sass/_variables.scss",

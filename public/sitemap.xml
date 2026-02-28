@@ -2,13 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2025-10-22T18:20:44+05:30</lastmod>
+    <loc>http://localhost:1313/categories/</loc>
+    <lastmod>2026-02-28T15:51:48+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/how-to-stay-productive-as-a-software-engineer/</loc>
-    <lastmod>2025-10-22T18:20:44+05:30</lastmod>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-02-28T15:51:48+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/metacognition-be-your-own-coach/</loc>
+    <lastmod>2026-02-28T15:51:48+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-02-28T15:51:48+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/productivity/</loc>
+    <lastmod>2026-02-28T15:51:48+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/self-improvement/</loc>
+    <lastmod>2026-02-28T15:51:48+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/consistency/</loc>
+    <lastmod>2026-02-02T07:33:19+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/course-correction/</loc>
+    <lastmod>2026-02-02T07:33:19+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/habits/</loc>
+    <lastmod>2026-02-02T07:33:19+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/philosophy/</loc>
+    <lastmod>2026-02-02T07:33:19+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/productivity/</loc>
+    <lastmod>2026-02-02T07:33:19+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/</loc>
+    <lastmod>2026-02-02T07:33:19+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/trust-the-process-but-audit-it/</loc>
+    <lastmod>2026-02-02T07:33:19+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/corne/</loc>
+    <lastmod>2025-11-23T21:49:55+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/designing-corne-layout/</loc>
+    <lastmod>2025-11-23T21:49:55+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/keyboard-layout/</loc>
+    <lastmod>2025-11-23T21:49:55+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/mechanical-keyboard/</loc>
+    <lastmod>2025-11-23T21:49:55+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/split-keyboard/</loc>
+    <lastmod>2025-11-23T21:49:55+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/how-to-stay-productive-as-a-software-engineer/</loc>
     <lastmod>2025-10-22T18:20:44+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/series/gsoc/</loc>
@@ -24,9 +72,6 @@
     <lastmod>2024-11-07T11:36:16+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/series/</loc>
-    <lastmod>2024-11-07T11:36:16+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/</loc>
     <lastmod>2024-11-07T11:36:16+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/week-25-gsoc/</loc>
@@ -181,9 +226,6 @@
   </url><url>
     <loc>http://localhost:1313/tags/github/</loc>
     <lastmod>2024-05-11T00:13:59+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/categories/</loc>
-    <lastmod>2024-05-04T21:49:34+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/categories/git/</loc>
     <lastmod>2024-05-04T21:49:34+05:30</lastmod>
@@ -341,9 +383,6 @@
     <loc>http://localhost:1313/tags/keyboard-shortcuts/</loc>
     <lastmod>2023-07-28T06:31:00+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/productivity/</loc>
-    <lastmod>2023-07-28T06:31:00+05:30</lastmod>
-  </url><url>
     <loc>http://localhost:1313/tags/workflow/</loc>
     <lastmod>2023-07-28T06:31:00+05:30</lastmod>
   </url><url>
@@ -390,9 +429,6 @@
     <lastmod>2023-05-15T12:34:35+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/hostel-room-budget-desk-setup/</loc>
-    <lastmod>2023-05-14T19:29:26+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/categories/productivity/</loc>
     <lastmod>2023-05-14T19:29:26+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/how-to-pull-all-git-branches-from-remote-to-local/</loc>

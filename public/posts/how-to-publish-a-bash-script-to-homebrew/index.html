@@ -236,11 +236,11 @@ Go to GitHub and create a new repository. Name it something relevant to your scr
 <ol>
 <li>Go to <a href="https://github.com" target="_blank">GitHub</a> and create a new repository. Name it something relevant to your script (e.g., <code>block-site</code>).</li>
 <li>Clone the repository to your local machine:
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>git clone https://github.com/yourusername/block-site.git
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>git clone https://github.com/yourusername/block-site.git
 </span></span></code></pre></div></li>
 <li>Inside the repository, add your bash script (e.g., <code>block_site.sh</code>).</li>
 <li>Commit and push the script:
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>git add block_site.sh
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>git add block_site.sh
 </span></span><span style="display:flex;"><span>git commit -m <span style="color:#f1fa8c">&#34;Add block site script&#34;</span>
 </span></span><span style="display:flex;"><span>git push origin main
 </span></span></code></pre></div></li>
@@ -255,12 +255,12 @@ Go to GitHub and create a new repository. Name it something relevant to your scr
 <ol>
 <li>Create a new repository called <code>homebrew-formulae</code> on GitHub.</li>
 <li>Clone this repository to your local machine:
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>git clone https://github.com/yourusername/homebrew-formulae.git
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>git clone https://github.com/yourusername/homebrew-formulae.git
 </span></span></code></pre></div></li>
 <li>This repository will store the Ruby formula that Homebrew will use to install your script.</li>
 </ol>
 <h2 id="4-add-a-formula-to-usernamehomebrew-formulae">4. Add a Formula to <code>username/homebrew-formulae</code><a class="anchorjs-link" href="#4-add-a-formula-to-usernamehomebrew-formulae"></a></h2><p>Now, let&rsquo;s create a formula that Homebrew will use to install your bash script. Inside the <code>homebrew-formulae</code> repository, create a Ruby file (e.g., <code>block-site.rb</code>) with the following content:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-rb" data-lang="rb"><span style="display:flex;"><span><span style="color:#ff79c6">class</span> <span style="color:#50fa7b">BlockSite</span> <span style="color:#ff79c6">&lt;</span> Formula
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-rb" data-lang="rb"><span style="display:flex;"><span><span style="color:#ff79c6">class</span> <span style="color:#50fa7b">BlockSite</span> <span style="color:#ff79c6">&lt;</span> Formula
 </span></span><span style="display:flex;"><span>  desc <span style="color:#f1fa8c">&#34;Script to block and unblock websites by modifying /etc/hosts&#34;</span>
 </span></span><span style="display:flex;"><span>  homepage <span style="color:#f1fa8c">&#34;https://github.com/yourusername/block-site&#34;</span>
 </span></span><span style="display:flex;"><span>  url <span style="color:#f1fa8c">&#34;https://github.com/yourusername/block-site/archive/v1.0.0.tar.gz&#34;</span>
@@ -290,23 +290,23 @@ Go to GitHub and create a new repository. Name it something relevant to your scr
 <li><strong>caveats</strong>: Any special instructions or notes for the user.</li>
 </ul>
 <h3 id="generating-the-sha256-hash">Generating the <code>sha256</code> Hash<a class="anchorjs-link" href="#generating-the-sha256-hash"></a></h3><p>To get the SHA-256 checksum, download the <code>.tar.gz</code> file from the GitHub release and run the following command:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>shasum -a <span style="color:#bd93f9">256</span> v1.0.0.tar.gz
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>shasum -a <span style="color:#bd93f9">256</span> v1.0.0.tar.gz
 </span></span></code></pre></div><p>Copy the resulting hash and paste it into the <code>sha256</code> field in the formula.</p>
 <h2 id="5-tapping--installing">5. Tapping &amp; Installing<a class="anchorjs-link" href="#5-tapping--installing"></a></h2><p>To make the formula available for Homebrew users, they&rsquo;ll need to &ldquo;tap&rdquo; your repository and install your script.</p>
 <ol>
 <li>
 <p>Push your formula to the <code>homebrew-formulae</code> repository:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>git add block-site.rb
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>git add block-site.rb
 </span></span><span style="display:flex;"><span>git commit -m <span style="color:#f1fa8c">&#34;Add block-site formula&#34;</span>
 </span></span><span style="display:flex;"><span>git push origin main
 </span></span></code></pre></div></li>
 <li>
 <p>Users can now tap your repository by running:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>brew tap yourusername/formulae
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>brew tap yourusername/formulae
 </span></span></code></pre></div></li>
 <li>
 <p>Once the repository is tapped, they can install your script with:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>brew install block-site
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>brew install block-site
 </span></span></code></pre></div></li>
 </ol>
 <h3 id="final-notes">Final Notes<a class="anchorjs-link" href="#final-notes"></a></h3><p>Your bash script is now packaged and distributed via Homebrew! Users can easily install it with a single command, making your tool more accessible. As you update your script, simply create new releases and update the formula accordingly.</p>
@@ -398,6 +398,12 @@ Go to GitHub and create a new repository. Name it something relevant to your scr
     
     <a href="/tags/cli/">Cli</a>
     
+    <a href="/tags/consistency/">Consistency</a>
+    
+    <a href="/tags/corne/">Corne</a>
+    
+    <a href="/tags/course-correction/">Course Correction</a>
+    
     <a href="/tags/editor/">Editor</a>
     
     <a href="/tags/front-end/">Front End</a>
@@ -412,6 +418,8 @@ Go to GitHub and create a new repository. Name it something relevant to your scr
     
     <a href="/tags/gsoc/">Gsoc</a>
     
+    <a href="/tags/habits/">Habits</a>
+    
     <a href="/tags/homebrew/">Homebrew</a>
     
     <a href="/tags/html/">Html</a>
@@ -421,6 +429,8 @@ Go to GitHub and create a new repository. Name it something relevant to your scr
     <a href="/tags/jupyter/">Jupyter</a>
     
     <a href="/tags/keybindings/">Keybindings</a>
+    
+    <a href="/tags/keyboard-layout/">Keyboard Layout</a>
     
     <a href="/tags/keyboard-shortcut/">Keyboard-Shortcut</a>
     
@@ -435,6 +445,8 @@ Go to GitHub and create a new repository. Name it something relevant to your scr
     <a href="/tags/macos/">Macos</a>
     
     <a href="/tags/markdown/">Markdown</a>
+    
+    <a href="/tags/mechanical-keyboard/">Mechanical Keyboard</a>
     
     <a href="/tags/mongodb/">Mongodb</a>
     
@@ -458,6 +470,8 @@ Go to GitHub and create a new repository. Name it something relevant to your scr
     
     <a href="/tags/package-manager/">Package-Manager</a>
     
+    <a href="/tags/philosophy/">Philosophy</a>
+    
     <a href="/tags/productivity/">Productivity</a>
     
     <a href="/tags/python/">Python</a>
@@ -475,6 +489,8 @@ Go to GitHub and create a new repository. Name it something relevant to your scr
     <a href="/tags/self-improvement/">Self-Improvement</a>
     
     <a href="/tags/shortcuts/">Shortcuts</a>
+    
+    <a href="/tags/split-keyboard/">Split Keyboard</a>
     
     <a href="/tags/ssh/">Ssh</a>
     
