@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Strategy on Chaitanya&#39;s blog</title>
+    <link>http://localhost:1313/categories/strategy/</link>
+    <description>Recent content in Strategy on Chaitanya&#39;s blog</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <copyright>2025 | Chaitanya Shahare</copyright>
+    <lastBuildDate>Tue, 30 Jun 2026 07:19:53 +0530</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/strategy/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Volume Game</title>
+      <link>http://localhost:1313/posts/the-volume-game/</link>
+      <pubDate>Tue, 30 Jun 2026 07:19:53 +0530</pubDate>
+      <guid>http://localhost:1313/posts/the-volume-game/</guid>
+      <description>&lt;p&gt;I&amp;rsquo;ve written nearly 300 short-form scripts. Most of them are mediocre. That&amp;rsquo;s exactly the point.&lt;/p&gt;&#xA;&lt;p&gt;Not a single one of them was wasted. Because somewhere around rep 80, I started to see what actually hooks people. Around rep 150, I stopped second-guessing the format. By rep 250, the patterns were so obvious I could feel a bad script before I finished writing it. That sense of judgment — that intuition — didn&amp;rsquo;t come from reading about content creation. It came from doing enough reps to generate real data.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

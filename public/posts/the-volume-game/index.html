@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  
+    
+  <title>The Volume Game | Chaitanya&#39;s blog</title>
+  <meta name="author" content="Chaitanya Shahare">
+  <meta name="description" content="I&rsquo;ve written nearly 300 short-form scripts. Most of them are mediocre. That&rsquo;s exactly the point.
+Not a single one of them was wasted. Because somewhere around rep 80, I started to see what actually hooks people. Around rep 150, I stopped second-guessing the format. By rep 250, the patterns were so obvious I could feel a bad script before I finished writing it. That sense of judgment — that intuition — didn&rsquo;t come from reading about content creation. It came from doing enough reps to generate real data.">
+  <meta name="keywords" content="blog,developer,personal">
+
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="http://localhost:1313/default_opengraph.png">
+  <meta name="twitter:title" content="The Volume Game">
+  <meta name="twitter:description" content="I’ve written nearly 300 short-form scripts. Most of them are mediocre. That’s exactly the point.
+Not a single one of them was wasted. Because somewhere around rep 80, I started to see what actually hooks people. Around rep 150, I stopped second-guessing the format. By rep 250, the patterns were so obvious I could feel a bad script before I finished writing it. That sense of judgment — that intuition — didn’t come from reading about content creation. It came from doing enough reps to generate real data.">
+      <meta name="twitter:site" content="@ChaiitanyaS">
+
+  <meta property="og:url" content="http://localhost:1313/posts/the-volume-game/">
+  <meta property="og:site_name" content="Chaitanya&#39;s blog">
+  <meta property="og:title" content="The Volume Game">
+  <meta property="og:description" content="I’ve written nearly 300 short-form scripts. Most of them are mediocre. That’s exactly the point.
+Not a single one of them was wasted. Because somewhere around rep 80, I started to see what actually hooks people. Around rep 150, I stopped second-guessing the format. By rep 250, the patterns were so obvious I could feel a bad script before I finished writing it. That sense of judgment — that intuition — didn’t come from reading about content creation. It came from doing enough reps to generate real data.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-06-30T07:19:53+05:30">
+    <meta property="article:modified_time" content="2026-06-30T07:19:53+05:30">
+    <meta property="og:image" content="http://localhost:1313/default_opengraph.png">
+
+  <link rel="stylesheet" href="/css/bootstrap.min.css"  crossorigin="anonymous">
+  
+  <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.1/css/all.min.css" rel="stylesheet" type="text/css">
+
+  <link rel="stylesheet" href="/sass/main.css">
+
+  <link rel="stylesheet" href="/zoomjs/zoom.min.css">
+
+  <script src=/js/lazysizes.min.js></script>
+
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  
+
+</head>
+
+
+
+<body ontouchstart="">
+  
+  
+  <nav class="navbar navbar-default navbar-custom navbar-fixed-top ">
+  <div class="container-fluid">
+    
+    <div class="navbar-header page-scroll">
+      <button type="button" class="navbar-toggle">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="http://localhost:1313/">Chaitanya&#39;s blog</a>
+    </div>
+    
+    <div id="huxblog_navbar">
+      <div class="navbar-collapse">
+        <ul class="nav navbar-nav navbar-right">
+          
+          <li><a href="/" title="Home">Home</a></li>
+          
+          <li><a href="/archive/" title="Archive">Archive</a></li>
+          
+          <li><a href="/series/gsoc/" title="GSoC">GSoC</a></li>
+          
+          <li><a href="/about/" title="About">About</a></li>
+          
+
+          <li class="search-icon">
+            <a href="javascript:void(0)">
+              <i class="fa fa-search"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+  </div>
+  
+</nav>
+<script>
+  
+  
+  
+  var $body = document.body;
+  var $toggle = document.querySelector(".navbar-toggle");
+  var $navbar = document.querySelector("#huxblog_navbar");
+  var $collapse = document.querySelector(".navbar-collapse");
+
+  var __HuxNav__ = {
+    close: function () {
+      $navbar.className = " ";
+      
+      setTimeout(function () {
+        
+        if ($navbar.className.indexOf("in") < 0) {
+          $collapse.style.height = "0px";
+        }
+      }, 400);
+    },
+    open: function () {
+      $collapse.style.height = "auto";
+      $navbar.className += " in";
+    },
+  };
+
+  
+  $toggle.addEventListener("click", function (e) {
+    if ($navbar.className.indexOf("in") > 0) {
+      __HuxNav__.close();
+    } else {
+      __HuxNav__.open();
+    }
+  });
+
+  
+
+  document.addEventListener("click", function (e) {
+    if (e.target == $toggle) return;
+    if (e.target.className == "icon-bar") return;
+    __HuxNav__.close();
+  });
+</script>
+  
+<div class="search-page">
+  <div class="search-icon-close-container">
+    <span class="search-icon-close">
+      <i class="fa fa-chevron-down"></i>
+    </span>
+  </div>
+  <div class="search-main container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <form></form>
+        <input type="text" id="search-input" placeholder="$ grep...">
+        </form>
+        <div id="search-results" class="mini-post-list"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+  
+
+
+<style type="text/css">
+  header.intro-header {
+    position: relative;
+    background-image: url('/black-background.jpg');
+  }
+</style>
+
+<header class="intro-header ">
+
+  <div class="header-mask"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <div class="post-heading">
+          <div class="tags">
+            
+          </div>
+          <h1>The Volume Game</h1>
+          <h2 class="subheading"></h2>
+          <span class="meta">
+            Posted by  Chaitanya Shahare 
+            on Tue, Jun 30, 2026
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+  
+
+
+<article>
+  <div class="container">
+    <div class="row">
+
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              post-container">
+        <p>I&rsquo;ve written nearly 300 short-form scripts. Most of them are mediocre. That&rsquo;s exactly the point.</p>
+<p>Not a single one of them was wasted. Because somewhere around rep 80, I started to see what actually hooks people. Around rep 150, I stopped second-guessing the format. By rep 250, the patterns were so obvious I could feel a bad script before I finished writing it. That sense of judgment — that intuition — didn&rsquo;t come from reading about content creation. It came from doing enough reps to generate real data.</p>
+<p>That&rsquo;s the volume game.</p>
+<h2 id="what-it-actually-means">What it actually means<a class="anchorjs-link" href="#what-it-actually-means"></a></h2><p>Volume isn&rsquo;t about doing random things mindlessly. It&rsquo;s about removing the bottleneck between you and feedback.</p>
+<p>Most people optimize too early. They spend more time planning, researching, and perfecting before the first rep than they&rsquo;ll ever spend reviewing what they learned after 100 reps. The problem is that you don&rsquo;t know what to optimize until you&rsquo;ve seen what the output actually looks like.</p>
+<p>Volume is the <em>entry point</em> to quality, not the opposite of it.</p>
+<p>The formula is simple: reps + closed loop. Do the thing, see what happens, adjust. Do it again. The loop only runs if you&rsquo;re running reps. A perfect plan you&rsquo;ve never executed gives you zero data. 100 imperfect attempts give you everything.</p>
+<h2 id="the-evidence-from-my-own-numbers">The evidence, from my own numbers<a class="anchorjs-link" href="#the-evidence-from-my-own-numbers"></a></h2><p>I&rsquo;m not going to tell you to just &ldquo;do more reps&rdquo; without showing you what that looks like in practice.</p>
+<p><strong>297 reel scripts.</strong> The first 50 were terrible. But I couldn&rsquo;t have told you <em>why</em> without having written them. Each batch taught me something the previous batch couldn&rsquo;t — because I didn&rsquo;t have the comparison point yet. Around rep 100, I started tracking patterns in a log. By rep 200, I had rules I could actually use.</p>
+<p><strong>150 PRs merged at EDRA Labs. Zero rollbacks.</strong> That track record didn&rsquo;t come from shipping slowly. It came from shipping often enough that I knew the codebase cold, caught my own mistakes before review, and built a sense of what breaks things. Velocity creates intuition. Caution just delays it.</p>
+<p><strong>125 WPM on touch typing.</strong> I wasn&rsquo;t &ldquo;gifted&rdquo; at typing. I practiced every day for months. The reps aren&rsquo;t glamorous — they&rsquo;re a typing test, a drill, same keys over and over. But somewhere past the point where you stop thinking about where your fingers go, the skill becomes automatic. That threshold only exists on the other side of enough reps.</p>
+<p><strong>Every set logged since August 2021.</strong> Progressive overload is literally volume science. You don&rsquo;t get stronger by lifting perfectly once. You get stronger by accumulating enough stimulus over enough weeks that the body has no choice but to adapt. The gym figured this out before productivity Twitter did.</p>
+<h2 id="why-most-people-never-play">Why most people never play<a class="anchorjs-link" href="#why-most-people-never-play"></a></h2><blockquote>
+<p><em>&ldquo;Preparing to do the thing isn&rsquo;t doing the thing.
+Scheduling time to do the thing isn&rsquo;t doing the thing.
+Reading about how to do the thing isn&rsquo;t doing the thing.
+The only thing that is doing the thing is doing the thing.&rdquo;</em></p>
+</blockquote>
+<p>People avoid volume for one reason: embarrassment is the cost of entry.</p>
+<p>Volume means shipping things that aren&rsquo;t great. It means posting the mediocre script, merging the suboptimal PR, putting up the unpolished project. And most people would rather not show up at all than show up imperfect.</p>
+<p>The perfectionism trap sounds like this: &ldquo;I&rsquo;ll post when it&rsquo;s good.&rdquo; &ldquo;I&rsquo;ll ship when I&rsquo;m ready.&rdquo; &ldquo;I&rsquo;ll start when I know enough.&rdquo; These are ways of staying comfortable while feeling productive. The planning feels like progress. It isn&rsquo;t.</p>
+<p>The other trap is confusing one domain of knowledge for the skill itself. Reading about how someone else built 10,000 users on an extension is interesting. Building the extension, shipping it, seeing it get picked up by exactly no one, figuring out what was wrong, and iterating — that&rsquo;s the thing that actually makes you capable of doing it again.</p>
+<h2 id="how-to-run-it">How to run it<a class="anchorjs-link" href="#how-to-run-it"></a></h2><p>The setup is simple, and that&rsquo;s intentional:</p>
+<p><strong>Pick one domain. Commit to a rep count, not a quality bar.</strong> &ldquo;I&rsquo;ll write 30 scripts this month&rdquo; beats &ldquo;I&rsquo;ll write great scripts this month&rdquo; every time. A rep count is binary — you either hit it or you don&rsquo;t. A quality bar is subjective and will always find a reason to delay the next rep.</p>
+<p><strong>Make reps visible.</strong> I track scripts in a log with date, hook, and what I noticed after. For PRs, I can see the number. For the gym, it&rsquo;s the logbook. The number matters because it keeps you honest. &ldquo;I feel like I&rsquo;ve done a lot&rdquo; is not data.</p>
+<p><strong>Close the loop every 10–20 reps.</strong> Volume without review is just noise. Every batch of reps should produce at least one rule, one pattern, one thing you&rsquo;ll do differently. If it doesn&rsquo;t, you&rsquo;re not paying attention. The reps generate the data. The review extracts the signal.</p>
+<p><strong>Keep the bar low enough to never miss a day.</strong> The goal isn&rsquo;t one heroic session. It&rsquo;s compounding. One more rep than yesterday, every day, for a year, beats three intense weeks followed by a month off.</p>
+<h2 id="the-number-doesnt-lie">The number doesn&rsquo;t lie<a class="anchorjs-link" href="#the-number-doesnt-lie"></a></h2><p>Here&rsquo;s what the volume game actually produces over time: skill you can feel, judgment you didn&rsquo;t have to be taught, and a baseline that makes your floor better than most people&rsquo;s ceiling.</p>
+<p>The people waiting to feel ready are still waiting.</p>
+<blockquote>
+<p><em>You only improve what you measure.</em></p>
+</blockquote>
+<blockquote>
+<p><em>Maximization over optimization.</em></p>
+</blockquote>
+<p>The reps are the measurement. Start counting.</p>
+
+
+        <hr style="visibility: hidden;" />
+        <ul class="pager">
+          
+          <li class="previous">
+            <a href="/posts/metacognition-be-your-own-coach/" data-toggle="tooltip" data-placement="top" title="Metacognition: Be Your Own Coach">
+              Previous<br>
+              <span>Metacognition: Be Your Own Coach</span>
+            </a>
+          </li>
+          
+          
+        </ul>
+        <hr style="visibility: hidden;" />
+
+        
+        
+
+
+
+<div class="giscus" id="comments"></div>
+<script src="https://giscus.app/client.js" 
+  data-repo="Chaitanya-Shahare/blog-site-comments" 
+  data-repo-id="R_kgDOIa6SGg"
+  data-category="Announcements"
+  data-category-id="DIC_kwDOIa6SGs4CSgt4"
+  data-mapping="pathname"
+  data-strict="0" 
+  data-reactions-enabled="1" 
+  data-emit-metadata="0" 
+  data-input-position="top"
+  data-theme="light_tritanopia"
+  data-lang="en"
+  crossorigin="anonymous"
+  async>
+  </script>
+
+
+
+
+      </div>
+
+      
+      
+      
+      <div class="
+              col-lg-2 col-lg-offset-0
+              visible-lg-block
+              sidebar-container
+              catalog-container">
+        <div class="side-catalog">
+          <hr class="hidden-sm hidden-xs">
+          <h5>
+            <a class="catalog-toggle" href="#">CATALOG</a>
+          </h5>
+          <ul class="catalog-body"></ul>
+        </div>
+      </div>
+      
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              sidebar-container">
+
+        
+        
+        <section>
+  
+  
+  <hr class="hidden-sm hidden-xs">
+  
+  <h5>FEATURED TAGS</h5>
+  <div class="tags">
+    
+    <a href="/tags/bash/">Bash</a>
+    
+    <a href="/tags/cli/">Cli</a>
+    
+    <a href="/tags/coaching/">Coaching</a>
+    
+    <a href="/tags/consistency/">Consistency</a>
+    
+    <a href="/tags/corne/">Corne</a>
+    
+    <a href="/tags/course-correction/">Course Correction</a>
+    
+    <a href="/tags/editor/">Editor</a>
+    
+    <a href="/tags/feedback/">Feedback</a>
+    
+    <a href="/tags/front-end/">Front End</a>
+    
+    <a href="/tags/git/">Git</a>
+    
+    <a href="/tags/github/">Github</a>
+    
+    <a href="/tags/gitlab/">Gitlab</a>
+    
+    <a href="/tags/goals/">Goals</a>
+    
+    <a href="/tags/gsoc/">Gsoc</a>
+    
+    <a href="/tags/habits/">Habits</a>
+    
+    <a href="/tags/homebrew/">Homebrew</a>
+    
+    <a href="/tags/html/">Html</a>
+    
+    <a href="/tags/iterm2/">Iterm2</a>
+    
+    <a href="/tags/jupyter/">Jupyter</a>
+    
+    <a href="/tags/keybindings/">Keybindings</a>
+    
+    <a href="/tags/keyboard-layout/">Keyboard Layout</a>
+    
+    <a href="/tags/keyboard-shortcut/">Keyboard-Shortcut</a>
+    
+    <a href="/tags/keyboard-shortcuts/">Keyboard-Shortcuts</a>
+    
+    <a href="/tags/learning/">Learning</a>
+    
+    <a href="/tags/linux/">Linux</a>
+    
+    <a href="/tags/llvm/">Llvm</a>
+    
+    <a href="/tags/mac/">Mac</a>
+    
+    <a href="/tags/macos/">Macos</a>
+    
+    <a href="/tags/markdown/">Markdown</a>
+    
+    <a href="/tags/mechanical-keyboard/">Mechanical Keyboard</a>
+    
+    <a href="/tags/mongodb/">Mongodb</a>
+    
+    <a href="/tags/music/">Music</a>
+    
+    <a href="/tags/mysql/">Mysql</a>
+    
+    <a href="/tags/neovim/">Neovim</a>
+    
+    <a href="/tags/nextjs/">Nextjs</a>
+    
+    <a href="/tags/node_modules/">Node_modules</a>
+    
+    <a href="/tags/nodejs/">Nodejs</a>
+    
+    <a href="/tags/nvim/">Nvim</a>
+    
+    <a href="/tags/obsidian/">Obsidian</a>
+    
+    <a href="/tags/opensource/">Opensource</a>
+    
+    <a href="/tags/package-manager/">Package-Manager</a>
+    
+    <a href="/tags/philosophy/">Philosophy</a>
+    
+    <a href="/tags/productivity/">Productivity</a>
+    
+    <a href="/tags/python/">Python</a>
+    
+    <a href="/tags/react/">React</a>
+    
+    <a href="/tags/reactjs/">Reactjs</a>
+    
+    <a href="/tags/rebase/">Rebase</a>
+    
+    <a href="/tags/safari/">Safari</a>
+    
+    <a href="/tags/searching/">Searching</a>
+    
+    <a href="/tags/self-improvement/">Self-Improvement</a>
+    
+    <a href="/tags/shortcuts/">Shortcuts</a>
+    
+    <a href="/tags/split-keyboard/">Split Keyboard</a>
+    
+    <a href="/tags/ssh/">Ssh</a>
+    
+    <a href="/tags/terminal/">Terminal</a>
+    
+    <a href="/tags/termux/">Termux</a>
+    
+    <a href="/tags/text-editor/">Text-Editor</a>
+    
+    <a href="/tags/ubuntu/">Ubuntu</a>
+    
+    <a href="/tags/utility/">Utility</a>
+    
+    <a href="/tags/vim/">Vim</a>
+    
+    <a href="/tags/vimwiki/">Vimwiki</a>
+    
+    <a href="/tags/virtualenv/">Virtualenv</a>
+    
+    <a href="/tags/vscode/">Vscode</a>
+    
+    <a href="/tags/web-development/">Web Development</a>
+    
+    <a href="/tags/workflow/">Workflow</a>
+    
+    <a href="/tags/youtube/">Youtube</a>
+    
+    <a href="/tags/zsh/">Zsh</a>
+    
+  </div>
+</section>
+
+        
+        
+
+      </div>
+    </div>
+  </div>
+</article>
+
+
+
+  
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        
+        <ul class="list-inline text-center">
+
+<li>
+  <a href="https://github.com/Chaitanya-Shahare" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-github fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li>
+
+<li>
+  <a href="https://linkedin.com/in/cs03/" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li>
+
+<li>
+  <a href="https://twitter.com/ChaiitanyaS" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-twitter fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li>
+
+<li>
+  <a href="https://www.instagram.com/chaitanya_shahare_" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-instagram fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li></ul>
+
+        <p class="copyright text-muted">
+          2025 | Chaitanya Shahare  
+          <br>
+          Powered by <a href="https://gohugo.io">Hugo</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src=/js/jquery.min.js></script>
+<script src=/js/bootstrap.min.js crossorigin="anonymous"></script>
+
+
+
+<script src="/js/hux-blog.min.c4ea77041cd3edbfc8b2622cd887a9a5d8760a4162d14489e36d2a3fa4c90172.js"></script>
+
+
+<script src=/js/simple-jekyll-search.min.js></script>
+
+
+<script src="/js/search.min.53bce5da475b4d362500e5ce5dddfa22e20e1b9018777411d2020b4b839c9310.js"></script>
+
+
+
+
+
+
+<script type="text/javascript">
+  function generateCatalog(selector) {
+    _containerSelector = 'div.post-container'
+    
+    var P = $(_containerSelector), a, n, t, l, i, c;
+    a = P.find('h1,h2,h3,h4');
+    
+    $(selector).html('')
+    
+    a.each(function () {
+      n = $(this).prop('tagName').toLowerCase();
+      i = "#" + $(this).prop('id');
+      t = $(this).text();
+      c = $('<a href="' + i + '" rel="nofollow">' + t + '</a>');
+      l = $('<li class="' + n + '_nav"></li>').append(c);
+      $(selector).append(l);
+    });
+    return true;
+  }
+
+  generateCatalog(".catalog-body");
+
+  
+  $(".catalog-toggle").click((function (e) {
+    e.preventDefault();
+    $('.side-catalog').toggleClass("fold")
+  }))
+</script>
+
+
+<script type="text/javascript" src='/js/jquery.nav.min.ade6bde8f9fcc6a4b40852cb892e9f5912340ab8fe1305149d917fdd16fffd8d.js'></script>
+<script>
+   $(document).ready( function () {
+    $('.catalog-body').onePageNav({
+      currentClass: "active",
+      changeHash: !1,
+      easing: "swing",
+      filter: "",
+      scrollSpeed: 700,
+      scrollOffset: 0,
+      scrollThreshold: .2,
+      begin: null,
+      end: null,
+      scrollChange: null,
+      padding: 80
+    });
+  });
+</script>
+
+
+
+
+
+
+
+<script src="/zoomjs/zoom.min.js"></script>
+
+</body>
+
+</html>
