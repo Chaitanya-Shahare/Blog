@@ -7,8 +7,22 @@
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>2025 | Chaitanya Shahare</copyright>
-    <lastBuildDate>Sat, 04 May 2024 21:49:34 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 30 Jun 2026 07:19:53 +0530</lastBuildDate>
     <atom:link href="http://localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Strategy</title>
+      <link>http://localhost:1313/categories/strategy/</link>
+      <pubDate>Tue, 30 Jun 2026 07:19:53 +0530</pubDate>
+      <guid>http://localhost:1313/categories/strategy/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Volume</title>
+      <link>http://localhost:1313/categories/volume/</link>
+      <pubDate>Tue, 30 Jun 2026 07:19:53 +0530</pubDate>
+      <guid>http://localhost:1313/categories/volume/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Git</title>
       <link>http://localhost:1313/categories/git/</link>

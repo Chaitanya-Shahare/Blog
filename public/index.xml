@@ -7,14 +7,35 @@
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>2025 | Chaitanya Shahare</copyright>
-    <lastBuildDate>Tue, 30 Jun 2026 07:19:53 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 22 Aug 2026 21:38:12 +0530</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Discipline: The Art of Doing What You Said You Would Do</title>
+      <link>http://localhost:1313/posts/discipline-the-art-of-doing-what-you-said-you-would-do/</link>
+      <pubDate>Sat, 22 Aug 2026 21:38:12 +0530</pubDate>
+      <guid>http://localhost:1313/posts/discipline-the-art-of-doing-what-you-said-you-would-do/</guid>
+      <description>&lt;p&gt;Discipline is one of those words everyone uses, but very few people actually stop to define.&lt;/p&gt;&#xA;&lt;p&gt;People associate discipline with waking up at 5 AM, taking cold showers, working out every day, meditating, reading, eating clean, and working for twelve hours without touching their phones.&lt;/p&gt;&#xA;&lt;p&gt;That is not discipline.&lt;/p&gt;&#xA;&lt;p&gt;Those are things a disciplined person &lt;em&gt;might&lt;/em&gt; do.&lt;/p&gt;&#xA;&lt;p&gt;Discipline is much simpler.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Discipline is deciding what needs to be done, and then doing it regardless of how you feel in the moment.&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Volume Game</title>
       <link>http://localhost:1313/posts/the-volume-game/</link>
       <pubDate>Tue, 30 Jun 2026 07:19:53 +0530</pubDate>
       <guid>http://localhost:1313/posts/the-volume-game/</guid>
       <description>&lt;p&gt;I&amp;rsquo;ve written nearly 300 short-form scripts. Most of them are mediocre. That&amp;rsquo;s exactly the point.&lt;/p&gt;&#xA;&lt;p&gt;Not a single one of them was wasted. Because somewhere around rep 80, I started to see what actually hooks people. Around rep 150, I stopped second-guessing the format. By rep 250, the patterns were so obvious I could feel a bad script before I finished writing it. That sense of judgment — that intuition — didn&amp;rsquo;t come from reading about content creation. It came from doing enough reps to generate real data.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Building a Reverse Proxy from Scratch</title>
+      <link>http://localhost:1313/posts/reverse-proxy-from-scratch/</link>
+      <pubDate>Tue, 16 Jun 2026 18:30:00 +0530</pubDate>
+      <guid>http://localhost:1313/posts/reverse-proxy-from-scratch/</guid>
+      <description>&lt;p&gt;For two years I copy-pasted nginx configs without actually knowing what nginx was doing. &lt;code&gt;proxy_pass http://localhost:3000&lt;/code&gt; — sure, it works, ship it. But every time something broke in prod, I was guessing. I had no mental model of what happened between a client request arriving and my Express app receiving it.&lt;/p&gt;&#xA;&lt;p&gt;So I spent an afternoon building a tiny reverse proxy in Node.js. About 40 lines. And now nginx config files make complete sense to me.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How BitTorrent&#39;s Choke Algorithm Works (And What I Learned Building Bad Peer)</title>
+      <link>http://localhost:1313/posts/bittorrent-choke-algorithm/</link>
+      <pubDate>Tue, 16 Jun 2026 18:00:00 +0530</pubDate>
+      <guid>http://localhost:1313/posts/bittorrent-choke-algorithm/</guid>
+      <description>&lt;p&gt;You know that one group project where two people did everything and three people collected the grade? That&amp;rsquo;s what early P2P networks looked like. Napster, Gnutella — studies found up to 70% of users sharing zero files. The people actually uploading got throttled into the ground, and the whole thing quietly died.&lt;/p&gt;&#xA;&lt;p&gt;BitTorrent fixed this. The mechanism is called the choke algorithm, and after implementing it myself while building &lt;strong&gt;Bad Peer&lt;/strong&gt; (a BitTorrent client I tuned to cut bandwidth waste ~40%), I think it&amp;rsquo;s one of the most underrated pieces of distributed systems design I&amp;rsquo;ve ever read.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Metacognition: Be Your Own Coach</title>

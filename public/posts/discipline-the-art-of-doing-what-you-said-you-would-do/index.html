@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  
+    
+  <title>Discipline: The Art of Doing What You Said You Would Do | Chaitanya&#39;s blog</title>
+  <meta name="author" content="Chaitanya Shahare">
+  <meta name="description" content="What discipline actually means and why it&#39;s not motivation, productivity, waking up at 5 AM, or doing hard things. A practical guide to self-discipline, consistency, delayed gratification, and following through when you don&#39;t feel like it.">
+  <meta name="keywords" content="blog,developer,personal">
+
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="http://localhost:1313/default_opengraph.png">
+  <meta name="twitter:title" content="Discipline: The Art of Doing What You Said You Would Do">
+  <meta name="twitter:description" content="What discipline actually means and why it&#39;s not motivation, productivity, waking up at 5 AM, or doing hard things. A practical guide to self-discipline, consistency, delayed gratification, and following through when you don&#39;t feel like it.">
+      <meta name="twitter:site" content="@ChaiitanyaS">
+
+  <meta property="og:url" content="http://localhost:1313/posts/discipline-the-art-of-doing-what-you-said-you-would-do/">
+  <meta property="og:site_name" content="Chaitanya&#39;s blog">
+  <meta property="og:title" content="Discipline: The Art of Doing What You Said You Would Do">
+  <meta property="og:description" content="What discipline actually means and why it&#39;s not motivation, productivity, waking up at 5 AM, or doing hard things. A practical guide to self-discipline, consistency, delayed gratification, and following through when you don&#39;t feel like it.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-08-22T21:38:12+05:30">
+    <meta property="article:modified_time" content="2026-08-22T21:38:12+05:30">
+    <meta property="article:tag" content="Discipline">
+    <meta property="og:image" content="http://localhost:1313/default_opengraph.png">
+
+  <link rel="stylesheet" href="/css/bootstrap.min.css"  crossorigin="anonymous">
+  
+  <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.1/css/all.min.css" rel="stylesheet" type="text/css">
+
+  <link rel="stylesheet" href="/sass/main.css">
+
+  <link rel="stylesheet" href="/zoomjs/zoom.min.css">
+
+  <script src=/js/lazysizes.min.js></script>
+
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  
+
+</head>
+
+
+
+<body ontouchstart="">
+  
+  
+  <nav class="navbar navbar-default navbar-custom navbar-fixed-top ">
+  <div class="container-fluid">
+    
+    <div class="navbar-header page-scroll">
+      <button type="button" class="navbar-toggle">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="http://localhost:1313/">Chaitanya&#39;s blog</a>
+    </div>
+    
+    <div id="huxblog_navbar">
+      <div class="navbar-collapse">
+        <ul class="nav navbar-nav navbar-right">
+          
+          <li><a href="/" title="Home">Home</a></li>
+          
+          <li><a href="/archive/" title="Archive">Archive</a></li>
+          
+          <li><a href="/series/gsoc/" title="GSoC">GSoC</a></li>
+          
+          <li><a href="/about/" title="About">About</a></li>
+          
+
+          <li class="search-icon">
+            <a href="javascript:void(0)">
+              <i class="fa fa-search"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+  </div>
+  
+</nav>
+<script>
+  
+  
+  
+  var $body = document.body;
+  var $toggle = document.querySelector(".navbar-toggle");
+  var $navbar = document.querySelector("#huxblog_navbar");
+  var $collapse = document.querySelector(".navbar-collapse");
+
+  var __HuxNav__ = {
+    close: function () {
+      $navbar.className = " ";
+      
+      setTimeout(function () {
+        
+        if ($navbar.className.indexOf("in") < 0) {
+          $collapse.style.height = "0px";
+        }
+      }, 400);
+    },
+    open: function () {
+      $collapse.style.height = "auto";
+      $navbar.className += " in";
+    },
+  };
+
+  
+  $toggle.addEventListener("click", function (e) {
+    if ($navbar.className.indexOf("in") > 0) {
+      __HuxNav__.close();
+    } else {
+      __HuxNav__.open();
+    }
+  });
+
+  
+
+  document.addEventListener("click", function (e) {
+    if (e.target == $toggle) return;
+    if (e.target.className == "icon-bar") return;
+    __HuxNav__.close();
+  });
+</script>
+  
+<div class="search-page">
+  <div class="search-icon-close-container">
+    <span class="search-icon-close">
+      <i class="fa fa-chevron-down"></i>
+    </span>
+  </div>
+  <div class="search-main container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <form></form>
+        <input type="text" id="search-input" placeholder="$ grep...">
+        </form>
+        <div id="search-results" class="mini-post-list"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+  
+
+
+<style type="text/css">
+  header.intro-header {
+    position: relative;
+    background-image: url('https://substackcdn.com/image/fetch/$s_!Fs_i!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76adcfcb-0228-4ef8-aa0f-486596691bfb_1000x849.webp');
+  }
+</style>
+
+<header class="intro-header ">
+
+  <div class="header-mask"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <div class="post-heading">
+          <div class="tags">
+            
+            <a class="tag" href="/tags/discipline/" title="Discipline">Discipline</a>
+            
+          </div>
+          <h1>Discipline: The Art of Doing What You Said You Would Do</h1>
+          <h2 class="subheading"></h2>
+          <span class="meta">
+            Posted by  Chaitanya Shahare 
+            on Sat, Aug 22, 2026
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+  
+
+
+<article>
+  <div class="container">
+    <div class="row">
+
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              post-container">
+        <p>Discipline is one of those words everyone uses, but very few people actually stop to define.</p>
+<p>People associate discipline with waking up at 5 AM, taking cold showers, working out every day, meditating, reading, eating clean, and working for twelve hours without touching their phones.</p>
+<p>That is not discipline.</p>
+<p>Those are things a disciplined person <em>might</em> do.</p>
+<p>Discipline is much simpler.</p>
+<p><strong>Discipline is deciding what needs to be done, and then doing it regardless of how you feel in the moment.</strong></p>
+<p>You do what you need instead of automatically doing what you want.</p>
+<p>You make a plan.</p>
+<p>You commit to it.</p>
+<p>Then you stop renegotiating with yourself every time your mood changes.</p>
+<p>That is discipline.</p>
+<p>I&rsquo;ve fallen into the trap of renegotiating with myself more times than I&rsquo;d like to admit.</p>
+<p>Even now, after deciding to write this article and opening a new note in Obsidian to start, I remembered everything else that was pending:</p>
+<p><em>curate photos for an Instagram post, update my LinkedIn, rewatch Tenet, people don&rsquo;t need another discipline article&hellip;</em></p>
+<p>For a moment, all of those things suddenly seemed more important than writing this.</p>
+<p>I noticed the negotiation, ignored it, and kept writing.</p>
+<blockquote>
+<p>“The first and best victory is to conquer self.”</p>
+<ul>
+<li>Plato</li>
+</ul>
+</blockquote>
+<hr>
+<h2 id="discipline-vs-motivation">Discipline vs. motivation<a class="anchorjs-link" href="#discipline-vs-motivation"></a></h2><p>The easiest way to understand discipline is to compare it with motivation.</p>
+<p>Motivation depends on how you feel.</p>
+<p>Discipline doesn&rsquo;t.</p>
+<p>When you&rsquo;re motivated, difficult work feels easy. You want to do it. You have energy. You feel productive. You don&rsquo;t need to convince yourself.</p>
+<p>But motivation is unreliable.</p>
+<p>Some days you wake up excited to work.</p>
+<p>Some days you would rather do anything else.</p>
+<p>If your ability to execute depends on motivation, your output will fluctuate with your mood.</p>
+<p>Discipline solves this problem.</p>
+<p>You don&rsquo;t ask:</p>
+<blockquote>
+<p>“Do I feel like doing this?”</p>
+</blockquote>
+<p>You ask:</p>
+<blockquote>
+<p>“Did I decide that this needs to be done?”</p>
+</blockquote>
+<p>If the answer is yes, you do it.</p>
+<p>This is why disciplined people can appear unusually consistent. They aren&rsquo;t necessarily more motivated than everyone else.</p>
+<p>They simply don&rsquo;t reopen a decision every time they encounter resistance.</p>
+<hr>
+<h2 id="what-discipline-is-not">What discipline is not<a class="anchorjs-link" href="#what-discipline-is-not"></a></h2><p>This is where most discussions about discipline become confused.</p>
+<p>Discipline is related to many useful skills, but it is not the same thing as those skills.</p>
+<h3 id="planning-is-not-discipline">Planning is not discipline<a class="anchorjs-link" href="#planning-is-not-discipline"></a></h3><p>Planning is deciding what you intend to do.</p>
+<p>Discipline is doing it.</p>
+<p>You can spend three hours making an incredibly detailed schedule and accomplish nothing.</p>
+<p>A plan is useful because it gives discipline something to execute.</p>
+<p>But the planning itself is not discipline.</p>
+<p>I ran into this myself this week.</p>
+<p>I had to rotate API keys that had been committed to our codebase. Instead of getting started, I spent the day auditing everything, documenting the secrets, and planning how to rotate each one.</p>
+<p>By the end of the day, I had a perfect plan and had rotated <strong>zero keys</strong>.</p>
+<p>The plan was useful, but it wasn&rsquo;t the work.</p>
+<p><strong>Planning chooses the path. Discipline walks it.</strong></p>
+<hr>
+<h3 id="thinking-clearly-is-not-discipline">Thinking clearly is not discipline<a class="anchorjs-link" href="#thinking-clearly-is-not-discipline"></a></h3><p>Thinking clearly is the ability to reason properly.</p>
+<p>Discipline is the ability to act according to the decision you made.</p>
+<p>They work together.</p>
+<p>You need clear thinking to determine what should be done.</p>
+<p>Then you need discipline to actually do it.</p>
+<p>A person who follows a terrible plan perfectly is not more disciplined than someone who follows a good plan.</p>
+<p>They are simply following a terrible plan consistently.</p>
+<p>Discipline does not replace judgment.</p>
+<p><strong>It makes good judgment executable.</strong></p>
+<hr>
+<h3 id="motivation-is-not-discipline">Motivation is not discipline<a class="anchorjs-link" href="#motivation-is-not-discipline"></a></h3><p>Motivation gives you the desire to act.</p>
+<p>Discipline allows you to act without needing that desire.</p>
+<p>Motivation can be useful.</p>
+<p>Use it when you have it.</p>
+<p>Just don&rsquo;t build your life around needing it.</p>
+<hr>
+<h3 id="productivity-is-not-discipline">Productivity is not discipline<a class="anchorjs-link" href="#productivity-is-not-discipline"></a></h3><p>Productivity is about producing valuable output effectively.</p>
+<p>Discipline is about following through on what you have decided needs to happen.</p>
+<p>A productive person can be undisciplined.</p>
+<p>They can work extremely hard on the wrong thing.</p>
+<p>A disciplined person can also be unproductive if their priorities are wrong.</p>
+<p>You need both:</p>
+<p><strong>Good judgment to choose the right thing.</strong></p>
+<p><strong>Discipline to consistently execute it.</strong></p>
+<hr>
+<h3 id="hardship-is-not-discipline">Hardship is not discipline<a class="anchorjs-link" href="#hardship-is-not-discipline"></a></h3><p>Doing something difficult doesn&rsquo;t automatically make it disciplined.</p>
+<p>Running a marathon is difficult.</p>
+<p>So is staying awake for forty hours.</p>
+<p>Only one of those is probably useful.</p>
+<p>Difficulty is not the measurement.</p>
+<p><strong>Deliberate follow-through is.</strong></p>
+<hr>
+<h3 id="waking-up-at-5-am-is-not-discipline">Waking up at 5 AM is not discipline<a class="anchorjs-link" href="#waking-up-at-5-am-is-not-discipline"></a></h3><p>There is nothing inherently disciplined about waking up at 5 AM.</p>
+<p>If you wake up at 5 AM and spend the next three hours scrolling your phone, you haven&rsquo;t accomplished much.</p>
+<p>If waking up at 8 AM allows you to sleep properly, work effectively, train consistently, and live a healthier life, there is no reason to feel inferior to someone waking up at 5.</p>
+<p>The clock doesn&rsquo;t make you disciplined.</p>
+<p>Following through on a deliberately chosen commitment does.</p>
+<hr>
+<h2 id="discipline-is-delayed-gratification">Discipline is delayed gratification<a class="anchorjs-link" href="#discipline-is-delayed-gratification"></a></h2><p>At its core, discipline often means choosing a larger future reward over a smaller immediate reward.</p>
+<p>You want to scroll your phone.</p>
+<p>You decided to study.</p>
+<p>You want to watch another episode.</p>
+<p>You decided to work on your project.</p>
+<p>You want to sleep for another hour.</p>
+<p>You decided to train.</p>
+<p>The conflict is between <strong>what feels good now</strong> and <strong>what you want more later</strong>.</p>
+<p>This is delayed gratification.</p>
+<p>Self-discipline is the ability to control short-term desires and avoid immediate gratification in favor of longer-term outcomes.</p>
+<p>The important part is that discipline does not mean immediate pleasure is bad.</p>
+<p>It means immediate pleasure does not automatically get to make the decision.</p>
+<p>You can want something and still choose not to have it.</p>
+<p>That ability is freedom.</p>
+<hr>
+<h2 id="discipline-is-not-doing-hard-things-for-no-reason">Discipline is not doing hard things for no reason<a class="anchorjs-link" href="#discipline-is-not-doing-hard-things-for-no-reason"></a></h2><p>This distinction matters.</p>
+<p>Waking up at 5 AM is not inherently disciplined.</p>
+<p>Taking a cold shower is not inherently disciplined.</p>
+<p>Running 10 kilometers is not inherently disciplined.</p>
+<p>Reading a book is not inherently disciplined.</p>
+<p>You can do all of these things and still be extremely undisciplined.</p>
+<p>Why?</p>
+<p>Because discipline is not about the activity.</p>
+<p>It is about the <strong>relationship between the decision and the action</strong>.</p>
+<p>If you decided to wake up at 5 AM because you need that time to build your business, and you do it consistently, that is discipline.</p>
+<p>If you wake up at 5 AM because someone on the internet told you successful people wake up at 5 AM, you may simply be following a routine.</p>
+<p>There is nothing magical about 5 AM.</p>
+<p>The same applies to cold showers.</p>
+<p>A cold shower has no magical connection to success.</p>
+<p>But deliberately doing something uncomfortable because you decided you would do it can be useful as <strong>discipline training</strong>.</p>
+<p>That distinction matters.</p>
+<hr>
+<h2 id="training-discipline-vs-exercising-discipline">Training discipline vs. exercising discipline<a class="anchorjs-link" href="#training-discipline-vs-exercising-discipline"></a></h2><p>There are two different things happening here.</p>
+<p><strong>Training discipline</strong> is deliberately practicing your ability to follow through.</p>
+<p><strong>Exercising discipline</strong> is using that ability when something actually matters.</p>
+<p>Think about going to the gym.</p>
+<p>You say you&rsquo;re going to train four times a week.</p>
+<p>You don&rsquo;t feel like going.</p>
+<p>You go anyway.</p>
+<p>The workout is not only training your body.</p>
+<p>You are also practicing a more fundamental behavior:</p>
+<blockquote>
+<p>I said I would do something, and I did it even when I didn&rsquo;t feel like it.</p>
+</blockquote>
+<p>That is a vote for the kind of person you want to become.</p>
+<p>Every time you make a commitment and keep it, you reinforce the relationship between your decisions and your actions.</p>
+<p>Every time you make a commitment and casually break it, you reinforce the opposite relationship.</p>
+<p>Seneca described a similar idea:</p>
+<blockquote>
+<p>“The body should be treated more rigorously, that it may not be disobedient to the mind.”</p>
+<ul>
+<li>Seneca, <em>Moral Letters to Lucilius</em>, Letter 8</li>
+</ul>
+</blockquote>
+<p>This is why arbitrary difficult tasks can still be useful.</p>
+<p>You can use small commitments to practice obedience to your own decisions.</p>
+<p>Wake up when you said you would.</p>
+<p>Finish the workout you planned.</p>
+<p>Read the number of pages you committed to.</p>
+<p>Sit down and work for the period you decided.</p>
+<p>Not because these particular activities are sacred.</p>
+<p>Because you are training yourself to <strong>do what you said you would do</strong>.</p>
+<hr>
+<h2 id="but-dont-confuse-suffering-with-discipline">But don&rsquo;t confuse suffering with discipline<a class="anchorjs-link" href="#but-dont-confuse-suffering-with-discipline"></a></h2><p>There is a dangerous version of this idea.</p>
+<p>People discover discipline and immediately start making everything harder.</p>
+<p>Wake up earlier.</p>
+<p>Work longer.</p>
+<p>Run farther.</p>
+<p>Take colder showers.</p>
+<p>Sleep less.</p>
+<p>Do more.</p>
+<p>This can become an addiction to difficulty.</p>
+<p>The goal of discipline is not to make your life unnecessarily painful.</p>
+<p>The goal is to make you capable of doing what is necessary.</p>
+<p>A disciplined person should be able to work hard when hard work is required.</p>
+<p>They should also be able to rest when rest is required.</p>
+<p>They should be able to change the plan when the original plan stops making sense.</p>
+<p>Discipline does not mean blindly following a bad plan.</p>
+<p>It means <strong>following a deliberately chosen plan instead of being controlled by temporary feelings</strong>.</p>
+<hr>
+<h2 id="the-real-enemy-is-the-negotiation">The real enemy is the negotiation<a class="anchorjs-link" href="#the-real-enemy-is-the-negotiation"></a></h2><p>Most people don&rsquo;t lose because they are incapable of doing the work.</p>
+<p>They lose because they repeatedly negotiate with themselves about whether they should do it.</p>
+<p>You sit down to work.</p>
+<p>You tell yourself you&rsquo;ll start after coffee. Then you check one message. Then you open YouTube for five minutes. Then you decide you&rsquo;ll start after lunch because the morning is already gone.</p>
+<p>Nothing particularly bad happened.</p>
+<p>You just negotiated yourself out of the thing you had already decided to do.</p>
+<p>Every one of these decisions consumes attention.</p>
+<p>The problem isn&rsquo;t only that you might choose the wrong thing.</p>
+<p>The problem is that you keep forcing yourself to make the same decision again.</p>
+<p>Discipline removes the negotiation.</p>
+<p>You already decided.</p>
+<p>So when the moment arrives, there is nothing left to discuss.</p>
+<p>You work.</p>
+<p>You train.</p>
+<p>You read.</p>
+<p>You practice.</p>
+<p>You execute.</p>
+<p>One of the biggest benefits of becoming disciplined is that <strong>you stop wasting mental energy deciding whether to do the things you already decided to do.</strong></p>
+<hr>
+<h2 id="a-strong-why-matters">A strong why matters<a class="anchorjs-link" href="#a-strong-why-matters"></a></h2><p>There is one problem with discipline training.</p>
+<p>If you don&rsquo;t know <em>why</em> you&rsquo;re doing something, short-term desires become very persuasive.</p>
+<p>Why study when you can watch Netflix?</p>
+<p>Why train when you can lie in bed?</p>
+<p>Why work when you can scroll?</p>
+<p>Why delay gratification when the reward is so far away?</p>
+<p>Your brain is very good at convincing you that the immediate option is reasonable.</p>
+<p>A strong reason gives discipline something to anchor itself to.</p>
+<p>You don&rsquo;t study because studying is fun.</p>
+<p>You study because you want the skill.</p>
+<p>You don&rsquo;t train because every workout feels good.</p>
+<p>You train because you want the body and health that come from training consistently.</p>
+<p>You don&rsquo;t work on your business because every day is exciting.</p>
+<p>You do it because you want the freedom, money, skill, or impact that comes from building it.</p>
+<p>The clearer the reason, the easier it becomes to reject the temporary alternative.</p>
+<hr>
+<h2 id="discipline-compounds">Discipline compounds<a class="anchorjs-link" href="#discipline-compounds"></a></h2><p>The most important benefit of discipline is not that you become good at forcing yourself to do unpleasant things.</p>
+<p>It is that <strong>consistent action produces results</strong>.</p>
+<p>If you practice guitar consistently, you become a better guitarist.</p>
+<p>If you write consistently, you become a better writer.</p>
+<p>If you study consistently, you become more knowledgeable.</p>
+<p>If you exercise consistently, your physical capacity improves.</p>
+<p>For many goals, the outcome is heavily dependent on inputs.</p>
+<p>You don&rsquo;t need extraordinary motivation to get extraordinary results.</p>
+<p>You need to keep doing the right things for long enough.</p>
+<p>That is why discipline is so powerful.</p>
+<p>It turns intentions into repeated actions.</p>
+<p>Repeated actions turn into skills.</p>
+<p>Skills turn into results.</p>
+<p>Results compound.</p>
+<hr>
+<h2 id="discipline-creates-consistency">Discipline creates consistency<a class="anchorjs-link" href="#discipline-creates-consistency"></a></h2><p>Consistency is one of the most basic requirements for getting better at almost anything.</p>
+<p>One great workout doesn&rsquo;t change your body.</p>
+<p>One day of studying doesn&rsquo;t make you skilled.</p>
+<p>One article doesn&rsquo;t make you a writer.</p>
+<p>One coding session doesn&rsquo;t make you a great engineer.</p>
+<p>But the person who keeps showing up eventually becomes difficult to compete with.</p>
+<p>The disciplined person doesn&rsquo;t need to win every day.</p>
+<p>They just need to keep showing up.</p>
+<p>The curse of discipline is that <strong>every day looks the same.</strong></p>
+<p>The reward is that <strong>every year looks completely different.</strong></p>
+<p>The curse of indiscipline is the opposite.</p>
+<p>Every day is exciting.</p>
+<p>Every day is different.</p>
+<p>Every day you do whatever you feel like doing.</p>
+<p>And then five years later, you&rsquo;re standing in almost exactly the same place.</p>
+<hr>
+<h2 id="discipline-creates-freedom">Discipline creates freedom<a class="anchorjs-link" href="#discipline-creates-freedom"></a></h2><p>This sounds contradictory at first.</p>
+<p>How can having more rules create more freedom?</p>
+<p>Because constraints reduce the number of decisions you need to make.</p>
+<p>When you decide beforehand when you will work, what you will work on, when you will train, what you will eat, and what you will avoid, you remove hundreds of small decisions from your day.</p>
+<p>Constraints can actually create more freedom to focus.</p>
+<p>A musician practices within scales.</p>
+<p>A programmer works within the constraints of a language.</p>
+<p>An athlete trains within a program.</p>
+<p>A writer works within a deadline.</p>
+<p>The constraint is not the enemy.</p>
+<p>It gives you something to work against.</p>
+<p>Discipline allows you to voluntarily accept constraints in the present so that you can have greater freedom in the future.</p>
+<hr>
+<h2 id="how-to-actually-build-discipline">How to actually build discipline<a class="anchorjs-link" href="#how-to-actually-build-discipline"></a></h2><p>The good news is that discipline is not a personality trait reserved for a certain type of person.</p>
+<p>It can be trained.</p>
+<p>You don&rsquo;t need to become extremely disciplined tomorrow.</p>
+<p>You need to start keeping small promises to yourself.</p>
+<h3 id="1-pick-one-thing">1. Pick one thing<a class="anchorjs-link" href="#1-pick-one-thing"></a></h3><p>Don&rsquo;t decide that you are going to completely rebuild your life.</p>
+<p>Pick one behavior.</p>
+<p>For example:</p>
+<blockquote>
+<p>I will practice guitar for 30 minutes every day.</p>
+</blockquote>
+<p>or</p>
+<blockquote>
+<p>I will work on my most important task from 9–11 AM every weekday.</p>
+</blockquote>
+<p>Make the commitment specific.</p>
+<hr>
+<h3 id="2-make-the-commitment-small-enough-that-you-can-keep-it">2. Make the commitment small enough that you can keep it<a class="anchorjs-link" href="#2-make-the-commitment-small-enough-that-you-can-keep-it"></a></h3><p>The goal initially isn&rsquo;t maximum output.</p>
+<p>The goal is <strong>trust</strong>.</p>
+<p>You are teaching yourself:</p>
+<blockquote>
+<p>When I say I&rsquo;m going to do something, I do it.</p>
+</blockquote>
+<p>A commitment that you keep for 30 days is more valuable for discipline than an ambitious commitment that collapses after four.</p>
+<p>Don&rsquo;t optimize for intensity.</p>
+<p>Optimize for compliance.</p>
+<hr>
+<h3 id="3-make-the-decision-before-the-moment-arrives">3. Make the decision before the moment arrives<a class="anchorjs-link" href="#3-make-the-decision-before-the-moment-arrives"></a></h3><p>Decide the important details beforehand.</p>
+<p>When?</p>
+<p>Where?</p>
+<p>For how long?</p>
+<p>What exactly will you do?</p>
+<p>The more decisions you leave for the moment of execution, the more opportunities you create for your mood to interfere.</p>
+<p>You want the decision to happen before the temptation.</p>
+<p>This is why planning and discipline complement each other so well.</p>
+<p>Planning removes ambiguity.</p>
+<p>Discipline removes hesitation.</p>
+<p>They are different skills, but they work extremely well together.</p>
+<hr>
+<h3 id="4-use-if-then-plans">4. Use if-then plans<a class="anchorjs-link" href="#4-use-if-then-plans"></a></h3><p>Psychologist Peter Gollwitzer developed the concept of <strong>implementation intentions</strong>: instead of only deciding what goal you want, you pre-decide how you will respond when a particular situation occurs.</p>
+<p>The structure is:</p>
+<blockquote>
+<p><strong>If X happens, then I will do Y.</strong></p>
+</blockquote>
+<p>For example:</p>
+<blockquote>
+<p>If I finish dinner, then I will read for 30 minutes.</p>
+</blockquote>
+<blockquote>
+<p>If I feel like skipping my workout, then I will put on my training clothes and go to the gym anyway.</p>
+</blockquote>
+<blockquote>
+<p>If I open YouTube during work hours, then I will close it immediately and return to the task.</p>
+</blockquote>
+<p>The point is to decide your response before the situation occurs.</p>
+<p>You are effectively telling yourself:</p>
+<blockquote>
+<p>“When this happens, I already know what I am going to do.”</p>
+</blockquote>
+<p>That makes discipline easier to exercise because the decision has already been made.</p>
+<hr>
+<h3 id="5-track-promises-not-feelings">5. Track promises, not feelings<a class="anchorjs-link" href="#5-track-promises-not-feelings"></a></h3><p>Don&rsquo;t ask:</p>
+<blockquote>
+<p>“Was I motivated today?”</p>
+</blockquote>
+<p>Ask:</p>
+<blockquote>
+<p>“Did I do what I said I would do?”</p>
+</blockquote>
+<p>I started applying this idea to reading too.</p>
+<p>I used to measure progress by the number of books I finished. Eventually, I changed the metric: how many ideas can I actually remember, reproduce, and explain without looking at the book?</p>
+<p>That changed everything.</p>
+<p>Writing about an idea exposed gaps I didn&rsquo;t know existed. I could recognize a concept when I read it, but couldn&rsquo;t reproduce it from memory or explain it clearly.</p>
+<p>The metric stopped being <strong>how much I consumed</strong> and became <strong>how much I could actually use</strong>.</p>
+<p>You don&rsquo;t need to feel disciplined.</p>
+<p>You need to <strong>behave consistently</strong>.</p>
+<p>Over time, the behavior becomes easier.</p>
+<p>You stop thinking about whether you should do it.</p>
+<p>You just do it.</p>
+<p>That is when discipline starts becoming part of your identity.</p>
+<hr>
+<h3 id="6-reinforce-the-behavior">6. Reinforce the behavior<a class="anchorjs-link" href="#6-reinforce-the-behavior"></a></h3><p>You can make discipline easier by rewarding follow-through and adding friction to breaking commitments.</p>
+<p>Finish the work → reward yourself.</p>
+<p>Complete the workout → enjoy something you like afterward.</p>
+<p>Break an important rule → introduce a consequence that makes breaking it less attractive next time.</p>
+<p>The point isn&rsquo;t punishment.</p>
+<p>It&rsquo;s conditioning.</p>
+<p>You&rsquo;re teaching yourself that following through is the default behavior.</p>
+<hr>
+<h3 id="7-increase-the-difficulty-slowly">7. Increase the difficulty slowly<a class="anchorjs-link" href="#7-increase-the-difficulty-slowly"></a></h3><p>Once you can reliably keep one commitment, increase the difficulty.</p>
+<p>30 minutes becomes 45.</p>
+<p>Three days becomes five.</p>
+<p>One difficult behavior becomes two.</p>
+<p>You are progressively training your ability to follow through.</p>
+<p>This is no different from physical training.</p>
+<p>You wouldn&rsquo;t walk into a gym after years of inactivity and immediately attempt to lift the maximum possible weight.</p>
+<p>You build capacity gradually.</p>
+<p>Discipline works the same way.</p>
+<hr>
+<h2 id="the-goal-is-not-to-be-disciplined-forever">The goal is not to be disciplined forever<a class="anchorjs-link" href="#the-goal-is-not-to-be-disciplined-forever"></a></h2><p>This might be the most important point.</p>
+<p>You are not trying to spend the rest of your life forcing yourself to do things you hate.</p>
+<p>The goal is to train yourself until doing what needs to be done becomes normal.</p>
+<p>At first:</p>
+<blockquote>
+<p>“I don&rsquo;t feel like doing this.”</p>
+</blockquote>
+<p>Then:</p>
+<blockquote>
+<p>“I said I would do this, so I&rsquo;m doing it.”</p>
+</blockquote>
+<p>Eventually:</p>
+<blockquote>
+<p>“This is simply what I do.”</p>
+</blockquote>
+<p>That is the progression.</p>
+<p>Training discipline makes exercising discipline easier.</p>
+<p>The more you practice following through, the less dramatic the decision becomes.</p>
+<p>You stop asking whether you feel like doing the work.</p>
+<p>You identify what needs to be done and you do it.</p>
+<hr>
+<h2 id="discipline-is-not-punishment">Discipline is not punishment<a class="anchorjs-link" href="#discipline-is-not-punishment"></a></h2><p>Discipline is not waking up early because waking up early makes you superior.</p>
+<p>It is not taking cold showers to prove you&rsquo;re tough.</p>
+<p>It is not working yourself into exhaustion.</p>
+<p>It is not never having fun.</p>
+<p>It is not perfection.</p>
+<p>It is not suffering for the sake of suffering.</p>
+<p>Discipline is <strong>self-control in service of something you have decided matters</strong>.</p>
+<p>It is the ability to choose your future over your impulse.</p>
+<p>To choose the plan over the mood.</p>
+<p>To choose the long-term reward over the immediate one.</p>
+<p>To keep showing up after the novelty disappears.</p>
+<p>To do what needs to be done.</p>
+<p>Again.</p>
+<p>And again.</p>
+<p>And again.</p>
+<p>That is discipline.</p>
+<p>And the more you practice it, the less your life is controlled by whatever you happen to feel in the moment.</p>
+<p>You start controlling your actions.</p>
+<p>Your actions compound.</p>
+<p>And eventually, you get something much more valuable than the ability to do hard things.</p>
+<p><strong>You become someone who can rely on himself.</strong></p>
+
+
+        <hr style="visibility: hidden;" />
+        <ul class="pager">
+          
+          <li class="previous">
+            <a href="/posts/the-volume-game/" data-toggle="tooltip" data-placement="top" title="The Volume Game">
+              Previous<br>
+              <span>The Volume Game</span>
+            </a>
+          </li>
+          
+          
+        </ul>
+        <hr style="visibility: hidden;" />
+
+        
+        
+
+
+
+<div class="giscus" id="comments"></div>
+<script src="https://giscus.app/client.js" 
+  data-repo="Chaitanya-Shahare/blog-site-comments" 
+  data-repo-id="R_kgDOIa6SGg"
+  data-category="Announcements"
+  data-category-id="DIC_kwDOIa6SGs4CSgt4"
+  data-mapping="pathname"
+  data-strict="0" 
+  data-reactions-enabled="1" 
+  data-emit-metadata="0" 
+  data-input-position="top"
+  data-theme="light_tritanopia"
+  data-lang="en"
+  crossorigin="anonymous"
+  async>
+  </script>
+
+
+
+
+      </div>
+
+      
+      
+      
+      <div class="
+              col-lg-2 col-lg-offset-0
+              visible-lg-block
+              sidebar-container
+              catalog-container">
+        <div class="side-catalog">
+          <hr class="hidden-sm hidden-xs">
+          <h5>
+            <a class="catalog-toggle" href="#">CATALOG</a>
+          </h5>
+          <ul class="catalog-body"></ul>
+        </div>
+      </div>
+      
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              sidebar-container">
+
+        
+        
+        <section>
+  
+  
+  <hr class="hidden-sm hidden-xs">
+  
+  <h5>FEATURED TAGS</h5>
+  <div class="tags">
+    
+    <a href="/tags/backend/">Backend</a>
+    
+    <a href="/tags/bash/">Bash</a>
+    
+    <a href="/tags/bittorrent/">Bittorrent</a>
+    
+    <a href="/tags/cli/">Cli</a>
+    
+    <a href="/tags/coaching/">Coaching</a>
+    
+    <a href="/tags/consistency/">Consistency</a>
+    
+    <a href="/tags/corne/">Corne</a>
+    
+    <a href="/tags/course-correction/">Course Correction</a>
+    
+    <a href="/tags/discipline/">Discipline</a>
+    
+    <a href="/tags/distributed-systems/">Distributed-Systems</a>
+    
+    <a href="/tags/editor/">Editor</a>
+    
+    <a href="/tags/feedback/">Feedback</a>
+    
+    <a href="/tags/front-end/">Front End</a>
+    
+    <a href="/tags/git/">Git</a>
+    
+    <a href="/tags/github/">Github</a>
+    
+    <a href="/tags/gitlab/">Gitlab</a>
+    
+    <a href="/tags/goals/">Goals</a>
+    
+    <a href="/tags/gsoc/">Gsoc</a>
+    
+    <a href="/tags/habits/">Habits</a>
+    
+    <a href="/tags/homebrew/">Homebrew</a>
+    
+    <a href="/tags/html/">Html</a>
+    
+    <a href="/tags/infrastructure/">Infrastructure</a>
+    
+    <a href="/tags/iterm2/">Iterm2</a>
+    
+    <a href="/tags/jupyter/">Jupyter</a>
+    
+    <a href="/tags/keybindings/">Keybindings</a>
+    
+    <a href="/tags/keyboard-layout/">Keyboard Layout</a>
+    
+    <a href="/tags/keyboard-shortcut/">Keyboard-Shortcut</a>
+    
+    <a href="/tags/keyboard-shortcuts/">Keyboard-Shortcuts</a>
+    
+    <a href="/tags/learning/">Learning</a>
+    
+    <a href="/tags/linux/">Linux</a>
+    
+    <a href="/tags/llvm/">Llvm</a>
+    
+    <a href="/tags/mac/">Mac</a>
+    
+    <a href="/tags/macos/">Macos</a>
+    
+    <a href="/tags/markdown/">Markdown</a>
+    
+    <a href="/tags/mechanical-keyboard/">Mechanical Keyboard</a>
+    
+    <a href="/tags/mongodb/">Mongodb</a>
+    
+    <a href="/tags/music/">Music</a>
+    
+    <a href="/tags/mysql/">Mysql</a>
+    
+    <a href="/tags/neovim/">Neovim</a>
+    
+    <a href="/tags/networking/">Networking</a>
+    
+    <a href="/tags/nextjs/">Nextjs</a>
+    
+    <a href="/tags/nginx/">Nginx</a>
+    
+    <a href="/tags/node_modules/">Node_modules</a>
+    
+    <a href="/tags/nodejs/">Nodejs</a>
+    
+    <a href="/tags/nvim/">Nvim</a>
+    
+    <a href="/tags/obsidian/">Obsidian</a>
+    
+    <a href="/tags/opensource/">Opensource</a>
+    
+    <a href="/tags/p2p/">P2p</a>
+    
+    <a href="/tags/package-manager/">Package-Manager</a>
+    
+    <a href="/tags/philosophy/">Philosophy</a>
+    
+    <a href="/tags/productivity/">Productivity</a>
+    
+    <a href="/tags/python/">Python</a>
+    
+    <a href="/tags/react/">React</a>
+    
+    <a href="/tags/reactjs/">Reactjs</a>
+    
+    <a href="/tags/rebase/">Rebase</a>
+    
+    <a href="/tags/safari/">Safari</a>
+    
+    <a href="/tags/searching/">Searching</a>
+    
+    <a href="/tags/self-improvement/">Self-Improvement</a>
+    
+    <a href="/tags/shortcuts/">Shortcuts</a>
+    
+    <a href="/tags/split-keyboard/">Split Keyboard</a>
+    
+    <a href="/tags/ssh/">Ssh</a>
+    
+    <a href="/tags/systems-design/">Systems-Design</a>
+    
+    <a href="/tags/terminal/">Terminal</a>
+    
+    <a href="/tags/termux/">Termux</a>
+    
+    <a href="/tags/text-editor/">Text-Editor</a>
+    
+    <a href="/tags/tutorial/">Tutorial</a>
+    
+    <a href="/tags/ubuntu/">Ubuntu</a>
+    
+    <a href="/tags/utility/">Utility</a>
+    
+    <a href="/tags/vim/">Vim</a>
+    
+    <a href="/tags/vimwiki/">Vimwiki</a>
+    
+    <a href="/tags/virtualenv/">Virtualenv</a>
+    
+    <a href="/tags/vscode/">Vscode</a>
+    
+    <a href="/tags/web-development/">Web Development</a>
+    
+    <a href="/tags/workflow/">Workflow</a>
+    
+    <a href="/tags/youtube/">Youtube</a>
+    
+    <a href="/tags/zsh/">Zsh</a>
+    
+  </div>
+</section>
+
+        
+        
+
+      </div>
+    </div>
+  </div>
+</article>
+
+
+
+  
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        
+        <ul class="list-inline text-center">
+
+<li>
+  <a href="https://github.com/Chaitanya-Shahare" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-github fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li>
+
+<li>
+  <a href="https://linkedin.com/in/cs03/" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li>
+
+<li>
+  <a href="https://twitter.com/ChaiitanyaS" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-twitter fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li>
+
+<li>
+  <a href="https://www.instagram.com/chaitanya_shahare_" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-instagram fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li></ul>
+
+        <p class="copyright text-muted">
+          2025 | Chaitanya Shahare  
+          <br>
+          Powered by <a href="https://gohugo.io">Hugo</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src=/js/jquery.min.js></script>
+<script src=/js/bootstrap.min.js crossorigin="anonymous"></script>
+
+
+
+<script src="/js/hux-blog.min.c4ea77041cd3edbfc8b2622cd887a9a5d8760a4162d14489e36d2a3fa4c90172.js"></script>
+
+
+<script src=/js/simple-jekyll-search.min.js></script>
+
+
+<script src="/js/search.min.53bce5da475b4d362500e5ce5dddfa22e20e1b9018777411d2020b4b839c9310.js"></script>
+
+
+
+
+
+
+<script type="text/javascript">
+  function generateCatalog(selector) {
+    _containerSelector = 'div.post-container'
+    
+    var P = $(_containerSelector), a, n, t, l, i, c;
+    a = P.find('h1,h2,h3,h4');
+    
+    $(selector).html('')
+    
+    a.each(function () {
+      n = $(this).prop('tagName').toLowerCase();
+      i = "#" + $(this).prop('id');
+      t = $(this).text();
+      c = $('<a href="' + i + '" rel="nofollow">' + t + '</a>');
+      l = $('<li class="' + n + '_nav"></li>').append(c);
+      $(selector).append(l);
+    });
+    return true;
+  }
+
+  generateCatalog(".catalog-body");
+
+  
+  $(".catalog-toggle").click((function (e) {
+    e.preventDefault();
+    $('.side-catalog').toggleClass("fold")
+  }))
+</script>
+
+
+<script type="text/javascript" src='/js/jquery.nav.min.ade6bde8f9fcc6a4b40852cb892e9f5912340ab8fe1305149d917fdd16fffd8d.js'></script>
+<script>
+   $(document).ready( function () {
+    $('.catalog-body').onePageNav({
+      currentClass: "active",
+      changeHash: !1,
+      easing: "swing",
+      filter: "",
+      scrollSpeed: 700,
+      scrollOffset: 0,
+      scrollThreshold: .2,
+      begin: null,
+      end: null,
+      scrollChange: null,
+      padding: 80
+    });
+  });
+</script>
+
+
+
+
+
+
+
+<script src="/zoomjs/zoom.min.js"></script>
+
+</body>
+
+</html>

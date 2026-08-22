@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  
+    
+  <title>Building a Reverse Proxy from Scratch | Chaitanya&#39;s blog</title>
+  <meta name="author" content="Chaitanya Shahare">
+  <meta name="description" content="I copy-pasted nginx configs for two years without knowing what nginx was doing. So I built a tiny reverse proxy in Node.js. It took an afternoon. Now nginx makes complete sense.">
+  <meta name="keywords" content="blog,developer,personal">
+
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="http://localhost:1313/images/posts/reverse-proxy-from-scratch/proxy-flow.svg">
+  <meta name="twitter:title" content="Building a Reverse Proxy from Scratch">
+  <meta name="twitter:description" content="I copy-pasted nginx configs for two years without knowing what nginx was doing. So I built a tiny reverse proxy in Node.js. It took an afternoon. Now nginx makes complete sense.">
+      <meta name="twitter:site" content="@ChaiitanyaS">
+
+  <meta property="og:url" content="http://localhost:1313/posts/reverse-proxy-from-scratch/">
+  <meta property="og:site_name" content="Chaitanya&#39;s blog">
+  <meta property="og:title" content="Building a Reverse Proxy from Scratch">
+  <meta property="og:description" content="I copy-pasted nginx configs for two years without knowing what nginx was doing. So I built a tiny reverse proxy in Node.js. It took an afternoon. Now nginx makes complete sense.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-06-16T18:30:00+05:30">
+    <meta property="article:modified_time" content="2026-06-16T18:30:00+05:30">
+    <meta property="article:tag" content="Nodejs">
+    <meta property="article:tag" content="Networking">
+    <meta property="article:tag" content="Infrastructure">
+    <meta property="article:tag" content="Nginx">
+    <meta property="article:tag" content="Backend">
+    <meta property="article:tag" content="Tutorial">
+    <meta property="og:image" content="http://localhost:1313/images/posts/reverse-proxy-from-scratch/proxy-flow.svg">
+
+  <link rel="stylesheet" href="/css/bootstrap.min.css"  crossorigin="anonymous">
+  
+  <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.1/css/all.min.css" rel="stylesheet" type="text/css">
+
+  <link rel="stylesheet" href="/sass/main.css">
+
+  <link rel="stylesheet" href="/zoomjs/zoom.min.css">
+
+  <script src=/js/lazysizes.min.js></script>
+
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  
+
+</head>
+
+
+
+<body ontouchstart="">
+  
+  
+  <nav class="navbar navbar-default navbar-custom navbar-fixed-top ">
+  <div class="container-fluid">
+    
+    <div class="navbar-header page-scroll">
+      <button type="button" class="navbar-toggle">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="http://localhost:1313/">Chaitanya&#39;s blog</a>
+    </div>
+    
+    <div id="huxblog_navbar">
+      <div class="navbar-collapse">
+        <ul class="nav navbar-nav navbar-right">
+          
+          <li><a href="/" title="Home">Home</a></li>
+          
+          <li><a href="/archive/" title="Archive">Archive</a></li>
+          
+          <li><a href="/series/gsoc/" title="GSoC">GSoC</a></li>
+          
+          <li><a href="/about/" title="About">About</a></li>
+          
+
+          <li class="search-icon">
+            <a href="javascript:void(0)">
+              <i class="fa fa-search"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+  </div>
+  
+</nav>
+<script>
+  
+  
+  
+  var $body = document.body;
+  var $toggle = document.querySelector(".navbar-toggle");
+  var $navbar = document.querySelector("#huxblog_navbar");
+  var $collapse = document.querySelector(".navbar-collapse");
+
+  var __HuxNav__ = {
+    close: function () {
+      $navbar.className = " ";
+      
+      setTimeout(function () {
+        
+        if ($navbar.className.indexOf("in") < 0) {
+          $collapse.style.height = "0px";
+        }
+      }, 400);
+    },
+    open: function () {
+      $collapse.style.height = "auto";
+      $navbar.className += " in";
+    },
+  };
+
+  
+  $toggle.addEventListener("click", function (e) {
+    if ($navbar.className.indexOf("in") > 0) {
+      __HuxNav__.close();
+    } else {
+      __HuxNav__.open();
+    }
+  });
+
+  
+
+  document.addEventListener("click", function (e) {
+    if (e.target == $toggle) return;
+    if (e.target.className == "icon-bar") return;
+    __HuxNav__.close();
+  });
+</script>
+  
+<div class="search-page">
+  <div class="search-icon-close-container">
+    <span class="search-icon-close">
+      <i class="fa fa-chevron-down"></i>
+    </span>
+  </div>
+  <div class="search-main container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <form></form>
+        <input type="text" id="search-input" placeholder="$ grep...">
+        </form>
+        <div id="search-results" class="mini-post-list"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+  
+
+
+<style type="text/css">
+  header.intro-header {
+    position: relative;
+    background-image: url('/black-background.jpg');
+  }
+</style>
+
+<header class="intro-header ">
+
+  <div class="header-mask"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <div class="post-heading">
+          <div class="tags">
+            
+            <a class="tag" href="/tags/nodejs/" title="Nodejs">Nodejs</a>
+            
+            <a class="tag" href="/tags/networking/" title="Networking">Networking</a>
+            
+            <a class="tag" href="/tags/infrastructure/" title="Infrastructure">Infrastructure</a>
+            
+            <a class="tag" href="/tags/nginx/" title="Nginx">Nginx</a>
+            
+            <a class="tag" href="/tags/backend/" title="Backend">Backend</a>
+            
+            <a class="tag" href="/tags/tutorial/" title="Tutorial">Tutorial</a>
+            
+          </div>
+          <h1>Building a Reverse Proxy from Scratch</h1>
+          <h2 class="subheading"></h2>
+          <span class="meta">
+            Posted by  Chaitanya Shahare 
+            on Tue, Jun 16, 2026
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+  
+
+
+<article>
+  <div class="container">
+    <div class="row">
+
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              post-container">
+        <p>For two years I copy-pasted nginx configs without actually knowing what nginx was doing. <code>proxy_pass http://localhost:3000</code> — sure, it works, ship it. But every time something broke in prod, I was guessing. I had no mental model of what happened between a client request arriving and my Express app receiving it.</p>
+<p>So I spent an afternoon building a tiny reverse proxy in Node.js. About 40 lines. And now nginx config files make complete sense to me.</p>
+<p>Here&rsquo;s what I built and what broke my brain along the way.</p>
+<hr>
+<h2 id="forward-proxy-vs-reverse-proxy-one-paragraph-i-promise">Forward Proxy vs. Reverse Proxy (One Paragraph, I Promise)<a class="anchorjs-link" href="#forward-proxy-vs-reverse-proxy-one-paragraph-i-promise"></a></h2><p>A <strong>forward proxy</strong> sits in front of clients. You configure your browser to route through it. It hides who you are.</p>
+<p>A <strong>reverse proxy</strong> sits in front of servers. Clients don&rsquo;t know it exists. Think of it like a hotel front desk: guests ask for things, the desk routes requests to housekeeping, engineering, room service — guests never interact with any of them directly.</p>
+<p><figure>
+  <a class="paragraph-image">
+    <img data-src="/images/posts/reverse-proxy-from-scratch/proxy-flow.svg" data-action="zoom" alt="Reverse proxy flow diagram — client to proxy to upstream servers"  class="lazyload">
+  </a>
+  
+</figure></p>
+<p>When nginx sits between your users and your Node app, it&rsquo;s the front desk. Clients talk to nginx on 443. nginx forwards to your app on 3000. Your app doesn&rsquo;t touch TLS, rate limiting, or load balancing. That&rsquo;s nginx&rsquo;s problem.</p>
+<hr>
+<h2 id="the-core-mechanism">The Core Mechanism<a class="anchorjs-link" href="#the-core-mechanism"></a></h2><p>Three things happen on every request:</p>
+<ol>
+<li>Client connects to the proxy</li>
+<li>Proxy opens a <em>new</em> connection to the upstream and forwards the request</li>
+<li>Upstream&rsquo;s response streams back through the proxy to the client</li>
+</ol>
+<p>That&rsquo;s it. The proxy is a pipe with some intelligence bolted on. Let&rsquo;s build the pipe first.</p>
+<hr>
+<h2 id="step-1-the-skeleton">Step 1: The Skeleton<a class="anchorjs-link" href="#step-1-the-skeleton"></a></h2><p>Node&rsquo;s built-in <code>http</code> module is all you need.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#ff79c6">const</span> http <span style="color:#ff79c6">=</span> require(<span style="color:#f1fa8c">&#39;http&#39;</span>);
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#ff79c6">const</span> UPSTREAM <span style="color:#ff79c6">=</span> { host<span style="color:#ff79c6">:</span> <span style="color:#f1fa8c">&#39;localhost&#39;</span>, port<span style="color:#ff79c6">:</span> <span style="color:#bd93f9">3000</span> };
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#ff79c6">const</span> proxy <span style="color:#ff79c6">=</span> http.createServer((clientReq, clientRes) =&gt; {
+</span></span><span style="display:flex;"><span>  <span style="color:#ff79c6">const</span> options <span style="color:#ff79c6">=</span> {
+</span></span><span style="display:flex;"><span>    host<span style="color:#ff79c6">:</span> UPSTREAM.host,
+</span></span><span style="display:flex;"><span>    port<span style="color:#ff79c6">:</span> UPSTREAM.port,
+</span></span><span style="display:flex;"><span>    path<span style="color:#ff79c6">:</span> clientReq.url,
+</span></span><span style="display:flex;"><span>    method<span style="color:#ff79c6">:</span> clientReq.method,
+</span></span><span style="display:flex;"><span>    headers<span style="color:#ff79c6">:</span> clientReq.headers,
+</span></span><span style="display:flex;"><span>  };
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>  <span style="color:#ff79c6">const</span> upstreamReq <span style="color:#ff79c6">=</span> http.request(options, (upstreamRes) =&gt; {
+</span></span><span style="display:flex;"><span>    clientRes.writeHead(upstreamRes.statusCode, upstreamRes.headers);
+</span></span><span style="display:flex;"><span>    upstreamRes.pipe(clientRes);
+</span></span><span style="display:flex;"><span>  });
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>  clientReq.pipe(upstreamReq);
+</span></span><span style="display:flex;"><span>});
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>proxy.listen(<span style="color:#bd93f9">8080</span>, () =&gt; console.log(<span style="color:#f1fa8c">&#39;Proxy on :8080&#39;</span>));
+</span></span></code></pre></div><p>Point your upstream at any HTTP server on port 3000, hit <code>localhost:8080</code>, and you&rsquo;ll get the response. Works immediately.</p>
+<p>But there are two bugs hiding in here.</p>
+<hr>
+<h2 id="step-2-fix-the-headers">Step 2: Fix the Headers<a class="anchorjs-link" href="#step-2-fix-the-headers"></a></h2><p>The upstream server receives a <code>Host</code> header that says <code>localhost:8080</code> — the proxy&rsquo;s address. Most servers use <code>Host</code> for routing (virtual hosting especially). You need to rewrite it.</p>
+<p>You also lose the client&rsquo;s real IP. When your app logs requests or runs rate limiting, it sees the proxy&rsquo;s address, not the actual caller. <code>X-Forwarded-For</code> carries the real IP forward.</p>
+<p><figure>
+  <a class="paragraph-image">
+    <img data-src="/images/posts/reverse-proxy-from-scratch/header-rewriting.svg" data-action="zoom" alt="Header rewriting diagram showing which headers change"  class="lazyload">
+  </a>
+  
+</figure></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#ff79c6">const</span> options <span style="color:#ff79c6">=</span> {
+</span></span><span style="display:flex;"><span>  host<span style="color:#ff79c6">:</span> UPSTREAM.host,
+</span></span><span style="display:flex;"><span>  port<span style="color:#ff79c6">:</span> UPSTREAM.port,
+</span></span><span style="display:flex;"><span>  path<span style="color:#ff79c6">:</span> clientReq.url,
+</span></span><span style="display:flex;"><span>  method<span style="color:#ff79c6">:</span> clientReq.method,
+</span></span><span style="display:flex;"><span>  headers<span style="color:#ff79c6">:</span> {
+</span></span><span style="display:flex;"><span>    ...clientReq.headers,
+</span></span><span style="display:flex;"><span>    host<span style="color:#ff79c6">:</span> <span style="color:#f1fa8c">`</span><span style="color:#f1fa8c">${</span>UPSTREAM.host<span style="color:#f1fa8c">}</span><span style="color:#f1fa8c">:</span><span style="color:#f1fa8c">${</span>UPSTREAM.port<span style="color:#f1fa8c">}</span><span style="color:#f1fa8c">`</span>,
+</span></span><span style="display:flex;"><span>    <span style="color:#f1fa8c">&#39;x-forwarded-for&#39;</span><span style="color:#ff79c6">:</span> clientReq.socket.remoteAddress,
+</span></span><span style="display:flex;"><span>  },
+</span></span><span style="display:flex;"><span>};
+</span></span></code></pre></div><p>Every time you write <code>proxy_set_header X-Real-IP $remote_addr</code> in an nginx config, this is what you&rsquo;re doing. Two lines. That&rsquo;s it.</p>
+<hr>
+<h2 id="step-3-handle-failures">Step 3: Handle Failures<a class="anchorjs-link" href="#step-3-handle-failures"></a></h2><p>If the upstream is down, the proxy just hangs. Bad. Add a timeout and proper error handling:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-js" data-lang="js"><span style="display:flex;"><span>upstreamReq.setTimeout(<span style="color:#bd93f9">5000</span>, () =&gt; {
+</span></span><span style="display:flex;"><span>  upstreamReq.destroy();
+</span></span><span style="display:flex;"><span>  clientRes.writeHead(<span style="color:#bd93f9">504</span>);
+</span></span><span style="display:flex;"><span>  clientRes.end(<span style="color:#f1fa8c">&#39;Gateway Timeout&#39;</span>);
+</span></span><span style="display:flex;"><span>});
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>upstreamReq.on(<span style="color:#f1fa8c">&#39;error&#39;</span>, () =&gt; {
+</span></span><span style="display:flex;"><span>  <span style="color:#ff79c6">if</span> (<span style="color:#ff79c6">!</span>clientRes.headersSent) {
+</span></span><span style="display:flex;"><span>    clientRes.writeHead(<span style="color:#bd93f9">502</span>);
+</span></span><span style="display:flex;"><span>    clientRes.end(<span style="color:#f1fa8c">&#39;Bad Gateway&#39;</span>);
+</span></span><span style="display:flex;"><span>  }
+</span></span><span style="display:flex;"><span>});
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>clientReq.on(<span style="color:#f1fa8c">&#39;error&#39;</span>, () =&gt; upstreamReq.destroy());
+</span></span></code></pre></div><p>502 Bad Gateway. 504 Gateway Timeout. You&rsquo;ve seen those errors your whole career. Now you know exactly what produces them — the proxy couldn&rsquo;t reach upstream, or upstream took too long to respond.</p>
+<hr>
+<h2 id="what-actually-clicked-when-i-built-this">What Actually Clicked When I Built This<a class="anchorjs-link" href="#what-actually-clicked-when-i-built-this"></a></h2><p><strong>Streaming is the whole point.</strong> <code>upstreamRes.pipe(clientRes)</code> doesn&rsquo;t buffer anything. Chunks flow through as they arrive. This is why nginx can proxy a 2GB file download without loading it into RAM. When you do <code>res.end(body)</code> instead, you&rsquo;re breaking this for large responses.</p>
+<p><strong>Headers make two round trips.</strong> Request headers travel client → proxy → upstream. Response headers go upstream → proxy → client. The proxy can read and modify both directions on every request. This is how auth middleware, request tracing, and rate limiting work at the infra layer — not in your app code.</p>
+<p><strong>Two independent TCP connections.</strong> Client-to-proxy is one connection. Proxy-to-upstream is a completely separate one. The proxy can pool upstream connections (keep-alive) and reuse them across multiple client requests. That&rsquo;s a big reason proxies improve throughput under load.</p>
+<p><strong>Forget Host rewriting once, debug for an hour.</strong> Virtual hosting — one server, multiple domains — relies entirely on the <code>Host</code> header. If you proxy without rewriting it, requests land on the wrong virtual host and you&rsquo;ll spend forever staring at a 404 wondering why your logs show the right path.</p>
+<hr>
+<h2 id="where-to-take-it-next">Where to Take It Next<a class="anchorjs-link" href="#where-to-take-it-next"></a></h2><p>The toy above is ~40 lines. Production proxies like nginx, Caddy, and Traefik add:</p>
+<p><strong>Load balancing</strong> — pick which upstream to forward to (round-robin, least-connections, random). In the toy, this is just smarter logic for choosing <code>UPSTREAM</code>.</p>
+<p><strong>Health checks</strong> — stop routing to upstreams that don&rsquo;t respond to <code>GET /health</code>. Poll on an interval, pull them from rotation when they fail.</p>
+<p><strong>TLS termination</strong> — wrap your proxy in <code>https.createServer</code> with a cert, forward plain HTTP to upstream. This is what &ldquo;terminate TLS at the edge&rdquo; means.</p>
+<p><strong>Connection pooling</strong> — keep upstream TCP connections alive and reuse them instead of re-opening per request. Big throughput win under load.</p>
+<p><strong>Circuit breaking</strong> — if an upstream fails repeatedly in a window, stop sending traffic to it entirely for a cooldown period.</p>
+<p>Each one of these is a standalone mechanism you can layer onto this skeleton. Once you&rsquo;ve built the toy, reading nginx&rsquo;s config docs or Caddy&rsquo;s reverse proxy middleware stops feeling like black magic and starts feeling like options.</p>
+<hr>
+<p>Every tool you stop treating as magic becomes a tool you can actually trust.</p>
+
+
+        <hr style="visibility: hidden;" />
+        <ul class="pager">
+          
+          <li class="previous">
+            <a href="/posts/bittorrent-choke-algorithm/" data-toggle="tooltip" data-placement="top" title="How BitTorrent&#39;s Choke Algorithm Works (And What I Learned Building Bad Peer)">
+              Previous<br>
+              <span>How BitTorrent&#39;s Choke Algorithm Works (And What I Learned Building Bad Peer)</span>
+            </a>
+          </li>
+          
+          
+          <li class="next">
+            <a href="/posts/the-volume-game/" data-toggle="tooltip" data-placement="top" title="The Volume Game">
+              Next<br>
+              <span>The Volume Game</span>
+            </a>
+          </li>
+          
+        </ul>
+        <hr style="visibility: hidden;" />
+
+        
+        
+
+
+
+<div class="giscus" id="comments"></div>
+<script src="https://giscus.app/client.js" 
+  data-repo="Chaitanya-Shahare/blog-site-comments" 
+  data-repo-id="R_kgDOIa6SGg"
+  data-category="Announcements"
+  data-category-id="DIC_kwDOIa6SGs4CSgt4"
+  data-mapping="pathname"
+  data-strict="0" 
+  data-reactions-enabled="1" 
+  data-emit-metadata="0" 
+  data-input-position="top"
+  data-theme="light_tritanopia"
+  data-lang="en"
+  crossorigin="anonymous"
+  async>
+  </script>
+
+
+
+
+      </div>
+
+      
+      
+      
+      <div class="
+              col-lg-2 col-lg-offset-0
+              visible-lg-block
+              sidebar-container
+              catalog-container">
+        <div class="side-catalog">
+          <hr class="hidden-sm hidden-xs">
+          <h5>
+            <a class="catalog-toggle" href="#">CATALOG</a>
+          </h5>
+          <ul class="catalog-body"></ul>
+        </div>
+      </div>
+      
+      
+      <div class="
+              col-lg-8 col-lg-offset-2
+              col-md-10 col-md-offset-1
+              sidebar-container">
+
+        
+        
+        <section>
+  
+  
+  <hr class="hidden-sm hidden-xs">
+  
+  <h5>FEATURED TAGS</h5>
+  <div class="tags">
+    
+    <a href="/tags/backend/">Backend</a>
+    
+    <a href="/tags/bash/">Bash</a>
+    
+    <a href="/tags/bittorrent/">Bittorrent</a>
+    
+    <a href="/tags/cli/">Cli</a>
+    
+    <a href="/tags/coaching/">Coaching</a>
+    
+    <a href="/tags/consistency/">Consistency</a>
+    
+    <a href="/tags/corne/">Corne</a>
+    
+    <a href="/tags/course-correction/">Course Correction</a>
+    
+    <a href="/tags/distributed-systems/">Distributed-Systems</a>
+    
+    <a href="/tags/editor/">Editor</a>
+    
+    <a href="/tags/feedback/">Feedback</a>
+    
+    <a href="/tags/front-end/">Front End</a>
+    
+    <a href="/tags/git/">Git</a>
+    
+    <a href="/tags/github/">Github</a>
+    
+    <a href="/tags/gitlab/">Gitlab</a>
+    
+    <a href="/tags/goals/">Goals</a>
+    
+    <a href="/tags/gsoc/">Gsoc</a>
+    
+    <a href="/tags/habits/">Habits</a>
+    
+    <a href="/tags/homebrew/">Homebrew</a>
+    
+    <a href="/tags/html/">Html</a>
+    
+    <a href="/tags/infrastructure/">Infrastructure</a>
+    
+    <a href="/tags/iterm2/">Iterm2</a>
+    
+    <a href="/tags/jupyter/">Jupyter</a>
+    
+    <a href="/tags/keybindings/">Keybindings</a>
+    
+    <a href="/tags/keyboard-layout/">Keyboard Layout</a>
+    
+    <a href="/tags/keyboard-shortcut/">Keyboard-Shortcut</a>
+    
+    <a href="/tags/keyboard-shortcuts/">Keyboard-Shortcuts</a>
+    
+    <a href="/tags/learning/">Learning</a>
+    
+    <a href="/tags/linux/">Linux</a>
+    
+    <a href="/tags/llvm/">Llvm</a>
+    
+    <a href="/tags/mac/">Mac</a>
+    
+    <a href="/tags/macos/">Macos</a>
+    
+    <a href="/tags/markdown/">Markdown</a>
+    
+    <a href="/tags/mechanical-keyboard/">Mechanical Keyboard</a>
+    
+    <a href="/tags/mongodb/">Mongodb</a>
+    
+    <a href="/tags/music/">Music</a>
+    
+    <a href="/tags/mysql/">Mysql</a>
+    
+    <a href="/tags/neovim/">Neovim</a>
+    
+    <a href="/tags/networking/">Networking</a>
+    
+    <a href="/tags/nextjs/">Nextjs</a>
+    
+    <a href="/tags/nginx/">Nginx</a>
+    
+    <a href="/tags/node_modules/">Node_modules</a>
+    
+    <a href="/tags/nodejs/">Nodejs</a>
+    
+    <a href="/tags/nvim/">Nvim</a>
+    
+    <a href="/tags/obsidian/">Obsidian</a>
+    
+    <a href="/tags/opensource/">Opensource</a>
+    
+    <a href="/tags/p2p/">P2p</a>
+    
+    <a href="/tags/package-manager/">Package-Manager</a>
+    
+    <a href="/tags/philosophy/">Philosophy</a>
+    
+    <a href="/tags/productivity/">Productivity</a>
+    
+    <a href="/tags/python/">Python</a>
+    
+    <a href="/tags/react/">React</a>
+    
+    <a href="/tags/reactjs/">Reactjs</a>
+    
+    <a href="/tags/rebase/">Rebase</a>
+    
+    <a href="/tags/safari/">Safari</a>
+    
+    <a href="/tags/searching/">Searching</a>
+    
+    <a href="/tags/self-improvement/">Self-Improvement</a>
+    
+    <a href="/tags/shortcuts/">Shortcuts</a>
+    
+    <a href="/tags/split-keyboard/">Split Keyboard</a>
+    
+    <a href="/tags/ssh/">Ssh</a>
+    
+    <a href="/tags/systems-design/">Systems-Design</a>
+    
+    <a href="/tags/terminal/">Terminal</a>
+    
+    <a href="/tags/termux/">Termux</a>
+    
+    <a href="/tags/text-editor/">Text-Editor</a>
+    
+    <a href="/tags/tutorial/">Tutorial</a>
+    
+    <a href="/tags/ubuntu/">Ubuntu</a>
+    
+    <a href="/tags/utility/">Utility</a>
+    
+    <a href="/tags/vim/">Vim</a>
+    
+    <a href="/tags/vimwiki/">Vimwiki</a>
+    
+    <a href="/tags/virtualenv/">Virtualenv</a>
+    
+    <a href="/tags/vscode/">Vscode</a>
+    
+    <a href="/tags/web-development/">Web Development</a>
+    
+    <a href="/tags/workflow/">Workflow</a>
+    
+    <a href="/tags/youtube/">Youtube</a>
+    
+    <a href="/tags/zsh/">Zsh</a>
+    
+  </div>
+</section>
+
+        
+        
+
+      </div>
+    </div>
+  </div>
+</article>
+
+
+
+  
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        
+        <ul class="list-inline text-center">
+
+<li>
+  <a href="https://github.com/Chaitanya-Shahare" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-github fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li>
+
+<li>
+  <a href="https://linkedin.com/in/cs03/" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li>
+
+<li>
+  <a href="https://twitter.com/ChaiitanyaS" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-twitter fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li>
+
+<li>
+  <a href="https://www.instagram.com/chaitanya_shahare_" target="_blank">
+    <span class="fa-stack fa-lg">
+      <i class="fa fa-circle fa-stack-2x"></i>
+      <i class="fab fa-instagram fa-stack-1x fa-inverse"></i>
+    </span>
+  </a>
+</li></ul>
+
+        <p class="copyright text-muted">
+          2025 | Chaitanya Shahare  
+          <br>
+          Powered by <a href="https://gohugo.io">Hugo</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src=/js/jquery.min.js></script>
+<script src=/js/bootstrap.min.js crossorigin="anonymous"></script>
+
+
+
+<script src="/js/hux-blog.min.c4ea77041cd3edbfc8b2622cd887a9a5d8760a4162d14489e36d2a3fa4c90172.js"></script>
+
+
+<script src=/js/simple-jekyll-search.min.js></script>
+
+
+<script src="/js/search.min.53bce5da475b4d362500e5ce5dddfa22e20e1b9018777411d2020b4b839c9310.js"></script>
+
+
+
+
+
+
+<script type="text/javascript">
+  function generateCatalog(selector) {
+    _containerSelector = 'div.post-container'
+    
+    var P = $(_containerSelector), a, n, t, l, i, c;
+    a = P.find('h1,h2,h3,h4');
+    
+    $(selector).html('')
+    
+    a.each(function () {
+      n = $(this).prop('tagName').toLowerCase();
+      i = "#" + $(this).prop('id');
+      t = $(this).text();
+      c = $('<a href="' + i + '" rel="nofollow">' + t + '</a>');
+      l = $('<li class="' + n + '_nav"></li>').append(c);
+      $(selector).append(l);
+    });
+    return true;
+  }
+
+  generateCatalog(".catalog-body");
+
+  
+  $(".catalog-toggle").click((function (e) {
+    e.preventDefault();
+    $('.side-catalog').toggleClass("fold")
+  }))
+</script>
+
+
+<script type="text/javascript" src='/js/jquery.nav.min.ade6bde8f9fcc6a4b40852cb892e9f5912340ab8fe1305149d917fdd16fffd8d.js'></script>
+<script>
+   $(document).ready( function () {
+    $('.catalog-body').onePageNav({
+      currentClass: "active",
+      changeHash: !1,
+      easing: "swing",
+      filter: "",
+      scrollSpeed: 700,
+      scrollOffset: 0,
+      scrollThreshold: .2,
+      begin: null,
+      end: null,
+      scrollChange: null,
+      padding: 80
+    });
+  });
+</script>
+
+
+
+
+
+
+
+<script src="/zoomjs/zoom.min.js"></script>
+
+</body>
+
+</html>
