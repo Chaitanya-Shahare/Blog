@@ -6,7 +6,7 @@ draft: false
 subtitle: ""
 header_img: "https://substackcdn.com/image/fetch/$s_!Fs_i!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76adcfcb-0228-4ef8-aa0f-486596691bfb_1000x849.webp"
 images:
-- default_opengraph.png
+- https://substackcdn.com/image/fetch/$s_!Fs_i!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76adcfcb-0228-4ef8-aa0f-486596691bfb_1000x849.webp
 toc: true
 tags: ['discipline']
 categories: []
