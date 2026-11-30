@@ -1,0 +1,4 @@
+python-substack==0.1.20
+markdown-it-py==3.0.0
+PyYAML==6.0.2
+Pillow==11.0.0
