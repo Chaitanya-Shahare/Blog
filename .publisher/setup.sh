@@ -5,12 +5,12 @@ set -euo pipefail
 REPO=Chaitanya-Shahare/blog
 OB="npx -y obsidian-headless@0.0.14"
 
-echo "== 1/3 Obsidian login (handles 2FA) =="
+echo "== 1/2 Obsidian login (handles 2FA) =="
 $OB login
 gh secret set OBSIDIAN_AUTH_TOKEN -R "$REPO" < "$HOME/.obsidian-headless/auth_token"
 
 echo
-echo "== 2/3 Pick your vault =="
+echo "== 2/2 Pick your vault =="
 $OB sync-list-remote
 read -r -p "Vault name exactly as shown above: " VAULT
 gh variable set OBSIDIAN_VAULT -R "$REPO" --body "$VAULT"
@@ -21,12 +21,6 @@ if [[ "$E2E" =~ ^[Yy] ]]; then
 fi
 
 echo
-echo "== 3/3 Substack cookie =="
-echo "In Chrome: open https://substack.com (logged in) -> Cmd+Option+I -> Application tab"
-echo "-> Cookies -> https://substack.com -> row 'substack.sid' -> copy the Value."
-read -r -s -p "Paste substack.sid value: " SID; echo
-gh secret set SUBSTACK_COOKIE -R "$REPO" --body "substack.sid=$SID"
-
-echo
 gh workflow run publish.yml -R "$REPO" -f dry_run=true
-echo "Done. A dry run started (changes nothing). Hourly publishing is now live."
+echo "Done. A dry run started (changes nothing). Hourly blog publishing is now live."
+echo "For Substack, run: bash .publisher/mac/install.sh"

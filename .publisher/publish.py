@@ -44,6 +44,9 @@ SUBSTACK_URL = os.environ.get("SUBSTACK_URL", "https://chaitanyashahare.substack
 SKIP_TOP = {"templates"}
 IMG_EXT = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
 MAX_W = 1600
+# GitHub runs "blog" (Substack blocks GitHub IPs); the Mac runs "substack".
+TARGETS = {t.strip() for t in os.environ.get("PUBLISH_TARGETS", "blog,substack").split(",") if t.strip()}
+ERR_KEY = "publish_error" if len(TARGETS) != 1 else f"{next(iter(TARGETS))}_error"
 
 FM_RE = re.compile(r"\A---\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|\Z)", re.S)
 
@@ -106,7 +109,7 @@ class Vault:
         self.root = root
         self.by_name = {}
         for p in root.rglob("*"):
-            if p.is_file() and p.suffix.lower() in IMG_EXT and ".trash" not in p.parts:
+            if p.suffix.lower() in IMG_EXT and ".trash" not in p.parts and ".git" not in p.parts and p.is_file():
                 self.by_name.setdefault(p.name.lower(), p)
 
     def notes(self):
@@ -347,7 +350,7 @@ class Substack:
             self.api = Api(cookies_string=cookie, publication_url=SUBSTACK_URL)
             self.user_id = self.api.get_user_id()
         except Exception as e:
-            raise RuntimeError(f"Substack login failed, the cookie probably expired ({e})")
+            raise RuntimeError(f"Substack login failed: cookie expired or request blocked ({str(e)[:120]})")
 
     def upload(self, src):
         if isinstance(src, str):
@@ -553,7 +556,7 @@ def main():
 
     substack = None
     substack_err = None
-    if DRY:  # check the Substack login even when nothing is flagged
+    if DRY and "substack" in TARGETS:  # check the Substack login even when nothing is flagged
         try:
             substack = Substack()
             log(f"substack login ok")
@@ -567,7 +570,8 @@ def main():
         if not parsed:
             continue
         fm, body = parsed
-        want_blog, want_sub = truthy(fm.get("blog")), truthy(fm.get("substack"))
+        want_blog = truthy(fm.get("blog")) and "blog" in TARGETS
+        want_sub = truthy(fm.get("substack")) and "substack" in TARGETS
         if not (want_blog or want_sub):
             continue
         rel = str(path.relative_to(VAULT))
@@ -623,9 +627,9 @@ def main():
                         if substack is None and substack_err is None:
                             substack_err = str(e)
                             errors.append(f"substack: {e}")
-        updates["publish_error"] = "; ".join(errors)[:300] if errors else None
+        updates[ERR_KEY] = "; ".join(errors)[:300] if errors else None
         if errors:
-            log(f"- note {hashlib.sha1(rel.encode()).hexdigest()[:6]}: ERROR {updates['publish_error']}")
+            log(f"- note {hashlib.sha1(rel.encode()).hexdigest()[:6]}: ERROR {updates[ERR_KEY]}")
         if set_fm(path, updates):
             changed_notes.append(rel)
 

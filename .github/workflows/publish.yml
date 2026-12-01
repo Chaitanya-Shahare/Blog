@@ -28,7 +28,7 @@ jobs:
       OBSIDIAN_AUTH_TOKEN: ${{ secrets.OBSIDIAN_AUTH_TOKEN }}
       OBSIDIAN_VAULT: ${{ vars.OBSIDIAN_VAULT }}
       OBSIDIAN_VAULT_PASSWORD: ${{ secrets.OBSIDIAN_VAULT_PASSWORD }}
-      SUBSTACK_COOKIE: ${{ secrets.SUBSTACK_COOKIE }}
+      PUBLISH_TARGETS: blog # Substack runs on the Mac (.publisher/mac)
       VAULT_DIR: /home/runner/vault
       DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
       CHANGED_NOTES: /home/runner/changed-notes.txt
