@@ -553,6 +553,13 @@ def main():
 
     substack = None
     substack_err = None
+    if DRY:  # check the Substack login even when nothing is flagged
+        try:
+            substack = Substack()
+            log(f"substack login ok")
+        except Exception as e:
+            substack_err = str(e)
+            log(f"substack login FAILED: {e}")
     changed_notes, blog_changed = [], False
 
     for path in vault.notes():
