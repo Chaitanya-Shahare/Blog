@@ -32,6 +32,8 @@ jobs:
       VAULT_DIR: /home/runner/vault
       DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
       CHANGED_NOTES: /home/runner/changed-notes.txt
+      VAULT_CACHE_KEY: ${{ secrets.VAULT_CACHE_KEY }}
+      ENC: /home/runner/vault.tar.enc
     steps:
       - name: Check setup
         id: setup
@@ -66,7 +68,27 @@ jobs:
           git config user.name "vault-publisher"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+      # The vault is cached ENCRYPTED: Actions caches on a public repo are readable by fork PRs,
+      # but without the VAULT_CACHE_KEY secret the file is useless. Cuts the pull from ~10 min to seconds.
+      - name: Restore encrypted vault cache
+        if: steps.setup.outputs.ready == 'true' && env.VAULT_CACHE_KEY != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: /home/runner/vault.tar.enc
+          key: vault-enc-${{ github.run_id }}
+          restore-keys: vault-enc-
+
+      - name: Decrypt vault cache
+        if: steps.setup.outputs.ready == 'true' && env.VAULT_CACHE_KEY != ''
+        run: |
+          if [ -f "$ENC" ]; then
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:VAULT_CACHE_KEY -in "$ENC" | tar -xz -C / \
+              && echo "cache restored" || { echo "cache unusable, full pull"; rm -rf /home/runner/vault /home/runner/.config/obsidian-headless; }
+            rm -f "$ENC"
+          fi
+
       - name: Pull vault from Obsidian Sync
+        id: pull
         if: steps.setup.outputs.ready == 'true'
         run: bash .publisher/sync.sh pull
 
@@ -86,3 +108,16 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run hugo.yml --ref main
 
+      - name: Encrypt vault cache
+        id: enc
+        if: steps.setup.outputs.ready == 'true' && env.VAULT_CACHE_KEY != '' && steps.pull.outcome == 'success'
+        run: |
+          tar -cz -C / home/runner/vault home/runner/.config/obsidian-headless \
+            | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass env:VAULT_CACHE_KEY -out "$ENC"
+
+      - name: Save encrypted vault cache
+        if: steps.enc.outcome == 'success'
+        uses: actions/cache/save@v4
+        with:
+          path: /home/runner/vault.tar.enc
+          key: vault-enc-${{ github.run_id }}
