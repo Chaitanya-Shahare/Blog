@@ -4,7 +4,7 @@ name: Publish from vault
 
 on:
   schedule:
-    - cron: "17 * * * *" # hourly
+    - cron: "7,37 * * * *" # every 30 min
   workflow_dispatch:
     inputs:
       dry_run:
