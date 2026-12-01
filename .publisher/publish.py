@@ -627,6 +627,9 @@ def main():
                         if substack is None and substack_err is None:
                             substack_err = str(e)
                             errors.append(f"substack: {e}")
+        # pin the URL: later title edits must update this post, not create a new one
+        if post and not fm.get("slug") and (updates.get("blog_url") or updates.get("substack_url")):
+            updates["slug"] = post["slug"]
         updates[ERR_KEY] = "; ".join(errors)[:300] if errors else None
         if errors:
             log(f"- note {hashlib.sha1(rel.encode()).hexdigest()[:6]}: ERROR {updates[ERR_KEY]}")
