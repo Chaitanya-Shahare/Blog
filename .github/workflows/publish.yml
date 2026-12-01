@@ -1,0 +1,88 @@
+# Publishes Obsidian notes with `blog: true` / `substack: true` in their front matter.
+# Code and docs: .publisher/
+name: Publish from vault
+
+on:
+  schedule:
+    - cron: "17 * * * *" # hourly
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: report what would publish, change nothing"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: vault-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OBSIDIAN_AUTH_TOKEN: ${{ secrets.OBSIDIAN_AUTH_TOKEN }}
+      OBSIDIAN_VAULT: ${{ vars.OBSIDIAN_VAULT }}
+      OBSIDIAN_VAULT_PASSWORD: ${{ secrets.OBSIDIAN_VAULT_PASSWORD }}
+      SUBSTACK_COOKIE: ${{ secrets.SUBSTACK_COOKIE }}
+      VAULT_DIR: /home/runner/vault
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+      CHANGED_NOTES: /home/runner/changed-notes.txt
+    steps:
+      - name: Check setup
+        id: setup
+        run: |
+          if [ -z "$OBSIDIAN_AUTH_TOKEN" ] || [ -z "$OBSIDIAN_VAULT" ]; then
+            echo "Not set up yet (run .publisher/setup.sh). Skipping."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.setup.outputs.ready == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.setup.outputs.ready == 'true'
+        with:
+          node-version: 22
+
+      - uses: actions/setup-python@v5
+        if: steps.setup.outputs.ready == 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: .publisher/requirements.txt
+
+      - name: Install
+        if: steps.setup.outputs.ready == 'true'
+        run: |
+          npm install -g obsidian-headless@0.0.14
+          pip install -r .publisher/requirements.txt
+          git config user.name "vault-publisher"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Pull vault from Obsidian Sync
+        if: steps.setup.outputs.ready == 'true'
+        run: bash .publisher/sync.sh pull
+
+      - name: Publish
+        id: publish
+        if: steps.setup.outputs.ready == 'true'
+        run: python .publisher/publish.py
+
+      - name: Write URLs back to the notes
+        if: steps.setup.outputs.ready == 'true' && env.DRY_RUN != '1'
+        run: |
+          if [ -s "$CHANGED_NOTES" ]; then bash .publisher/sync.sh push; fi
+
+      - name: Deploy blog
+        if: steps.publish.outputs.blog_changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run hugo.yml --ref main
+
