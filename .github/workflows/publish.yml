@@ -78,7 +78,7 @@ jobs:
       - name: Write URLs back to the notes
         if: steps.setup.outputs.ready == 'true' && env.DRY_RUN != '1'
         run: |
-          if [ -s "$CHANGED_NOTES" ]; then cat "$CHANGED_NOTES"; bash .publisher/sync.sh push; fi
+          if [ -s "$CHANGED_NOTES" ]; then bash .publisher/sync.sh push; fi
 
       - name: Deploy blog
         if: steps.publish.outputs.blog_changed == 'true'
