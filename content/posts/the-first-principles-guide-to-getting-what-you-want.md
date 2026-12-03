@@ -1,5 +1,5 @@
 ---
-title: "the first principles guide to getting what you want"
+title: "The First Principles Guide to Getting What You Want"
 slug: "the-first-principles-guide-to-getting-what-you-want"
 date: 2026-12-01T09:20:55+05:30
 description: ""
