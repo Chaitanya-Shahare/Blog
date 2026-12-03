@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>80/20 Drill-Down: Find the 1% That Moves Your Goal | Chaitanya Shahare</title>
+<meta name="description" content="A free 80/20 tool. Write a goal, list what drives it, keep the vital 20%, then drill in again and again until you reach the top 1%: the one highest-leverage thing to do next.">
+<link rel="canonical" href="https://blog.chaitanyashahare.com/80-20/">
+<meta property="og:title" content="80/20 Drill-Down: Find the 1% That Moves Your Goal">
+<meta property="og:description" content="Apply the Pareto principle three levels deep: 20% → 4% → 0.8%. Free, private, runs in your browser.">
+<meta property="og:url" content="https://blog.chaitanyashahare.com/80-20/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://blog.chaitanyashahare.com/default_opengraph.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f0e0d;--bg2:#171614;--bg3:#1e1c19;--ink:#eeebe4;--mut:#8f8a80;--hair:#2a2825;
+  --acc:#d9c39c;--acc2:#f0d7a8;--accdim:rgba(217,195,156,.12);--warn:#e39a7b;--ok:#a8c49a;
+  --serif:"Instrument Serif",Georgia,serif;--sans:"Inter",system-ui,sans-serif;--mono:"Geist Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+body{min-height:100vh;background:radial-gradient(1200px 600px at 80% -10%,rgba(217,195,156,.07),transparent 60%),var(--bg)}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:6px}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px 80px}
+.top{display:flex;justify-content:space-between;align-items:center;font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.top a{text-decoration:none}.top a:hover{color:var(--acc)}
+.mono{font-family:var(--mono)}
+h1{font:400 clamp(40px,7vw,64px)/1.02 var(--serif);letter-spacing:-.01em;margin:56px 0 14px}
+h1 em,h2 em{color:var(--acc);font-style:italic}
+.lede{color:var(--mut);max-width:560px;font-size:17px}
+h2{font:400 clamp(28px,4.6vw,40px)/1.1 var(--serif);margin:8px 0 6px;word-break:break-word}
+.kicker{font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.card{background:var(--bg2);border:1px solid var(--hair);border-radius:16px;padding:22px}
+.row{display:flex;gap:10px;align-items:center}
+.field{flex:1;background:var(--bg);border:1px solid var(--hair);border-radius:12px;padding:14px 16px;font-size:17px;outline:none;transition:border-color .15s}
+.field:focus{border-color:var(--acc)}
+.field::placeholder{color:#5f5b54}
+.btn{padding:14px 18px;border-radius:12px;font-weight:500;white-space:nowrap;transition:transform .08s,background .15s,opacity .15s}
+.btn:active{transform:scale(.97)}
+.btn-acc{background:var(--acc);color:#1a1712}.btn-acc:hover{background:var(--acc2)}
+.btn-ghost{border:1px solid var(--hair);color:var(--mut)}.btn-ghost:hover{color:var(--ink);border-color:#3a3732}
+.btn[disabled]{opacity:.35;pointer-events:none}
+.link{color:var(--mut);font-size:14px;text-decoration:underline;text-underline-offset:3px}.link:hover{color:var(--acc)}
+
+/* home */
+.goals{margin-top:26px;display:grid;gap:10px}
+.goal{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:16px 18px;text-align:left;width:100%}
+.goal:hover{border-color:#3a3732}
+.goal .t{font:400 24px/1.15 var(--serif)}
+.goal .e{color:var(--mut);font-size:14px;margin-top:4px}
+.goal .e b{color:var(--acc);font-weight:500}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:40px}
+.step{padding:16px;border:1px solid var(--hair);border-radius:14px}
+.step .n{font:500 12px var(--mono);color:var(--acc)}
+.step p{font-size:14px;color:var(--mut);margin-top:6px}
+@media(max-width:620px){.steps{grid-template-columns:1fr}}
+
+/* funnel / breadcrumb */
+.funnel{display:flex;flex-wrap:wrap;gap:6px;margin:34px 0 4px}
+.crumb{font:500 12px/1 var(--mono);padding:8px 10px;border-radius:999px;border:1px solid var(--hair);color:var(--mut);max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.crumb:hover{color:var(--ink)}
+.crumb.on{background:var(--accdim);border-color:rgba(217,195,156,.4);color:var(--acc)}
+.crumb .p{opacity:.6;margin-right:6px}
+
+/* meter */
+.meter{display:flex;gap:4px;margin:18px 0 0}
+.meter span{height:6px;flex:1;border-radius:3px;background:var(--hair)}
+.meter span.f{background:var(--acc)}
+.status{display:flex;justify-content:space-between;gap:12px;margin-top:10px;font-size:14px;color:var(--mut)}
+.status .s.warn{color:var(--warn)}.status .s.ok{color:var(--ok)}
+
+/* list */
+.items{list-style:none;margin-top:14px;display:grid;gap:8px}
+.item{display:flex;align-items:center;gap:6px;padding:6px 6px 6px 4px;border:1px solid var(--hair);border-radius:12px;background:var(--bg2);transition:border-color .15s,background .15s}
+.item.star{border-color:rgba(217,195,156,.45);background:linear-gradient(90deg,var(--accdim),var(--bg2) 70%)}
+.item .txt{flex:1;padding:8px 4px;word-break:break-word}
+.item.star .txt{color:var(--ink)}
+.item:not(.star) .txt{color:#c9c5bc}
+.dim .item:not(.star){opacity:.5}
+.ic{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;color:var(--mut);flex:none}
+.ic:hover{background:var(--bg3);color:var(--ink)}
+.ic.st{font-size:20px}
+.item.star .ic.st{color:var(--acc)}
+.ic.del{opacity:0}.item:hover .ic.del,.ic.del:focus-visible{opacity:1}
+@media(hover:none){.ic.del{opacity:.6}}
+.drill{font:500 13px/1 var(--sans);padding:10px 12px;border-radius:10px;background:var(--acc);color:#1a1712;flex:none}
+.drill:hover{background:var(--acc2)}
+.cnt{font:500 11px var(--mono);color:var(--mut);padding:0 6px;flex:none}
+.empty{color:var(--mut);font-size:15px;padding:18px 4px}
+
+/* essence */
+.essence{margin-top:34px;padding:24px;border-radius:18px;border:1px solid rgba(217,195,156,.35);background:linear-gradient(160deg,rgba(217,195,156,.14),rgba(217,195,156,.02) 60%),var(--bg2)}
+.essence .big{font:400 clamp(28px,5vw,40px)/1.1 var(--serif);margin:10px 0 8px;word-break:break-word}
+.essence .sub{color:var(--mut);font-size:15px}
+.chain{margin-top:16px;display:grid;gap:4px}
+.chain div{font-size:14px;color:var(--mut);display:flex;gap:10px}
+.chain div .pc{font:500 12px var(--mono);color:var(--acc);min-width:52px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+
+.foot{margin-top:56px;padding-top:22px;border-top:1px solid var(--hair);color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.foot a{color:var(--acc);text-decoration:none}.foot a:hover{text-decoration:underline}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--ink);color:#151310;padding:10px 14px;border-radius:12px;font-size:14px;display:flex;gap:14px;align-items:center;transition:.2s;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%);pointer-events:auto}
+.toast button{font-weight:600;text-decoration:underline}
+.fade{animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.fade{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a href="/">← Chaitanya Shahare</a><span>The Engineered Life</span></div>
+  <main id="app"></main>
+  <div class="foot">
+    <span>Private: everything stays in your browser.</span>
+    <span>Built by <a href="https://chaitanyashahare.com">Chaitanya</a> · <a href="https://chaitanyashahare.substack.com">Get one systems tip a week →</a></span>
+  </div>
+</div>
+<div class="toast" id="toast"><span id="toastMsg"></span><button id="toastBtn">Undo</button></div>
+
+<script>
+(() => {
+const KEY = "pareto-drill-v1";
+const $ = s => document.querySelector(s);
+const app = $("#app");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+const uid = () => Math.random().toString(36).slice(2, 10);
+const track = (e, p) => { try { window.posthog && posthog.capture(e, p); } catch (_) {} };
+
+let db = load();
+let view = { goal: null, node: null }; // null goal = home
+
+function load() {
+  try { return JSON.parse(localStorage.getItem(KEY)) || { goals: [] }; } catch (_) { return { goals: [] }; }
+}
+function save() { localStorage.setItem(KEY, JSON.stringify(db)); }
+
+// A goal is a tree: nodes keyed by id; root node holds the goal text.
+function newGoal(text) {
+  const root = { id: uid(), text, parent: null, star: false, kids: [] };
+  const g = { id: uid(), root: root.id, nodes: { [root.id]: root }, created: Date.now() };
+  db.goals.unshift(g); save();
+  return g;
+}
+const G = () => db.goals.find(g => g.id === view.goal);
+const depth = (g, n) => { let d = 0; while (n.parent) { n = g.nodes[n.parent]; d++; } return d; };
+const pathTo = (g, n) => { const p = []; while (n) { p.unshift(n); n = n.parent ? g.nodes[n.parent] : null; } return p; };
+const pct = d => { const v = 100 * Math.pow(0.2, d); return v >= 1 ? Math.round(v) + "%" : (+v.toFixed(2)) + "%"; };
+const target = n => Math.max(1, Math.round(n * 0.2));
+
+// Essence = deepest node reachable by following stars only (most recent wins ties).
+function essence(g) {
+  let best = null, bestD = 0;
+  const walk = (n, d) => {
+    n.kids.map(id => g.nodes[id]).filter(k => k.star).forEach(k => {
+      if (d + 1 >= bestD) { best = k; bestD = d + 1; }
+      walk(k, d + 1);
+    });
+  };
+  walk(g.nodes[g.root], 0);
+  return best ? { node: best, d: bestD } : null;
+}
+
+function toMarkdown(g) {
+  const lines = [`# ${g.nodes[g.root].text}`, ""];
+  const walk = (n, d) => n.kids.map(id => g.nodes[id]).sort((a, b) => b.star - a.star).forEach(k => {
+    lines.push(`${"  ".repeat(d)}- ${k.star ? "★ " : ""}${k.text}`);
+    walk(k, d + 1);
+  });
+  walk(g.nodes[g.root], 0);
+  const e = essence(g);
+  if (e) lines.push("", `**Highest leverage (top ${pct(e.d)}):** ${e.node.text}`);
+  return lines.join("\n");
+}
+
+/* ---------- views ---------- */
+function render() {
+  if (!view.goal || !G()) { view = { goal: null, node: null }; home(); }
+  else drill();
+  window.scrollTo({ top: 0 });
+}
+
+function home() {
+  const has = db.goals.length > 0;
+  app.innerHTML = `
+    <div class="fade">
+      <h1>Find the <em>1%</em><br>that moves everything.</h1>
+      <p class="lede">The 80/20 rule, applied three levels deep. Keep the vital 20%, then the 20% of that, then once more. 20% → 4% → 0.8%. What's left is the one thing worth doing today.</p>
+      <form class="card row" id="f" style="margin-top:30px">
+        <input class="field" id="g" placeholder="What are you working toward?" autocomplete="off" maxlength="160" autofocus>
+        <button class="btn btn-acc" id="go" disabled>Start →</button>
+      </form>
+      ${has ? "" : `<p style="margin-top:12px"><button class="link" id="ex">or try an example</button></p>`}
+      ${has ? `<div class="goals">${db.goals.map(g => {
+        const e = essence(g);
+        return `<button class="card goal" data-id="${g.id}">
+          <div><div class="t">${esc(g.nodes[g.root].text)}</div>
+          <div class="e">${e ? `Top ${pct(e.d)}: <b>${esc(e.node.text)}</b>` : "Not drilled yet"}</div></div>
+          <span class="mono" style="color:var(--acc)">→</span></button>`;
+      }).join("")}</div>` : ""}
+      <div class="steps">
+        <div class="step"><div class="n">01 · LIST</div><p>Dump everything that affects your goal. Don't filter yet.</p></div>
+        <div class="step"><div class="n">02 · CUT</div><p>Star the vital few, about 1 in 5. Those drive 80% of the result.</p></div>
+        <div class="step"><div class="n">03 · DRILL</div><p>Open a starred item and repeat. Three rounds gets you to the top 1%.</p></div>
+      </div>
+    </div>`;
+  const inp = $("#g"), go = $("#go");
+  inp.oninput = () => go.disabled = !inp.value.trim();
+  $("#f").onsubmit = e => {
+    e.preventDefault();
+    const t = inp.value.trim(); if (!t) return;
+    const g = newGoal(t); track("pareto_goal_created");
+    view = { goal: g.id, node: g.root }; render();
+  };
+  $("#ex") && ($("#ex").onclick = loadExample);
+  app.querySelectorAll(".goal").forEach(b => b.onclick = () => {
+    const g = db.goals.find(x => x.id === b.dataset.id);
+    const e = essence(g);
+    view = { goal: g.id, node: e ? (e.node.kids.length ? e.node.id : e.node.parent) : g.root };
+    render();
+  });
+}
+
+function drill() {
+  const g = G(), n = g.nodes[view.node], d = depth(g, n);
+  const kids = n.kids.map(id => g.nodes[id]).sort((a, b) => b.star - a.star);
+  const starred = kids.filter(k => k.star).length, t = target(kids.length);
+  const path = pathTo(g, n);
+  const e = essence(g);
+
+  let status = "", cls = "";
+  if (kids.length < 3) status = `Add at least ${3 - kids.length} more. Aim for 5 to 10.`;
+  else if (!starred) status = `Star the vital ${t === 1 ? "one" : "few"}: about ${t} of ${kids.length}.`;
+  else if (starred > t) { status = `Cut deeper: ${starred} starred, aim for ${t}.`; cls = "warn"; }
+  else { status = `Good. That's your top ${pct(d + 1)}.`; cls = "ok"; }
+
+  const q = d === 0 ? `What moves you toward <em>${esc(n.text)}</em>?` : `What drives <em>${esc(n.text)}</em>?`;
+
+  app.innerHTML = `
+    <div class="fade">
+      <nav class="funnel">
+        <button class="crumb" data-home>All goals</button>
+        ${path.map((p, i) => `<button class="crumb ${p.id === n.id ? "on" : ""}" data-node="${p.id}" title="${esc(p.text)}"><span class="p">${i === 0 ? "GOAL" : pct(i)}</span>${esc(p.text)}</button>`).join("")}
+      </nav>
+      <div class="kicker" style="margin-top:22px">Level ${d + 1} · finding the top ${pct(d + 1)}</div>
+      <h2>${q}</h2>
+      <form class="row" id="f" style="margin-top:18px">
+        <input class="field" id="it" placeholder="${d === 0 ? "e.g. publish one post a week" : "Add a factor and press Enter"}" autocomplete="off" maxlength="140" autofocus>
+        <button class="btn btn-ghost" id="add" disabled>Add</button>
+      </form>
+      ${kids.length ? `
+        <div class="meter">${kids.map((k) => `<span class="${k.star ? "f" : ""}"></span>`).join("")}</div>
+        <div class="status"><span class="s ${cls}">${status}</span><span class="mono">${starred}/${kids.length}</span></div>
+        <ul class="items ${starred ? "dim" : ""}">
+          ${kids.map(k => `
+            <li class="item ${k.star ? "star" : ""}">
+              <button class="ic st" data-star="${k.id}" aria-label="${k.star ? "Unstar" : "Star"} ${esc(k.text)}" aria-pressed="${k.star}">${k.star ? "★" : "☆"}</button>
+              <span class="txt">${esc(k.text)}</span>
+              ${k.kids.length ? `<span class="cnt">${k.kids.length}</span>` : ""}
+              ${k.star ? `<button class="drill" data-drill="${k.id}">Drill in →</button>` : ""}
+              <button class="ic del" data-del="${k.id}" aria-label="Delete ${esc(k.text)}">✕</button>
+            </li>`).join("")}
+        </ul>` : `<p class="empty">List everything that affects this. Messy is fine. You'll cut it down next.</p>`}
+      ${e ? `
+        <section class="essence">
+          <div class="kicker">Your highest-leverage move · top ${pct(e.d)}</div>
+          <div class="big">${esc(e.node.text)}</div>
+          <div class="sub">${e.d < 3 ? `${3 - e.d} more level${3 - e.d > 1 ? "s" : ""} to reach the top 1%. Star one item, then drill in.` : "This is the essence. Do this before anything else today."}</div>
+          <div class="chain">${pathTo(g, e.node).map((p, i) => `<div><span class="pc">${i === 0 ? "GOAL" : pct(i)}</span><span>${esc(p.text)}</span></div>`).join("")}</div>
+          <div class="actions">
+            ${e.node.id !== n.id ? `<button class="btn btn-acc" data-drill="${e.node.id}">Keep drilling →</button>` : ""}
+            <button class="btn btn-ghost" id="copy">Copy as Markdown</button>
+            <button class="btn btn-ghost" id="delg">Delete goal</button>
+          </div>
+        </section>` : `<div class="actions" style="margin-top:34px"><button class="btn btn-ghost" id="delg">Delete goal</button></div>`}
+    </div>`;
+
+  const inp = $("#it"), add = $("#add");
+  inp.oninput = () => add.disabled = !inp.value.trim();
+  $("#f").onsubmit = ev => {
+    ev.preventDefault();
+    const t = inp.value.trim(); if (!t) return;
+    const k = { id: uid(), text: t, parent: n.id, star: false, kids: [] };
+    g.nodes[k.id] = k; n.kids.push(k.id); save(); track("pareto_item_added", { level: d + 1 });
+    render(); $("#it").focus();
+  };
+  app.querySelectorAll("[data-star]").forEach(b => b.onclick = () => {
+    const k = g.nodes[b.dataset.star]; k.star = !k.star; save(); render();
+  });
+  app.querySelectorAll("[data-drill]").forEach(b => b.onclick = () => {
+    view.node = b.dataset.drill; track("pareto_drill", { level: depth(g, g.nodes[view.node]) + 1 }); render();
+  });
+  app.querySelectorAll("[data-node]").forEach(b => b.onclick = () => { view.node = b.dataset.node; render(); });
+  app.querySelector("[data-home]").onclick = () => { view = { goal: null, node: null }; render(); };
+  app.querySelectorAll("[data-del]").forEach(b => b.onclick = () => removeNode(g, b.dataset.del));
+  $("#copy") && ($("#copy").onclick = async () => {
+    try { await navigator.clipboard.writeText(toMarkdown(g)); toast("Copied. Paste it into your notes."); }
+    catch (_) { toast("Copy failed. Select and copy manually."); }
+    track("pareto_export");
+  });
+  $("#delg").onclick = () => {
+    const snap = JSON.stringify(db);
+    db.goals = db.goals.filter(x => x.id !== g.id); save();
+    view = { goal: null, node: null }; render();
+    toast("Goal deleted.", () => { db = JSON.parse(snap); save(); view = { goal: g.id, node: n.id }; render(); });
+  };
+}
+
+function removeNode(g, id) {
+  const snap = JSON.stringify(db), cur = view.node;
+  const k = g.nodes[id], p = g.nodes[k.parent];
+  p.kids = p.kids.filter(x => x !== id);
+  const drop = x => { g.nodes[x].kids.forEach(drop); delete g.nodes[x]; };
+  drop(id); save(); render();
+  toast(`Removed “${k.text.slice(0, 30)}”`, () => { db = JSON.parse(snap); save(); view.node = cur; render(); });
+}
+
+let tt;
+function toast(msg, undo) {
+  const el = $("#toast"), btn = $("#toastBtn");
+  $("#toastMsg").textContent = msg;
+  btn.style.display = undo ? "" : "none";
+  btn.onclick = () => { el.classList.remove("show"); undo && undo(); };
+  el.classList.add("show"); clearTimeout(tt);
+  tt = setTimeout(() => el.classList.remove("show"), 5000);
+}
+
+function loadExample() {
+  const g = newGoal("Reach 10,000 newsletter subscribers");
+  const add = (parentId, items) => items.map(([text, star, sub]) => {
+    const k = { id: uid(), text, parent: parentId, star: !!star, kids: [] };
+    g.nodes[k.id] = k; g.nodes[parentId].kids.push(k.id);
+    if (sub) add(k.id, sub);
+    return k;
+  });
+  add(g.root, [
+    ["Write posts people search for", 1, [
+      ["Pick topics with proven search demand", 1, [
+        ["Check Search Console for queries I already rank 8–20 for", 1],
+        ["Browse Reddit threads for repeated questions"],
+        ["Look at Google autocomplete"],
+        ["Copy competitors' top pages"],
+        ["Ask readers what they want"],
+      ]],
+      ["Write better titles"],
+      ["Publish more often"],
+      ["Improve page speed"],
+      ["Add internal links"],
+    ]],
+    ["Signup box on every post", 1],
+    ["Redesign the logo"],
+    ["Post on every social network"],
+    ["Run giveaways"],
+    ["Buy a premium theme"],
+    ["Guest posts on bigger blogs"],
+    ["Start a podcast"],
+    ["Tweak fonts and colors"],
+    ["Cross-post to Medium"],
+  ]);
+  save(); track("pareto_example");
+  const e = essence(g);
+  view = { goal: g.id, node: e.node.parent }; render();
+}
+
+render();
+})();
+</script>
+<script>
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init("phc_wKiSc4RYHcLmq46VWmUdiaGoZJfYGLhtRUCRTDrdFtag", { api_host: "https://us.i.posthog.com", person_profiles: "identified_only", defaults: "2025-05-24" });
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ERBHSP8QM4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-ERBHSP8QM4");</script>
+</body>
+</html>
