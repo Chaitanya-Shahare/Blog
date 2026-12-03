@@ -12,6 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://blog.chaitanyashahare.com/default_opengraph.png">
 <meta name="twitter:card" content="summary_large_image">
+<script>(function(){var t=localStorage.getItem("pareto-theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.theme=t})()</script>
 <link rel="icon" href="/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,12 +20,20 @@
 <style>
 :root{
   --bg:#0f0e0d;--bg2:#171614;--bg3:#1e1c19;--ink:#eeebe4;--mut:#8f8a80;--hair:#2a2825;
-  --acc:#d9c39c;--acc2:#f0d7a8;--accdim:rgba(217,195,156,.12);--warn:#e39a7b;--ok:#a8c49a;
+  --acc:#d9c39c;--acc2:#f0d7a8;--accdim:rgba(217,195,156,.12);--accline:rgba(217,195,156,.42);--accglow:rgba(217,195,156,.14);--onacc:#1a1712;--warn:#e39a7b;--ok:#a8c49a;
+  --ph:#5f5b54;--hair2:var(--hair2);--soft:#c9c5bc;--glow:rgba(217,195,156,.07);--toastbg:#eeebe4;--toastink:#151310;color-scheme:dark;
   --serif:"Instrument Serif",Georgia,serif;--sans:"Inter",system-ui,sans-serif;--mono:"Geist Mono",ui-monospace,monospace;
 }
+:root[data-theme="light"]{
+  --bg:#f7f4ee;--bg2:#ffffff;--bg3:#f0ebe2;--ink:#1c1a17;--mut:#6f6a61;--hair:#e4ded3;--hair2:#cfc7b8;
+  --acc:#9a7432;--acc2:#82612a;--accdim:rgba(154,116,50,.10);--accline:rgba(154,116,50,.45);--accglow:rgba(154,116,50,.12);--onacc:#ffffff;
+  --warn:#b4532f;--ok:#4f7a43;--ph:#a39d92;--soft:#3d3a35;--glow:rgba(154,116,50,.08);--toastbg:#1c1a17;--toastink:#f7f4ee;color-scheme:light;
+}
+.theme{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mut);padding:6px 0}
+.theme:hover{color:var(--acc)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
-body{min-height:100vh;background:radial-gradient(1200px 600px at 80% -10%,rgba(217,195,156,.07),transparent 60%),var(--bg)}
+body{min-height:100vh;background:radial-gradient(1200px 600px at 80% -10%,var(--glow),transparent 60%),var(--bg)}
 a{color:inherit}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 input{font:inherit;color:inherit}
@@ -42,18 +51,18 @@ h2{font:400 clamp(28px,4.6vw,40px)/1.1 var(--serif);margin:8px 0 6px;word-break:
 .row{display:flex;gap:10px;align-items:center}
 .field{flex:1;background:var(--bg);border:1px solid var(--hair);border-radius:12px;padding:14px 16px;font-size:17px;outline:none;transition:border-color .15s}
 .field:focus{border-color:var(--acc)}
-.field::placeholder{color:#5f5b54}
+.field::placeholder{color:var(--ph)}
 .btn{padding:14px 18px;border-radius:12px;font-weight:500;white-space:nowrap;transition:transform .08s,background .15s,opacity .15s}
 .btn:active{transform:scale(.97)}
-.btn-acc{background:var(--acc);color:#1a1712}.btn-acc:hover{background:var(--acc2)}
-.btn-ghost{border:1px solid var(--hair);color:var(--mut)}.btn-ghost:hover{color:var(--ink);border-color:#3a3732}
+.btn-acc{background:var(--acc);color:var(--onacc)}.btn-acc:hover{background:var(--acc2)}
+.btn-ghost{border:1px solid var(--hair);color:var(--mut)}.btn-ghost:hover{color:var(--ink);border-color:var(--hair2)}
 .btn[disabled]{opacity:.35;pointer-events:none}
 .link{color:var(--mut);font-size:14px;text-decoration:underline;text-underline-offset:3px}.link:hover{color:var(--acc)}
 
 /* home */
 .goals{margin-top:26px;display:grid;gap:10px}
 .goal{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:16px 18px;text-align:left;width:100%}
-.goal:hover{border-color:#3a3732}
+.goal:hover{border-color:var(--hair2)}
 .goal .t{font:400 24px/1.15 var(--serif)}
 .goal .e{color:var(--mut);font-size:14px;margin-top:4px}
 .goal .e b{color:var(--acc);font-weight:500}
@@ -67,7 +76,7 @@ h2{font:400 clamp(28px,4.6vw,40px)/1.1 var(--serif);margin:8px 0 6px;word-break:
 .funnel{display:flex;flex-wrap:wrap;gap:6px;margin:34px 0 4px}
 .crumb{font:500 12px/1 var(--mono);padding:8px 10px;border-radius:999px;border:1px solid var(--hair);color:var(--mut);max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .crumb:hover{color:var(--ink)}
-.crumb.on{background:var(--accdim);border-color:rgba(217,195,156,.4);color:var(--acc)}
+.crumb.on{background:var(--accdim);border-color:var(--accline);color:var(--acc)}
 .crumb .p{opacity:.6;margin-right:6px}
 
 /* meter */
@@ -80,10 +89,10 @@ h2{font:400 clamp(28px,4.6vw,40px)/1.1 var(--serif);margin:8px 0 6px;word-break:
 /* list */
 .items{list-style:none;margin-top:14px;display:grid;gap:8px}
 .item{display:flex;align-items:center;gap:6px;padding:6px 6px 6px 4px;border:1px solid var(--hair);border-radius:12px;background:var(--bg2);transition:border-color .15s,background .15s}
-.item.star{border-color:rgba(217,195,156,.45);background:linear-gradient(90deg,var(--accdim),var(--bg2) 70%)}
+.item.star{border-color:var(--accline);background:linear-gradient(90deg,var(--accdim),var(--bg2) 70%)}
 .item .txt{flex:1;padding:8px 4px;word-break:break-word}
 .item.star .txt{color:var(--ink)}
-.item:not(.star) .txt{color:#c9c5bc}
+.item:not(.star) .txt{color:var(--soft)}
 .dim .item:not(.star){opacity:.5}
 .ic{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;color:var(--mut);flex:none}
 .ic:hover{background:var(--bg3);color:var(--ink)}
@@ -91,13 +100,13 @@ h2{font:400 clamp(28px,4.6vw,40px)/1.1 var(--serif);margin:8px 0 6px;word-break:
 .item.star .ic.st{color:var(--acc)}
 .ic.del{opacity:0}.item:hover .ic.del,.ic.del:focus-visible{opacity:1}
 @media(hover:none){.ic.del{opacity:.6}}
-.drill{font:500 13px/1 var(--sans);padding:10px 12px;border-radius:10px;background:var(--acc);color:#1a1712;flex:none}
+.drill{font:500 13px/1 var(--sans);padding:10px 12px;border-radius:10px;background:var(--acc);color:var(--onacc);flex:none}
 .drill:hover{background:var(--acc2)}
 .cnt{font:500 11px var(--mono);color:var(--mut);padding:0 6px;flex:none}
 .empty{color:var(--mut);font-size:15px;padding:18px 4px}
 
 /* essence */
-.essence{margin-top:34px;padding:24px;border-radius:18px;border:1px solid rgba(217,195,156,.35);background:linear-gradient(160deg,rgba(217,195,156,.14),rgba(217,195,156,.02) 60%),var(--bg2)}
+.essence{margin-top:34px;padding:24px;border-radius:18px;border:1px solid var(--accline);background:linear-gradient(160deg,var(--accglow),transparent 60%),var(--bg2)}
 .essence .big{font:400 clamp(28px,5vw,40px)/1.1 var(--serif);margin:10px 0 8px;word-break:break-word}
 .essence .sub{color:var(--mut);font-size:15px}
 .chain{margin-top:16px;display:grid;gap:4px}
@@ -107,7 +116,7 @@ h2{font:400 clamp(28px,4.6vw,40px)/1.1 var(--serif);margin:8px 0 6px;word-break:
 
 .foot{margin-top:56px;padding-top:22px;border-top:1px solid var(--hair);color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .foot a{color:var(--acc);text-decoration:none}.foot a:hover{text-decoration:underline}
-.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--ink);color:#151310;padding:10px 14px;border-radius:12px;font-size:14px;display:flex;gap:14px;align-items:center;transition:.2s;pointer-events:none}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--toastbg);color:var(--toastink);padding:10px 14px;border-radius:12px;font-size:14px;display:flex;gap:14px;align-items:center;transition:.2s;pointer-events:none}
 .toast.show{opacity:1;transform:translateX(-50%);pointer-events:auto}
 .toast button{font-weight:600;text-decoration:underline}
 .fade{animation:fade .25s ease}
@@ -117,7 +126,7 @@ h2{font:400 clamp(28px,4.6vw,40px)/1.1 var(--serif);margin:8px 0 6px;word-break:
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><a href="/">← Chaitanya Shahare</a><span>The Engineered Life</span></div>
+  <div class="top"><a href="/">← Chaitanya Shahare</a><button class="theme" id="theme" aria-label="Toggle light or dark mode"></button></div>
   <main id="app"></main>
   <div class="foot">
     <span>Private: everything stays in your browser.</span>
@@ -370,6 +379,10 @@ function loadExample() {
   view = { goal: g.id, node: e.node.parent }; render();
 }
 
+const tb = $("#theme");
+const setTheme = t => { document.documentElement.dataset.theme = t; tb.textContent = t === "light" ? "☾ Dark" : "☀ Light"; };
+setTheme(document.documentElement.dataset.theme);
+tb.onclick = () => { const t = document.documentElement.dataset.theme === "light" ? "dark" : "light"; localStorage.setItem("pareto-theme", t); setTheme(t); track("pareto_theme", { theme: t }); };
 render();
 })();
 </script>
