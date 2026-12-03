@@ -1,7 +1,7 @@
 ---
-title: "15 Most used Vscode Jupyter Notebooks Keyboard Shortcuts"
+title: "VS Code Jupyter Notebook Keyboard Shortcuts (Cheat Sheet)"
 date: 2023-08-30T16:47:03+05:30
-description: "Keyboard shortcuts for Jupyter Notebooks in Visual Studio Code to make you faster and more productive."
+description: "The 15 Jupyter Notebook shortcuts in VS Code I use most: run cells, add and delete cells, split cells, switch between code and markdown."
 draft: false
 subtitle: ""
 header_img: "/images/posts/vscode-extension/banner.png"

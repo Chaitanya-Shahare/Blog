@@ -1,9 +1,7 @@
 ---
-title: "Change VS Code Terminal Position to Right Side for a Neat Workspace"
+title: "How to Move the VS Code Terminal to the Right Side"
 date: 2023-08-03T16:43:54+05:30
-description: "How to change VS Code integrated terminal position from bottom to
-right pane for better readability of terminal and code simultaneously in a neat
-workspace." 
+description: "Drag the terminal tab into the secondary sidebar to put the VS Code terminal on the right. Steps with screenshots, plus the shortcut to toggle it."
 draft: false
 subtitle: ""
 header_img: "/images/posts/vscode-extension/banner.png"

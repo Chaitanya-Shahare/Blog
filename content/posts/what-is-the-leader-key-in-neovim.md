@@ -1,7 +1,7 @@
 ---
-title: "What is the Leader Key in Neovim?"
+title: "Neovim Leader Key: Default Key, How to Change It, Mappings"
 date: 2024-08-07T22:52:57+05:30
-description: ""
+description: 'The default leader key in Neovim and Vim is backslash (\). How to set it to Space in init.lua or init.vim, and how to create leader key mappings.'
 draft: false
 subtitle: ""
 header_img: "/images/posts/neovim/banner.png"

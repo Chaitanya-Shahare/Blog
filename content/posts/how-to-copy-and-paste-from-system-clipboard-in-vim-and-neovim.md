@@ -1,7 +1,7 @@
 ---
-title: "How to Copy and Paste From System Clipboard in Vim and Neovim"
+title: "Vim & Neovim: Copy and Paste With the System Clipboard"
 date: 2023-08-03T20:48:58+05:30
-description: "Effortless Copy-Paste Between Vim and System Clipboard: Boost Your Productivity!"
+description: 'One line fixes it: set clipboard=unnamedplus (Vimscript) or vim.opt.clipboard = "unnamedplus" (Lua). Copy-paste config for Vim and Neovim.'
 draft: false
 subtitle: ""
 header_img: "/images/posts/ascii-art/banner.png"
