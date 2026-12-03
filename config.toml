@@ -74,7 +74,7 @@ weight = 50
 
 [params]
 # PostHog project API key (public, safe to commit). Empty = no PostHog.
-posthogKey = ""
+posthogKey = "phc_wKiSc4RYHcLmq46VWmUdiaGoZJfYGLhtRUCRTDrdFtag"
 author = "Chaitanya Shahare"
 description = "Coding  |  Productivity  |  Life"
 keywords = "blog,developer,personal"
